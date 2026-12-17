@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gbookchurch.github.io/faith-map/sitemap.xml
