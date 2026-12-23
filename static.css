@@ -23,3 +23,5 @@ a{color:#B4472E}img{max-width:100%;height:auto;border-radius:12px}
 .sm table th,.sm table td{min-width:130px}
 .sm table th:first-child,.sm table td:first-child{min-width:96px;position:sticky;left:0;background:#FFFBF4}
 .sm table th:first-child{background:#FBF1E1}
+
+.sm p,.sm li{text-align:justify;text-justify:inter-character;line-break:strict}
