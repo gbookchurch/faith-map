@@ -25,3 +25,8 @@ a{color:#B4472E}img{max-width:100%;height:auto;border-radius:12px}
 .sm table th:first-child{background:#FBF1E1}
 
 .sm p,.sm li{text-align:justify;text-justify:inter-character;line-break:strict}
+
+.tl{color:inherit;text-decoration:underline dotted;text-decoration-color:#c0907a;text-underline-offset:4px}
+.v235-grid,.v235-flist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.v235-card,.v235-fcard{display:block;border:1px solid #ece2d2;border-radius:10px;padding:10px 12px;text-decoration:none}
+.v235-card span,.v235-card strong,.v235-card em{display:block}
