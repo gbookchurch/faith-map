@@ -51,7 +51,7 @@ def page(kind,id,hash,d):
     bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"基督徒光譜觀測站","item":SITE},{"@type":"ListItem","position":2,"name":KIND[kind]},{"@type":"ListItem","position":3,"name":t,"item":url}]}
     E=html.escape
     return f"""<!doctype html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>(function(){{if(/bot|crawl|spider|slurp|facebookexternalhit|facebot|line-poker|linespider|twitterbot|discordbot|telegrambot|whatsapp|preview|lighthouse/i.test(navigator.userAgent))return;location.replace("../../{hash}")}})()</script>
 <title>{E(t)}｜基督徒光譜觀測站｜教會小本本</title>
 <meta name="description" content="{E(desc)}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#DC684C">
 <link rel="canonical" href="{url}">
