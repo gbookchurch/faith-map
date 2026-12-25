@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gbookchurch.github.io/faith-map/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://gbookchurch.github.io/faith-map/term/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gbookchurch.github.io/faith-map/read/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/read/pf-war/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/read/ce-building/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/read/spi-christmas/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
@@ -296,6 +298,7 @@
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-20/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-21/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-22/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-23/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-3/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-4/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://gbookchurch.github.io/faith-map/term/traditions-card-5/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
