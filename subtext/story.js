@@ -56,7 +56,7 @@ function ending(){
  '<blockquote class="thought"><span>如果那通電話一直沒來，</span><span>你會怎麼理解朋友口中的「最好」？</span></blockquote>'+
  '<details><summary>'+notes[a][0]+'</summary><p>'+notes[a][1]+'</p></details>'+
  '<details><summary>換成朋友落選，你會怎麼說？</summary><p>想像她把手機遞給你，畫面上是那封落選通知。你會想先說什麼？</p><p>「我知道你為了這份工作準備了好久。等一下要不要一起吃個飯？我今天下午有空。」</p><p>這一次，把「安排」先留給她自己慢慢想。你也可以問她，想不想一起禱告。</p></details>')+
- '<div class="actions">'+back+'<button class="back" data-action="restart">重新體驗</button><a class="primary homeLink" href="index.html#contents">回故事目錄</a></div><div class="shareRow"><button type="button" class="shareBtn" data-label="分享這篇故事"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 3.5L12 3.5l4 4M6 11H5v9h14v-9h-1"/></svg><span>分享這篇故事</span></button></div></section>';
+ theology[episode?episode.id:'01']+'<div class="actions">'+back+'<button class="back" data-action="restart">重新體驗</button><a class="primary homeLink" href="index.html#contents">回故事目錄</a></div><div class="shareRow"><button type="button" class="shareBtn" data-label="分享這篇故事"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 3.5L12 3.5l4 4M6 11H5v9h14v-9h-1"/></svg><span>分享這篇故事</span></button></div></section>';
 }
 function render(n,initial=false){
  step=n;
