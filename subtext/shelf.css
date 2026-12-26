@@ -34,7 +34,7 @@ em{font-style:normal}
 .cover:before{content:"";position:absolute;inset:-1%;background:url(pencil-covers.webp) no-repeat;background-size:400% 300%;background-position:calc(var(--x) * 100% / 3) calc(var(--y) * 50%);transition:transform .3s}
 .entryTop{gap:10px;color:var(--muted);font-size:14px;line-height:1.4}
 .num{color:var(--accent);font:italic 17px/1.1 Georgia,serif;letter-spacing:.05em}
-.num:after{content:"";display:inline-block;margin-left:11px;width:16px;height:1px;background:#bcbbaa;vertical-align:middle}
+.num:after{content:"";display:inline-block;margin-left:10px;width:5px;height:5px;border-radius:50%;background:#E9A04F;vertical-align:middle}
 .entry strong{display:block;font:700 clamp(18px,1.43vw,21px)/1.48 var(--serif);margin:6px 0 4px;text-wrap:balance}
 .topic{display:block;font-size:14px;color:var(--muted);line-height:1.6}
 @media(hover:hover){.entry:hover strong{color:var(--accent)}.entry:hover .cover:before{transform:scale(1.055)}}
@@ -108,5 +108,9 @@ nav button{gap:5px}
 @media(max-width:338px){.blurb br{display:none}}
 
 /* 主站整合 */
+.feature{background:linear-gradient(105deg,#fbf8f0 48%,#f8f1d5 66%,#cfe0cd 100%)}
+.lead .eyebrow span{border-color:#b9c4ac}.sprig{color:#4f7a5c;opacity:.26}
+.lead .primary{background:var(--control)}.feature:hover .primary{background:#305a4e}.close:hover{background:#edf0e7}
+@media(max-width:800px){.feature{background:linear-gradient(168deg,#fbf8f0 40%,#f8f1d5 62%,#cfe0cd 100%)}}
 .shelf .shareRow{border:0;margin:-24px 0 56px;padding:0}
 .shelf footer{gap:14px;flex-wrap:wrap}.shelf footer a{display:inline-flex;align-items:center;min-height:44px;color:#97401f;font-weight:600;font-size:15px}

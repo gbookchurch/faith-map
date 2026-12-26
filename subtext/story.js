@@ -13,12 +13,12 @@ const back='<button class="back" data-action="back">回到上一幕</button>';
 function scene(n){
  const s=S.scenes[n];
  return '<div class="art'+(n?' second':'')+'" role="img" aria-label="'+s.alt+'"></div><section class="content">'+headRow(n,s.time)+(n?P([S.scenes[0].after[picks[0]]],' after'):'')+P(s.p)+
- '<h1 class="quote" id="heading"><span>「</span>'+s.q+'<span>」</span></h1><h2 class="question" id="question">'+s.ask+'</h2><div class="choices" role="group" aria-labelledby="question">'+
+ '<h1 class="quote" id="heading">'+s.q+'</h1><h2 class="question" id="question">'+s.ask+'</h2><div class="choices" role="group" aria-labelledby="question">'+
  s.c.map((t,i)=>'<button class="choice" data-choice="'+i+'" aria-pressed="'+(picks[n]===i)+'"><span>'+t+'</span></button>').join('')+'</div>'+(n?'<div class="actions">'+back+'</div>':'')+'</section>';
 }
 function ending(){
  return '<article class="content ending">'+headRow(2,'後來')+P([S.scenes[1].after[picks[1]],...S.later])+
- '<section class="obs"><p class="eyebrow">反思與觀察</p><h1 id="heading">'+S.o+'</h1>'+P(S.obs)+'<p class="think">'+S.think+'</p></section>'+
+ '<section class="obs"><p class="eyebrow">反思與觀察</p><h1 id="heading">'+S.oh+'</h1>'+P(S.obs)+'<p class="think">'+S.think+'</p></section>'+
  theology[id]+'<div class="actions">'+back+'<button class="back" data-action="restart">從頭再讀</button><a class="primary homeLink" href="index.html#contents">回故事目錄</a></div><div class="shareRow"><button type="button" class="shareBtn" data-label="分享這篇故事"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 3.5L12 3.5l4 4M6 11H5v9h14v-9h-1"/></svg><span>分享這篇故事</span></button></div></article>';
 }
 function render(n,first){
