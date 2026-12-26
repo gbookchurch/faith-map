@@ -170,24 +170,33 @@ h1{font-size:clamp(22px,6.8vw,31px);margin:10px 0 16px;letter-spacing:0}
 .quote{margin-left:0;text-indent:-.46em}
 a.brand{color:inherit;text-decoration:none}
 a.brand:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-.theo{margin-top:28px;padding:22px 22px 10px;background:#fae5cf;border-radius:14px}
-.theo h2{font-size:clamp(20px,1.6vw,24px);line-height:1.5;margin:8px 0 12px}
-.theoRow{position:relative;display:block;padding:13px 40px 13px 0;border-top:1px solid #e6c7a6;color:inherit;text-decoration:none;line-height:1.6}
-.theoRow small{display:inline-block;margin-right:10px;color:#97401f;font-size:13px;font-weight:600;letter-spacing:.04em}
+.narrative+.narrative{margin-top:14px}
+.content>.quote{margin-top:20px}
+@media(min-width:851px){main{align-items:start}main>.art{position:sticky;top:28px}}
+.choice{min-height:56px}
+main.done{display:block;max-width:700px}
+.done .narrative{margin:0 0 18px;font-size:clamp(17px,1.35vw,18px);line-height:2}
+.done .topline{margin-bottom:22px}
+.obs,.theo{margin-top:52px;padding-top:44px;border-top:1px solid var(--rule)}
+.done .obs h1{font-size:clamp(25px,2.5vw,34px);line-height:1.5;margin:12px 0 24px}
+.think{font:600 clamp(18px,1.6vw,21px)/1.85 var(--serif);margin:34px 0 0;text-wrap:pretty;color:var(--ink)}
+.theo h2{font-size:clamp(22px,2vw,27px);line-height:1.5;margin:12px 0 18px}
+.theo>p:not(.eyebrow):not(.thRef){font-size:17px;line-height:2;color:var(--body);margin:0 0 16px;text-wrap:pretty}
+.theo h3{margin:40px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:600}
+.theo q{quotes:"「" "」";color:var(--ink);font-weight:600}.theo cite{font-style:normal;font-size:.84em;color:var(--muted)}
+.thLink{color:#97401f;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.thView{padding:22px 0;border-bottom:1px solid var(--rule)}
+.thView h4{margin:0 0 8px;font:600 19px/1.6 var(--serif);text-wrap:pretty}.thView p{margin:0;font-size:17px;line-height:1.95;color:var(--body);text-wrap:pretty}
+.thView .thHard{margin-top:12px;color:var(--ink)}.thHard span{margin-right:10px;font-size:14px;font-weight:600;color:#97401f}
+.thMore{margin-top:10px}
+.theoRow{position:relative;display:block;padding:14px 40px 14px 0;border-top:1px solid var(--rule);color:inherit;text-decoration:none;line-height:1.6}
+.theoRow small{display:inline-block;margin-right:10px;color:var(--muted);font-size:13.5px;font-weight:600}
 .theoRow strong{font-size:17px}.theoRow strong,.theoRow span{text-wrap:pretty}.theoRow span{display:block;color:var(--body);font-size:15px;line-height:1.7}
 .theoRow b{position:absolute;right:6px;top:50%;transform:translateY(-50%);color:#a34b26;font-size:18px}
 .theoRow:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(hover:hover){.theoRow:hover strong{text-decoration:underline;text-underline-offset:4px}}
-.theo>p:not(.eyebrow):not(.thRef){font-size:17px;line-height:1.95;color:var(--body);margin:0 0 14px;text-wrap:pretty}
-.theo h3{margin:30px 0 12px;font-size:19px;line-height:1.5}
-.theo q{quotes:"「" "」";color:#392f29;font-weight:600}.theo cite{font-style:normal;font-size:.84em;color:#7a5f4c}
-.thLink{color:#97401f;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
-.thViews{display:grid;gap:12px}.thView{background:#fffdf8;border-radius:12px;padding:18px 20px}
-.thView h4{margin:0 0 8px;font-size:17.5px;line-height:1.55;text-wrap:pretty}.thView p{margin:0;font-size:16.5px;line-height:1.9;color:var(--body);text-wrap:pretty}
-.thView .thHard{margin-top:12px;padding-top:12px;border-top:1px solid #eedfcb}.thHard span{display:block;font-size:13.5px;font-weight:600;color:#97401f;line-height:1.7}
-@media(min-width:851px){main:has(.theo){align-items:start}main:has(.theo) .recap{position:sticky;top:28px}}
-.thRef{margin:18px 0 12px;font-size:13.5px;line-height:1.8;color:#6b5444}.thRef a{color:#97401f}
-@media(max-width:560px){.thView{padding:16px 16px}.theo{padding:18px 16px 6px}.theoRow small{display:block;margin:0}}
+.thRef{margin:20px 0 34px;font-size:13.5px;line-height:1.8;color:var(--muted)}.thRef a{color:#97401f}
+@media(max-width:560px){.obs,.theo{margin-top:40px;padding-top:32px}.theoRow small{display:block;margin:0}.narrative+.narrative{margin-top:10px}.done .narrative{line-height:1.95}}
 .shareRow{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
 .shareBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 22px;border:1px solid #c9775a;border-radius:8px;color:#97401f;background:#fffdf8;font-size:16px;font-weight:600}
-@media(hover:hover){.shareBtn:hover{background:#fae5cf}}
+@media(hover:hover){.shareBtn:hover{background:#f1f4eb}}
