@@ -184,7 +184,13 @@ h1,h2,h3,h4,.think,.choice span,.theoRow *{text-wrap:wrap}
 @media(min-width:621px){.obs h1 .ml{display:inline}}
 .content>.quote{margin-top:20px}
 @media(min-width:851px){main{align-items:start}main>.art{position:sticky;top:28px}}
-.choice{min-height:56px}
+.choices{gap:13px}
+.choice{min-height:58px;padding:13px 18px;border:0;border-radius:15px;background:#fffefa;box-shadow:0 5px 14px #6b5a3a24,0 1px 3px #6b5a3a24,inset 0 1px 0 #fff;transition:box-shadow .16s,background .16s,transform .16s,opacity .3s,color .16s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.choice[aria-pressed=true]{border:0;background:#fffefa;color:#97401f}
+@media(hover:hover){.choice:hover{border:0;background:#fffefa;box-shadow:0 8px 20px #6b5a3a30,0 1px 3px #6b5a3a26,inset 0 1px 0 #fff}}
+.choices:not(.chosen) .choice:active,.choice.picked,.choice.picked:hover{background:#f2efe5;box-shadow:inset 3px 4px 9px #6b5a3a33,inset -3px -3px 8px #fff;transform:scale(.985)}
+.choice.picked{color:#97401f}
+.chosen .choice{cursor:default}.chosen .choice:not(.picked){opacity:.4}
 main.done{display:block;max-width:700px}
 .done .narrative{margin:0 0 18px;font-size:clamp(17px,1.35vw,18px);line-height:2}
 .done .topline{margin-bottom:22px}

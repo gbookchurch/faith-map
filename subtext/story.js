@@ -6,7 +6,9 @@ const id=Object.hasOwn(stories,asked)?asked:'01',S=stories[id];
 document.getElementById('aboutIntro').textContent=S.intro;
 if(id!=='01')story.classList.add('illustrated','ep'+id);
 // 選擇只留在這一頁的記憶體裡，不儲存也不送出。
-const picks=[];let step=0;
+const picks=[];let step=0,busy=false;
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+document.addEventListener('touchstart',()=>{},{passive:true}); // iPhone 要有這行，按下去才會有反應
 const P=(L,c='')=>L.map(t=>'<p class="narrative'+c+'">'+t+'</p>').join('');
 const headRow=(n,t)=>'<div class="topline"><p class="eyebrow">'+t+'</p><div class="progress" aria-label="第 '+(n+1)+' 段，共 3 段">'+[0,1,2].map(i=>'<i class="'+(i<n?'done':i===n?'now':'')+'"></i>').join('')+'<span>'+(n+1)+' / 3</span></div></div>';
 const back='<button class="back" data-action="back">回到上一幕</button>';
@@ -29,9 +31,13 @@ function render(n,first){
  if(!first){story.focus({preventScroll:true});window.scrollTo(0,0)}
 }
 story.addEventListener('click',e=>{
- const el=e.target.closest('button');if(!el||e.detail>1)return;
+ const el=e.target.closest('button');if(!el||e.detail>1||busy)return;
  if(el.dataset.action==='restart'){picks.length=0;render(0)}
  else if(el.dataset.action==='back')render(Math.max(0,step-1));
- else if(step<2&&el.dataset.choice!==undefined){const v=Number(el.dataset.choice);if(picks[step]!==v)picks.length=step;picks[step]=v;render(step+1)}
+ else if(step<2&&el.dataset.choice!==undefined){const v=Number(el.dataset.choice);if(picks[step]!==v)picks.length=step;picks[step]=v;
+  // 選了以後先凹進去停一下，再進到下一幕
+  busy=true;el.classList.add('picked');el.parentNode.classList.add('chosen');
+  story.querySelectorAll('[data-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b===el)));
+  setTimeout(()=>{busy=false;render(step+1)},calm.matches?120:480)}
 });
 render(0,true);
