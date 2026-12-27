@@ -114,3 +114,15 @@ nav button{gap:5px}
 @media(max-width:800px){.feature{background:linear-gradient(168deg,#fbf8f0 40%,#f8f1d5 62%,#cfe0cd 100%)}}
 .shelf .shareRow{border:0;margin:-24px 0 56px;padding:0}
 .shelf footer{gap:14px;flex-wrap:wrap}.shelf footer a{display:inline-flex;align-items:center;min-height:44px;color:#97401f;font-weight:600;font-size:15px}
+
+/* 互動圖鑑共同選單 */
+.shelf .k-tabs{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:0 0 clamp(22px,3vw,34px);padding:7px;border:0;border-radius:20px;background:#F2EFE5;box-shadow:inset 3px 4px 9px #6b5a3a2e,inset -3px -3px 8px #fff,0 1px 0 #fff}
+.shelf .k-tabs>:is(button,a){position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:50px;margin:0;padding:6px 4px;border:0;border-radius:14px;background:none;box-shadow:none;color:#3c3a34;font:inherit;text-align:center;text-decoration:none;cursor:pointer;transition:color .25s,transform .16s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.shelf .k-tabs svg{flex:none;width:21px;height:21px;color:#6f7a6d;transition:color .25s}.shelf .k-tabs b{font-size:15px;font-weight:700;line-height:1.35;white-space:nowrap;color:inherit}.shelf .k-tabs .k-s{display:none}
+.shelf .k-tabs>.active,.shelf .k-tabs>.active svg{color:#A33F2C}.shelf .k-tabs>.active{background:#FFFEFA;box-shadow:0 7px 16px #6b5a3a2b,0 1px 3px #6b5a3a26,inset 0 1px 0 #fff}
+.shelf .k-tabs>:is(button,a):active{transform:scale(.96)}.shelf .k-tabs>:focus-visible{outline:3px solid #A33F2C;outline-offset:1px}
+@media(hover:hover){.shelf .k-tabs>:is(button,a):hover,.shelf .k-tabs>:is(button,a):hover svg{color:#A33F2C}}
+@media(max-width:1180px){.shelf .k-tabs .k-l{display:none}.shelf .k-tabs .k-s{display:inline}}
+@media(max-width:700px){.shelf .k-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:5px;border-radius:18px;margin-bottom:22px}.shelf .k-tabs>:is(button,a){min-height:46px;gap:6px;border-radius:13px}.shelf .k-tabs svg{width:19px;height:19px}.shelf .k-tabs b{font-size:14.5px}}
+@media(max-width:350px){.shelf .k-tabs svg{display:none}}
+.shelf .k-tabs{max-width:1112px;margin:clamp(18px,2.2vw,28px) auto 0}
