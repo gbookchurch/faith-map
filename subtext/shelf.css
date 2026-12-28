@@ -31,7 +31,7 @@ em{font-style:normal}
 #titles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3%}
 .entry{width:100%;display:flex;align-items:center;text-align:left;gap:clamp(14px,1.4vw,21px);padding:19px 0;border-bottom:1px solid var(--rule)}
 .cover{display:block;position:relative;isolation:isolate;overflow:hidden;background:#faf8f1;flex:none;width:30%;max-width:112px;aspect-ratio:1;border-radius:9px}
-.cover:before{content:"";position:absolute;inset:-1%;background:url(pencil-covers.webp) no-repeat;background-size:400% 300%;background-position:calc(var(--x) * 100% / 3) calc(var(--y) * 50%);transition:transform .3s}
+.cover:before{content:"";position:absolute;inset:-1%;background:url(pencil-covers.webp?v=308) no-repeat;background-size:400% 300%;background-position:calc(var(--x) * 100% / 3) calc(var(--y) * 50%);transition:transform .3s}
 .entryTop{gap:10px;color:var(--muted);font-size:14px;line-height:1.4}
 .num{color:var(--accent);font:italic 17px/1.1 Georgia,serif;letter-spacing:.05em}
 .num:after{content:"";display:inline-block;margin-left:10px;width:5px;height:5px;border-radius:50%;background:#E9A04F;vertical-align:middle}
@@ -114,6 +114,9 @@ nav button{gap:5px}
 @media(max-width:800px){.feature{background:linear-gradient(168deg,#fbf8f0 40%,#f8f1d5 62%,#cfe0cd 100%)}}
 .shelf .shareRow{border:0;margin:-24px 0 56px;padding:0}
 .shelf footer{gap:14px;flex-wrap:wrap}.shelf footer a{display:inline-flex;align-items:center;min-height:44px;color:#97401f;font-weight:600;font-size:15px}
+.shelf .art{filter:none}.shelf .feature .art{background-position:left 17%}
+@media(max-width:800px){.shelf .feature .art{aspect-ratio:1.6;background-position:left 24%}}
+@media(max-width:560px){.shelf .feature .art{aspect-ratio:1.36;background-position:left 34%}}
 
 /* 互動圖鑑共同選單 */
 .shelf .k-tabs{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:0 0 clamp(22px,3vw,34px);padding:7px;border:0;border-radius:20px;background:#F2EFE5;box-shadow:inset 3px 4px 9px #6b5a3a2e,inset -3px -3px 8px #fff,0 1px 0 #fff}

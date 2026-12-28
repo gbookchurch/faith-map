@@ -17,7 +17,7 @@ header{border-bottom:1px solid var(--rule)}
 #about:hover,.back:hover{color:var(--accent)}
 main{outline:none;display:grid;grid-template-columns:1.03fr 1fr;gap:clamp(38px,5vw,84px);align-items:center;min-height:calc(100svh - 85px);padding:clamp(32px,6vh,88px) 0}
 .art,.cover::before{filter:saturate(130%)}
-.art{width:100%;aspect-ratio:1;overflow:hidden;background:#faf8f1 url(pencil-scenes.webp) left center/200% auto no-repeat;border-radius:14px}
+.art{width:100%;aspect-ratio:1;overflow:hidden;background:#faf8f1 url(pencil-scenes.webp?v=308) left center/200% auto no-repeat;border-radius:14px}
 .art.second{background-position:right center}
 .content,.recap,.art{min-width:0;animation:arrive .32s ease both}
 @keyframes arrive{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
@@ -108,9 +108,9 @@ h1{font-size:clamp(22px,6.8vw,31px);margin:10px 0 16px;letter-spacing:0}
 @media(max-width:560px){.homeLink{padding:9px 13px;font-size:15px}.libraryLink{font-size:14px;font-weight:500;text-decoration:underline;text-underline-offset:3px}}
 
 /* Each file is two square scenes, left then right. */
-.ep02 .art{background-image:url(pencil-02.webp)}
-.ep03 .art{background-image:url(pencil-03.webp)}
-.ep04 .art{background-image:url(pencil-04.webp)}
+.ep02 .art{background-image:url(pencil-02.webp?v=308)}
+.ep03 .art{background-image:url(pencil-03.webp?v=308)}
+.ep04 .art{background-image:url(pencil-04.webp?v=308)}
 .illustrated .art{background-position-y:44%}
 .ep03 .art{background-position-y:36%}
 .ep04 .art.second{background-position-y:44%}
@@ -122,11 +122,11 @@ h1{font-size:clamp(22px,6.8vw,31px);margin:10px 0 16px;letter-spacing:0}
 }
 
 /* Percentages are measured against the excess height of each half. */
-.ep05 .art{background-image:url(pencil-05.webp);background-position-y:35%}
+.ep05 .art{background-image:url(pencil-05.webp?v=308);background-position-y:35%}
 .ep05 .art.second{background-position-y:60%}
-.ep06 .art{background-image:url(pencil-06.webp);background-position-y:42%}
+.ep06 .art{background-image:url(pencil-06.webp?v=308);background-position-y:42%}
 .ep06 .art.second{background-position-y:30%}
-.ep07 .art{background-image:url(pencil-07.webp);background-position-y:54%}
+.ep07 .art{background-image:url(pencil-07.webp?v=308);background-position-y:54%}
 .ep07 .art.second{background-position-y:40%}
 @media(max-width:850px){
  :is(.ep05,.ep06,.ep07)>.art{aspect-ratio:1.4}
@@ -137,11 +137,11 @@ h1{font-size:clamp(22px,6.8vw,31px);margin:10px 0 16px;letter-spacing:0}
  .ep06 .record .art.second{background-position-y:17%}
 }
 
-.ep08 .art{background-image:url(pencil-08.webp);background-position-y:38%}
+.ep08 .art{background-image:url(pencil-08.webp?v=308);background-position-y:38%}
 .ep08 .art.second{background-position-y:45%}
-.ep09 .art{background-image:url(pencil-09.webp);background-position-y:22%}
+.ep09 .art{background-image:url(pencil-09.webp?v=308);background-position-y:22%}
 .ep09 .art.second{background-position-y:26%}
-.ep10 .art{background-image:url(pencil-10.webp);background-position-y:53%}
+.ep10 .art{background-image:url(pencil-10.webp?v=308);background-position-y:53%}
 .ep10 .art.second{background-position-y:28%}
 @media(max-width:850px){
  :is(.ep08,.ep09,.ep10)>.art{aspect-ratio:1.4}
@@ -154,9 +154,9 @@ h1{font-size:clamp(22px,6.8vw,31px);margin:10px 0 16px;letter-spacing:0}
  .ep10 .record .art.second{background-position-y:33%}
 }
 
-.ep11 .art{background-image:url(pencil-11.webp);background-position-y:52%}
+.ep11 .art{background-image:url(pencil-11.webp?v=308);background-position-y:52%}
 .ep11 .art.second{background-position-y:39%}
-.ep12 .art{background-image:url(pencil-12.webp);background-position-y:40%}
+.ep12 .art{background-image:url(pencil-12.webp?v=308);background-position-y:40%}
 .ep12 .art.second{background-position-y:41%}
 @media(max-width:850px){
  :is(.ep11,.ep12)>.art{aspect-ratio:1.4}
@@ -220,3 +220,39 @@ main.done{display:block;max-width:700px}
 .shareRow{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
 .shareBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 22px;border:1px solid #c9775a;border-radius:8px;color:#97401f;background:#fffdf8;font-size:16px;font-weight:600}
 @media(hover:hover){.shareBtn:hover{background:#f1f4eb}}
+/* 教會裡的潛台詞｜依每一幕的主體位置調整手機取景。接在原有樣式後。 */
+#story .art, .shelf .cover::before {filter:none}
+#story:not(.illustrated) .art:not(.second) { --scene-ratio:1.36; --scene-y:42% }
+#story:not(.illustrated) .art.second { --scene-ratio:1.36; --scene-y:37% }
+#story.ep02 .art:not(.second) { --scene-ratio:1.2; --scene-y:39% }
+#story.ep02 .art.second { --scene-ratio:1.2; --scene-y:74% }
+#story.ep03 .art:not(.second) { --scene-ratio:1.43; --scene-y:47% }
+#story.ep03 .art.second { --scene-ratio:1.43; --scene-y:38% }
+#story.ep04 .art:not(.second) { --scene-ratio:1.36; --scene-y:52% }
+#story.ep04 .art.second { --scene-ratio:1.36; --scene-y:50% }
+#story.ep05 .art:not(.second) { --scene-ratio:1.13; --scene-y:23% }
+#story.ep05 .art.second { --scene-ratio:1.13; --scene-y:76% }
+#story.ep06 .art:not(.second) { --scene-ratio:1.23; --scene-y:38% }
+#story.ep06 .art.second { --scene-ratio:1.23; --scene-y:60% }
+#story.ep07 .art:not(.second) { --scene-ratio:1.23; --scene-y:55% }
+#story.ep07 .art.second { --scene-ratio:1.23; --scene-y:55% }
+#story.ep08 .art:not(.second) { --scene-ratio:1.27; --scene-y:37% }
+#story.ep08 .art.second { --scene-ratio:1.27; --scene-y:48% }
+#story.ep09 .art:not(.second) { --scene-ratio:1.16; --scene-y:66% }
+#story.ep09 .art.second { --scene-ratio:1.16; --scene-y:34% }
+#story.ep10 .art:not(.second) { --scene-ratio:1.26; --scene-y:47% }
+#story.ep10 .art.second { --scene-ratio:1.26; --scene-y:52% }
+#story.ep11 .art:not(.second) { --scene-ratio:1.15; --scene-y:53% }
+#story.ep11 .art.second { --scene-ratio:1.15; --scene-y:43% }
+#story.ep12 .art:not(.second) { --scene-ratio:1.13; --scene-y:64% }
+#story.ep12 .art.second { --scene-ratio:1.13; --scene-y:48% }
+
+@media(max-width:850px) {
+  #story > .art {aspect-ratio:var(--scene-ratio,1.25);background-position-y:var(--scene-y,50%)}
+}
+@media(min-width:561px) {
+  #story .record .art {aspect-ratio:var(--scene-ratio,1.25);background-position-y:var(--scene-y,50%)}
+}
+@media(max-width:560px) {
+  #story .record .art {width:100%;aspect-ratio:1;height:auto;min-height:0;background-size:200% auto;align-self:center}
+}
