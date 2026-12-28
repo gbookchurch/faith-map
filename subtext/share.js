@@ -1,3 +1,5 @@
+// Ctrl / ⌘ K 開全站搜尋，跟主站一樣。
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();location.href=document.querySelector('.gb-search').href}});
 // 只分享這一頁的固定網址，不帶讀者的選擇。
 document.addEventListener('click',async e=>{
  const b=e.target.closest('.shareBtn');if(!b)return;

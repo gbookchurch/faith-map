@@ -28,7 +28,7 @@ function render(n,first){
  story.classList.toggle('done',n===2);
  story.innerHTML=n===2?ending():scene(n);
  document.title=(n===2?S.o:S.scenes[n].time)+'｜'+S.title+'｜教會裡的潛台詞';
- if(!first){story.focus({preventScroll:true});window.scrollTo(0,0)}
+ if(!first){story.focus({preventScroll:true});window.scrollTo(0,Math.max(0,document.querySelector('.gb-bar').offsetTop-(innerWidth>760?121:0)))}
 }
 story.addEventListener('click',e=>{
  const el=e.target.closest('button');if(!el||e.detail>1||busy)return;
