@@ -47,6 +47,15 @@ body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
 @media(min-width:701px) and (max-width:760px){.gb-local{padding-top:7px}}
 @media(max-width:600px){.gb a.gb-brand{gap:6px;font-size:14px}}
 @media(max-width:360px){.gb-in{height:64px;padding:0 10px}.gb a.gb-brand{font-size:13px}.gb-qi{display:none}.gb-in{gap:4px}.gb-bot a{font-size:10px}}
+/* 第二排分頁：淺綠標示，手機五項一次看得到 */
+.gb-local a:not(.on){color:#565f55}
+.gb.gb-local .on,.gb.gb-local .on:hover{background:#e5ecdf;color:#33553d;border-radius:9px}
+@media(max-width:760px){
+.gb-local{margin-top:12px;padding:6px 0}
+.gb-local .gb-w{display:grid;grid-template-columns:repeat(2,1fr) 1.44fr repeat(2,1fr);gap:2px;padding:0;overflow:visible}
+.gb-local a{justify-content:center;min-width:0;padding:5px 0;background:none;font-size:clamp(12px,3.4vw,14px);line-height:1.35}
+}
+@media(max-width:359px){.gb-local .gb-w{gap:1px}.gb-local a{font-size:12.5px}}
 /* 故事頁：回目錄、關於這個故事 */
 .gb-bar{display:flex;align-items:center;justify-content:space-between;width:min(89%,1190px);min-height:44px;margin:clamp(12px,1.6vw,20px) auto 0;font-size:15px}
 .gb-bar a{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:inherit;font-weight:700;text-decoration:none}
