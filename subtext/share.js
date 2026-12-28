@@ -1,3 +1,5 @@
+// 焦點外框只給 Tab 鍵操作
+for(const [t,k] of [['keydown',1],['pointerdown',0],['mousedown',0]])addEventListener(t,e=>{if(k&&e.key!=='Tab')return;document.documentElement.classList.toggle('kb',!!k)},true);
 // Ctrl / ⌘ K 開全站搜尋，跟主站一樣。
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();location.href=document.querySelector('.gb-search').href}});
 // 只分享這一頁的固定網址，不帶讀者的選擇。

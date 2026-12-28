@@ -125,4 +125,4 @@ nav button{gap:5px}
 @media(max-width:1180px){.shelf .k-tabs .k-l{display:none}.shelf .k-tabs .k-s{display:inline}}
 @media(max-width:700px){.shelf .k-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;padding:5px;border-radius:18px;margin-bottom:22px}.shelf .k-tabs>:is(button,a){min-height:46px;gap:6px;border-radius:13px}.shelf .k-tabs svg{width:19px;height:19px}.shelf .k-tabs b{font-size:14.5px}}
 @media(max-width:350px){.shelf .k-tabs svg{display:none}}
-.shelf .k-tabs{max-width:1112px;margin:clamp(18px,2.2vw,28px) auto 0}
+.shelf .k-tabs{max-width:1176px;margin:clamp(18px,2.2vw,28px) auto 0}

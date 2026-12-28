@@ -7,7 +7,7 @@ body,body.shelf{background:#fffdf9}
 .gb a:focus-visible{outline:3px solid #a84930;outline-offset:2px}
 .gb i{display:block;border-radius:50%}
 .gb-top{background:#fffdf9;border-bottom:1px solid #e8e0d3}
-.gb-in{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1320px;height:78px;margin:auto;padding:0 32px}
+.gb-in{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1240px;height:78px;margin:auto;padding:0 32px}
 .gb a.gb-brand{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:800;color:#24352c;white-space:nowrap}
 .gb-dots{display:flex;gap:4px}.gb-dots i{width:10px;height:10px;background:#dc684c}.gb-dots i:nth-child(2){background:#e9a04f}.gb-dots i:nth-child(3){background:#edc96e}.gb-dots i:nth-child(4){background:#7c9a7d}
 .gb-brand small{margin-left:8px;padding-left:12px;border-left:1px solid #e8e0d3;font-size:11px;font-weight:400;color:#626d76}
@@ -56,8 +56,15 @@ body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
 .gb-local a{justify-content:center;min-width:0;padding:5px 0;background:none;font-size:clamp(12px,3.4vw,14px);line-height:1.35}
 }
 @media(max-width:359px){.gb-local .gb-w{gap:1px}.gb-local a{font-size:12.5px}}
+@media(min-width:761px){
+.gb-nav .gb-w>:first-child:not(.on){padding-left:0}
+.gb-nav a.gb-search{padding-right:0}
+.gb-local .gb-w>:first-child:not(.on){padding-left:0}
+.st>.wrap.ix{max-width:1240px}
+}
+:root:not(.kb) :is(a,button,summary):is(:focus,:focus-visible){outline:none!important}
 /* 故事頁：回目錄、關於這個故事 */
-.gb-bar{display:flex;align-items:center;justify-content:space-between;width:min(89%,1190px);min-height:44px;margin:clamp(12px,1.6vw,20px) auto 0;font-size:15px}
+.gb-bar{display:flex;align-items:center;justify-content:space-between;width:min(100% - 64px,1176px);min-height:44px;margin:clamp(12px,1.6vw,20px) auto 0;font-size:15px}
 .gb-bar a{display:inline-flex;align-items:center;gap:7px;min-height:44px;color:inherit;font-weight:700;text-decoration:none}
 .gb-bar a svg{width:17px;height:17px}.gb-bar #about{min-height:44px}
 @media(hover:hover){.gb-bar :is(a,button):hover{color:var(--accent)}}
@@ -65,6 +72,7 @@ body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
 #contents{scroll-margin-top:calc(28px + var(--gbbar))}
 @media(min-width:851px){main>.art{top:calc(var(--gbbar) + 20px)!important}}
 .tocHead #historyBtn{order:3;display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:15px;color:inherit;white-space:nowrap}
-.k-wrap{width:calc(100% - 64px);max-width:1112px;margin:28px auto 0}.shelf .k-wrap .k-tabs{margin:0}
+.k-wrap{width:calc(100% - 64px);max-width:1176px;margin:28px auto 0}.shelf .k-wrap .k-tabs{margin:0}
 @media(max-width:1272px){.k-wrap{margin-top:max(22.500px,2.2vw)}}
 @media(max-width:760px){.k-wrap{width:calc(100% - 32px);margin-top:18px}}
+@media(min-width:851px){.mast,main,.shelf main,.shelf footer{width:min(100% - 64px,1176px)}}

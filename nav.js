@@ -26,3 +26,5 @@ const LOCAL=[["beyond", "知識首頁"], ["beyond/tools", "互動圖鑑"], ["bey
  };
  document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();location.href=document.querySelector('.gb-search').href}});
 })();
+// 焦點外框只給 Tab 鍵操作
+for(const [t,k] of [['keydown',1],['pointerdown',0],['mousedown',0]])addEventListener(t,e=>{if(k&&e.key!=='Tab')return;document.documentElement.classList.toggle('kb',!!k)},true);
