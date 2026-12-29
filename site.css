@@ -2449,6 +2449,9 @@ body[data-view=beyond]:has(#tw) .ed-shell>.ed-top{position:sticky!important;top:
 #nav#nav .nav-secondary>:is(button,a:where(.bt)):first-of-type:not(.active):not(.selected):not([aria-current]){padding-left:0!important}
 }
 @media(min-width:761px){.v131-card strong{text-wrap:wrap!important}.v131-card strong .v150-p{display:inline-block}}
+.boot #root{min-height:100vh}.boot .hero,.boot .compact-hero{display:none!important}.boot .footer{visibility:hidden}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root){display:none}::view-transition-new(root){animation:none}
 
 /* 靜態文章頁專用 */
 :where(a.bt){display:inline-block;text-decoration:none;color:inherit;font:inherit;text-align:inherit;cursor:pointer}

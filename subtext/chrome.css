@@ -76,3 +76,6 @@ body{padding-bottom:calc(69px + env(safe-area-inset-bottom))}
 @media(max-width:1272px){.k-wrap{margin-top:max(22.500px,2.2vw)}}
 @media(max-width:760px){.k-wrap{width:calc(100% - 32px);margin-top:18px}}
 @media(min-width:851px){.mast,main,.shelf main,.shelf footer{width:min(100% - 64px,1176px)}}
+/* 換頁不閃白 */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root){display:none}::view-transition-new(root){animation:none}
