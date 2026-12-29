@@ -434,10 +434,10 @@ const stories={
    },
    {
     "time": "主日禮拜後",
-    "alt": "阿哲指著譜架上細小的鉛筆記號，戴眼鏡的琴手靠過來看。",
+    "alt": "阿哲指著樂譜上一個用紅色圈起來的音，戴眼鏡的琴手靠過來看。",
     "p": [
      "早上你一個音都沒彈錯。散會後，阿哲在台前收譜架，看看旁邊沒人，才向你招了<span class=\"nb\">招手。</span>",
-     "他攤開上週彩排用的譜，指著副歌前面一個小小的鉛筆記號。你的譜上沒有那個<span class=\"nb\">記號。</span>"
+     "他攤開上週彩排用的譜，指著副歌前面一個用紅筆圈起來的音。你的譜上沒有那個<span class=\"nb\">記號。</span>"
     ],
     "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">上禮拜是我</span><span class=\"ph\">臨時改了調，</span></span></span><span class=\"ln\"><span class=\"ph\">忘了跟你講。</span></span><span class=\"ln\"><span class=\"ph\">大家怪你的時候，</span></span><span class=\"ln\"><span class=\"ph\">我不敢出聲。」</span></span>",
     "ask": "<span class=\"ph\">大家還在走廊上聊天。</span><span class=\"ph\">你會怎麼說？</span>",
