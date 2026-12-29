@@ -12,7 +12,7 @@ const stories={
      "剛才報告時間，代禱事項裡也念到你的名字。你走到外面的長椅坐下，打開手機，看見落選通知。信只有<span class=\"nb\">四行。</span>",
      "朋友坐到你旁邊，看完，把手機還<span class=\"nb\">給你。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">哎唷，</span><span class=\"ph\">沒關係啦。</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">上帝有祂</span><span class=\"ph\">最好的安排。」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">哎唷，</span><span class=\"ph\">沒關係啦。</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">上帝有祂</span><span class=\"ph\">最好的安排。<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">你會怎麼接這句話？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>嗯，</span><span class=\"ph\">應該是吧。」</span></span><span class=\"ph\">我也想相信是這樣。</span>",
@@ -32,7 +32,7 @@ const stories={
      "手機響了，是那家公司。<i class=\"op\">「</i>不好意思，原本錄取的人臨時不來了。請問你下個月可以上班嗎？」你站在窗邊，連說了三次<span class=\"nb\">可以。</span>",
      "消息傳得很快，小組長馬上打來，聲音比你還興奮。你卻想起小組裡另一個人。她找工作找了一年多，上禮拜才苦笑著說：<i class=\"op\">「</i>不要再幫我代禱了啦，我都不好意<span class=\"nb\">思了。」</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">你看吧！</span></span><span class=\"ln\"><span class=\"ph\">我就說上帝有安排！</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">今晚你一定要上來</span><span class=\"ph\">作見證！」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">你看吧！</span></span><span class=\"ln\"><span class=\"ph\">我就說上帝有安排！</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">今晚你一定要上來</span><span class=\"ph\">作見證！<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">今晚，</span><span class=\"ph\">你會怎麼說這件事？</span></span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>我落選，</span><span class=\"ph\">又錄取了。</span></span><span class=\"ph\">這真的是上帝的安排。」</span>",
@@ -70,7 +70,7 @@ const stories={
      "公司要調你去台南，升一級，明天下午以前答覆。這幾天你睡前都為這件事禱告，昨晚禱告完，心裡第一次靜了<span class=\"nb\">下來。</span>",
      "吃飯的時候你說：<i class=\"op\">「</i>我禱告完，覺得很平安耶。」另一半放下筷子，沒有說話。他爸爸兩年前中風，每個星期三，都是他陪著去市場，再去<span class=\"nb\">復健。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我也有禱告啊。</span></span><span class=\"ln\"><span class=\"ph\">可是我一想到要搬，</span></span><span class=\"ln\"><span class=\"ph\">就整晚睡不著。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我也有禱告啊。</span></span><span class=\"ln\"><span class=\"ph\">可是我一想到要搬，</span></span><span class=\"ln\"><span class=\"ph\">就整晚睡不著。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">兩個人都禱告了，</span><span class=\"ph\">感受卻相反。</span></span><span class=\"ph\">你先想到什麼？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">他是不是還放不下，</span><span class=\"ph\">才會聽不清楚？</span></span>",
@@ -90,7 +90,7 @@ const stories={
      "早餐吃到一半，他把手機推過來：<i class=\"op\">「</i>這間你看一下。」是台南的公寓，客廳外有你一直想要的小陽台。他查到半夜兩點，連附近的復健診所都查<span class=\"nb\">好了。</span>",
      "你這才知道，他也在想辦法讓這件事成真。菜籃擱在桌邊。今天是星<span class=\"nb\">期三。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我也想去啊。</span></span><span class=\"ln\"><span class=\"ph\">可是我們搬走，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">星期三誰陪我爸</span><span class=\"ph\">去市場？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我也想去啊。</span></span><span class=\"ln\"><span class=\"ph\">可是我們搬走，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">星期三誰陪我爸</span><span class=\"ph\">去市場？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">下午就要回覆公司了。</span><span class=\"ph\">你會怎麼決定？</span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>那就去。</span><span class=\"ph\"><span class=\"ph\">爸爸的事，</span><span class=\"ph\">我們一起想辦法。」</span></span>",
@@ -129,7 +129,7 @@ const stories={
      "他在小組帶了三年查經。去年你爸爸開刀，是他號召大家排班陪你。這些你都<span class=\"nb\">記得。</span>",
      "咖啡剛送來，他往前傾，說他為你們的事禁食禱告了<span class=\"nb\">三天。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我跟你說，</span></span><span class=\"ln\"><span class=\"ph\">上帝告訴我，</span></span><span class=\"ln\"><span class=\"ph\">祂希望我們交往。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我跟你說，</span></span><span class=\"ln\"><span class=\"ph\">上帝告訴我，</span></span><span class=\"ln\"><span class=\"ph\">祂希望我們交往。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">你會怎麼回他？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>我上禮拜就說了，</span><span class=\"ph\">我只想當朋友。」</span></span>",
@@ -149,7 +149,7 @@ const stories={
      "小組長傳來一段語音，四十七秒。原來他已經先找小組長談過了。小組長的聲音好溫柔：<i class=\"op\">「</i>他真的是很愛主的弟兄啦，你不要那麼快就把門關起<span class=\"nb\">來嘛。」</span>",
      "你往上滑群組，看到下週的服事表。你們兩個排在同<span class=\"nb\">一天。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">他在等你的答覆耶。</span></span><span class=\"ln\"><span class=\"ph\">要不要我找一天，</span></span><span class=\"ln\"><span class=\"ph\">陪你們一起禱告？」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">他在等你的答覆耶。</span></span><span class=\"ln\"><span class=\"ph\">要不要我找一天，</span></span><span class=\"ln\"><span class=\"ph\">陪你們一起禱告？<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">你會怎麼處理這段語音？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>我已經回答過了，</span><span class=\"ph\">請不要再幫他問了。」</span></span>",
@@ -187,7 +187,7 @@ const stories={
      "牧師問你，明年願不願意接阿玲的班，當小組長。大學那年你差點離開教會，是他每個禮拜約你吃麵，一路陪你走<span class=\"nb\">回來。</span>",
      "可是媽媽上個月開始洗腎，一週三次，都是你接送。你把行事曆翻開，一格一格指給他看：<i class=\"op\">「</i>這天、這天，還有這天。」牧師沉默了一<span class=\"nb\">會兒。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">弟兄啊，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">有時候，</span><span class=\"ph\">我們也要學習順服。」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">弟兄啊，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">有時候，</span><span class=\"ph\">我們也要學習順服。<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">聽到這句話，</span><span class=\"ph\">你心裡的反應是什麼？</span></span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">他看過我最慘的時候，</span><span class=\"ph\">搞不好他真的看得比我遠。</span></span>",
@@ -207,7 +207,7 @@ const stories={
      "你提早到了，阿玲一個人在排椅子。這個小組她帶了十一年。你一直以為，她要退下來是因為<span class=\"nb\">累了。</span>",
      "她攤開手，是教室的鑰匙。<i class=\"op\">「</i>牧師叫我月底交給你，說我也該休息了。」她笑著說，眼睛卻紅了<span class=\"nb\">一圈。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我還想帶啊！</span></span><span class=\"ln\"><span class=\"ph\">我只是問牧師，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">能不能找人</span><span class=\"ph\">輪流來開門？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我還想帶啊！</span></span><span class=\"ln\"><span class=\"ph\">我只是問牧師，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">能不能找人</span><span class=\"ph\">輪流來開門？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">同工會十分鐘後開始。</span><span class=\"ph\">你會怎麼做？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">我現在就去找牧師，</span><span class=\"ph\">把她這句話講給他聽。</span></span>",
@@ -245,7 +245,7 @@ const stories={
      "你跟小恩一起準備了兩年，明天放榜。去年她差一分。這一年她每天晨禱，還抄完了整卷<span class=\"nb\">詩篇。</span>",
      "聚會快結束了，台上的姊妹拿起麥克風，請明天要看榜的人站起來跟著她宣告。她當年也是這樣，後來考<span class=\"nb\">上了。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">來，</span><span class=\"ph\">大聲說！</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">我相信上帝</span><span class=\"ph\">一定會讓我考上！」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">來，</span><span class=\"ph\">大聲說！</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">我相信上帝</span><span class=\"ph\">一定會讓我考上！<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">全場的人都看著你們。</span><span class=\"ph\">你會怎麼做？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">豁出去了，</span><span class=\"ph\">跟著大聲喊！</span></span>",
@@ -265,7 +265,7 @@ const stories={
      "榜單上有你的名字。小恩的名字，你來回找了<span class=\"nb\">四遍。</span>",
      "你們照約定去了常吃的冰店。她把芒果推到一旁，冰化了一半。你的手機一直震，是昨晚那位姊妹：<i class=\"op\">「</i>聽說你上榜了！！下禮拜上台分享好<span class=\"nb\">不好？」</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">我昨天也有</span><span class=\"ph\">跟著喊耶。</span></span></span><span class=\"ln\"><span class=\"ph\">是不是我信心不夠？」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">我昨天也有</span><span class=\"ph\">跟著喊耶。</span></span></span><span class=\"ln\"><span class=\"ph\">是不是我信心不夠？<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">你會怎麼回答她？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>不是啦，</span><span class=\"ph\">這跟信心沒有關係。」</span></span>",
@@ -303,7 +303,7 @@ const stories={
      "這間店開了二十年。你失業那年常來，他每天多給你一顆滷蛋。你說不用啦，他都說：<i class=\"op\">「</i>煮太<span class=\"nb\">多了。」</span>",
      "今天是最後一天。傍晚下起雨，你替他撐傘，等他把鐵門拉下來。他把鑰匙收進口袋，走到路口才<span class=\"nb\">開口。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">大家都跟我說，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">凡事都有</span><span class=\"ph\">上帝的美意。</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">欸，</span><span class=\"ph\">你也這樣覺得嗎？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">大家都跟我說，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">凡事都有</span><span class=\"ph\">上帝的美意。</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">欸，</span><span class=\"ph\">你也這樣覺得嗎？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">雨很大，</span><span class=\"ph\">他在等你說話。</span></span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>我覺得有啦。</span><span class=\"ph\"><span class=\"ph\">只是現在，</span><span class=\"ph\">我也看不出來。」</span></span>",
@@ -323,7 +323,7 @@ const stories={
      "你去他新上班的餐館吃午飯。他穿著別人店裡的圍裙，收碗還是一樣快，一看到你就說：<i class=\"op\">「</i>我昨天去接女兒放學欸！她念書到現在，第<span class=\"nb\">一次。」</span>",
      "教會的人聽了都說：<i class=\"op\">「</i>你看，這就是美意啊！」他講到這裡，突然不講了，往窗外看了<span class=\"nb\">一眼。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">其實走以前</span><span class=\"ph\">那家店門口比較快。</span></span></span><span class=\"ln\"><span class=\"ph\">可是我每天，</span></span><span class=\"ln\"><span class=\"ph\">都多繞一條街。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">其實走以前</span><span class=\"ph\">那家店門口比較快。</span></span></span><span class=\"ln\"><span class=\"ph\">可是我每天，</span></span><span class=\"ln\"><span class=\"ph\">都多繞一條街。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">他說了兩件事。</span><span class=\"ph\">你想先接哪一件？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>女兒看到你，</span><span class=\"ph\">有沒有嚇一跳？」</span></span>",
@@ -361,7 +361,7 @@ const stories={
      "她來你家吃飯。你們同一個小組八年，你當過她的<span class=\"nb\">伴娘。</span>",
      "她決定離婚的事，上個月在小組裡傳開了，大家一見面就勸她回去。上星期還有人握著她的手說：<i class=\"op\">「</i>姊妹，我們是愛罪人，恨惡罪。」她把湯匙擱在碗邊，笑了<span class=\"nb\">一下。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">他們都說很愛我。</span></span><span class=\"ln\"><span class=\"ph\">可是到現在，</span></span><span class=\"ln\"><span class=\"ph\">沒有一個人問我，</span></span><span class=\"ln\"><span class=\"ph\">為什麼想離開。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">他們都說很愛我。</span></span><span class=\"ln\"><span class=\"ph\">可是到現在，</span></span><span class=\"ln\"><span class=\"ph\">沒有一個人問我，</span></span><span class=\"ln\"><span class=\"ph\">為什麼想離開。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">你也是小組的人。</span><span class=\"ph\">你也還沒有問過。</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>對不起，</span><span class=\"ph\">我也沒有問。</span></span><span class=\"ph\">妳想說嗎？」</span>",
@@ -381,7 +381,7 @@ const stories={
      "知道原因以後，你沒辦法再用以前的心情看你們那張合<span class=\"nb\">照了。</span>",
      "小組長在群組裡問：<i class=\"op\">「</i>這個星期天，我們一起去她家，讓她感受到愛，好不好？」底下已經七個人喊<span class=\"nb\">「+1<i class=\"cl\">」</i></span>。手機又震了一下，是她的<span class=\"nb\">私訊。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">可以幫我跟大家說</span><span class=\"ph\">先不要來嗎？</span></span></span><span class=\"ln\"><span class=\"ph\">那天吃飯講的事，</span></span><span class=\"ln\"><span class=\"ph\">我只想讓妳知道。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">可以幫我跟大家說</span><span class=\"ph\">先不要來嗎？</span></span></span><span class=\"ln\"><span class=\"ph\">那天吃飯講的事，</span></span><span class=\"ln\"><span class=\"ph\">我只想讓妳知道。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">群組裡的人都在等你回。</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">在群組打：</span><span class=\"ph\">「她希望大家先不要去。」</span></span><span class=\"ph\">其他的不解釋。</span>",
@@ -419,7 +419,7 @@ const stories={
      "明早輪到你彈琴。你躺了兩個小時，腦中一直重播上週彩排。主領停下來，當著全團的面說：<i class=\"op\">「</i>這裡練幾次了，怎麼還<span class=\"nb\">彈錯？」</span>",
      "你在這個團彈了五年。從那天起，你一坐到琴前，手就發冷。你傳訊息給團裡的阿哲，說你睡不著。他很快就<span class=\"nb\">回了。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">這是屬靈爭戰！</span></span><span class=\"ln\"><span class=\"ph\">你先不要想太多，</span></span><span class=\"ln\"><span class=\"ph\">我馬上為你禱告。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">這是屬靈爭戰！</span></span><span class=\"ln\"><span class=\"ph\">你先不要想太多，</span></span><span class=\"ln\"><span class=\"ph\">我馬上為你禱告。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">看著手機，</span><span class=\"ph\">你心裡怎麼想？</span></span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>你現在可以打給我嗎？</span><span class=\"ph\">我們一起禱告。」</span>",
@@ -439,7 +439,7 @@ const stories={
      "早上你一個音都沒彈錯。散會後，阿哲在台前收譜架，看看旁邊沒人，才向你招了<span class=\"nb\">招手。</span>",
      "他攤開上週彩排用的譜，指著副歌前面一個用紅筆圈起來的音。你的譜上沒有那個<span class=\"nb\">記號。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">上禮拜是我</span><span class=\"ph\">臨時改了調，</span></span></span><span class=\"ln\"><span class=\"ph\">忘了跟你講。</span></span><span class=\"ln\"><span class=\"ph\">大家怪你的時候，</span></span><span class=\"ln\"><span class=\"ph\">我不敢出聲。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">上禮拜是我</span><span class=\"ph\">臨時改了調，</span></span></span><span class=\"ln\"><span class=\"ph\">忘了跟你講。</span></span><span class=\"ln\"><span class=\"ph\">大家怪你的時候，</span></span><span class=\"ln\"><span class=\"ph\">我不敢出聲。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">大家還在走廊上聊天。</span><span class=\"ph\">你會怎麼說？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>沒關係啦，</span><span class=\"ph\">謝謝你跟我講。」</span></span>",
@@ -477,7 +477,7 @@ const stories={
      "女兒拿著節目單爬到你腿上。這是她第一次上台唱歌，她把靠走道的位子圈起來：<i class=\"op\">「</i>這個是爸<span class=\"nb\">爸的！」</span>",
      "你答應過要去，現在才發現，那天剛好是教會營會。闖關活動你連續帶了三年，今年有六十幾個孩子報名。你在同工群組問：<i class=\"op\">「</i>這次我可以請假嗎？」過了十分鐘，才有<span class=\"nb\">人回。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">弟兄，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">要先求</span><span class=\"ph\">祂的國和祂的義啊！」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">弟兄，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">要先求</span><span class=\"ph\">祂的國和祂的義啊！<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">你盯著這句話看了很久。</span>",
     "c": [
      "<span class=\"ph\">他說得也對。</span><span class=\"ph\"><span class=\"ph\">那六十個，</span><span class=\"ph\">也是別人家的孩子。</span></span>",
@@ -497,7 +497,7 @@ const stories={
      "今晚終於有同工出聲：<i class=\"op\">「</i>闖關我來啦，你去陪女兒。」他剛當爸爸，孩子才四<span class=\"nb\">個月。</span>",
      "你剛放下手機，女兒已經把餐椅拉到客廳，拿著一支紙筒，指了指靠窗的<span class=\"nb\">位子。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">爸爸，</span></span><span class=\"ln\"><span class=\"ph\">你現在坐這裡好不好？</span></span><span class=\"ln\"><span class=\"ph\">我想先唱給你聽！」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">爸爸，</span></span><span class=\"ln\"><span class=\"ph\">你現在坐這裡好不好？</span></span><span class=\"ln\"><span class=\"ph\">我想先唱給你聽！<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">你坐了下來，</span><span class=\"ph\">心裡還掛著明天。</span></span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>那就拜託你了。」</span><span class=\"ph\">明天我去坐她圈起來的位子。</span>",
@@ -535,7 +535,7 @@ const stories={
      "今晚讀路加福音第十八章。耶穌請一位富有的官員賣掉所有財產，分給窮人，再來跟隨祂。帶查經的人說：<i class=\"op\">「</i>這是對他說的啦，重點是我們<span class=\"nb\">的心。」</span>",
      "大家鬆了一口氣，有人開始收講義。你也鬆了一口氣，你上個月才付了房子的頭期款。坐你旁邊的同學沒有動。他把書翻回去，手指壓在那一<span class=\"nb\">行上。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">聖經不是</span><span class=\"ph\">寫得很清楚嗎？</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">為什麼我們</span><span class=\"ph\">可以不用照做？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\"><span class=\"ph\">聖經不是</span><span class=\"ph\">寫得很清楚嗎？</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">為什麼我們</span><span class=\"ph\">可以不用照做？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">大家都停下來了。</span><span class=\"ph\">你會怎麼反應？</span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>不能這樣讀啦，</span><span class=\"ph\">經文要看上下文。」</span></span>",
@@ -555,7 +555,7 @@ const stories={
      "他留下來收便當盒。<i class=\"op\">「</i>那個人今天又來問，有沒有多的便當可以帶走。」這幾週都這樣。沒有人問過為什麼，大家只是默默多訂<span class=\"nb\">一個。</span>",
      "他把最後一盒放到桌邊。你們班有一筆旅費，存了兩年，說好明年春天一起去<span class=\"nb\">聖地。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我一直在想，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">我們存的</span><span class=\"ph\">那筆旅費，</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">能不能拿一點</span><span class=\"ph\">出來幫他？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">我一直在想，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">我們存的</span><span class=\"ph\">那筆旅費，</span></span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">能不能拿一點</span><span class=\"ph\">出來幫他？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">他看著你，</span><span class=\"ph\">等你回答。</span></span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>那是大家的錢欸，</span><span class=\"ph\">下禮拜提出來一起決定。」</span></span>",
@@ -593,7 +593,7 @@ const stories={
      "才剛坐下來喝茶，阿姨就打來：<i class=\"op\">「</i>聽說妳要換工作喔？」這件事你只跟哥哥說過，還特別交代他：<i class=\"op\">「</i>先不要講。」三年前你分手，也是親戚先知<span class=\"nb\">道的。</span>",
      "媽媽勸你饒恕哥哥。你說好，只是以後有些事想留給自己。媽媽放下杯子。爸爸走了以後，她最怕的就是這個家<span class=\"nb\">散掉。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">妳要饒恕他啊。</span></span><span class=\"ln\"><span class=\"ph\">都說原諒了，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">怎麼還有事</span><span class=\"ph\">瞞著他？」</span></span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">妳要饒恕他啊。</span></span><span class=\"ln\"><span class=\"ph\">都說原諒了，</span></span><span class=\"ln\"><span class=\"ph\"><span class=\"ph\">怎麼還有事</span><span class=\"ph\">瞞著他？<i class=\"qc\">」</i></span></span></span>",
     "ask": "<span class=\"ph\">你會怎麼回媽媽？</span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>我原諒他了。</span><span class=\"ph\">可是我還沒辦法相信他。」</span>",
@@ -613,7 +613,7 @@ const stories={
      "哥哥傳來訊息：<i class=\"op\">「</i>對不起啦，妳明明有交代，我還是跟阿姨講了。我剛剛有打給她，叫她不要再講出去。」他很少<span class=\"nb\">道歉。</span>",
      "你想起小時候下雨，他騎腳踏車載你上學，雨衣都給你穿。正要回覆，手機又<span class=\"nb\">響了。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">對了，</span></span><span class=\"ln\"><span class=\"ph\">妳上禮拜去面試，</span></span><span class=\"ln\"><span class=\"ph\">後來怎麼樣？」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">對了，</span></span><span class=\"ln\"><span class=\"ph\">妳上禮拜去面試，</span></span><span class=\"ln\"><span class=\"ph\">後來怎麼樣？<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\">你看著這一行字。</span>",
     "c": [
      "<span class=\"ph\"><i class=\"op\">「</i>謝謝你打給阿姨。</span><span class=\"ph\"><span class=\"ph\">面試的事，</span><span class=\"ph\">我先不講喔。」</span></span>",
@@ -651,7 +651,7 @@ const stories={
      "「我現在沒有在信了。」以前陪你受洗的阿傑說得很平淡，像在講他搬家了。整桌安靜了幾秒，有人趕快問，甜點要不要<span class=\"nb\">加點。</span>",
      "散場後，他背起背包，沿著教堂旁的小路往公車站走。你想起當年，他每週搭兩班公車來陪你讀聖經。你會信主，有一半是因為他。旁邊一位同學看著他的背影，說了<span class=\"nb\">句話。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">真正得救的人，</span></span><span class=\"ln\"><span class=\"ph\">不會離開上帝啦。」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">真正得救的人，</span></span><span class=\"ln\"><span class=\"ph\">不會離開上帝啦。<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">聽到這句話，</span><span class=\"ph\">你心裡先冒出什麼念頭？</span></span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\">亂講，</span><span class=\"ph\">他那時候明明是真的信！</span></span>",
@@ -671,7 +671,7 @@ const stories={
      "你追上阿傑，兩個人像以前一樣坐到最後一排。<i class=\"op\">「</i>也沒發生什麼大事啦。」他說，就是有一年，他發現自己每次禱告都像對著牆講話。他撐了三年，然後就不<span class=\"nb\">撐了。</span>",
      "他從背包裡拿出一張照片。那天你剛受完洗，頭髮還在滴水，兩個人笑得眼睛都瞇起<span class=\"nb\">來了。</span>"
     ],
-    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">那天唱的詩歌，</span></span><span class=\"ln\"><span class=\"ph\">我到現在還會唱欸。</span></span><span class=\"ln\"><span class=\"ph\">你還留著這張嗎？」</span></span>",
+    "q": "<span class=\"ln\"><i class=\"qo\">「</i><span class=\"ph\">那天唱的詩歌，</span></span><span class=\"ln\"><span class=\"ph\">我到現在還會唱欸。</span></span><span class=\"ln\"><span class=\"ph\">你還留著這張嗎？<i class=\"qc\">」</i></span></span>",
     "ask": "<span class=\"ph\"><span class=\"ph\">還有四站，</span><span class=\"ph\">他就要下車了。</span></span>",
     "c": [
      "<span class=\"ph\"><span class=\"ph\"><i class=\"op\">「</i>你那時候，</span><span class=\"ph\">怎麼都沒跟我們說？」</span></span>",

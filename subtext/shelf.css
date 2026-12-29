@@ -31,7 +31,7 @@ em{font-style:normal}
 #titles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3%}
 .entry{width:100%;display:flex;align-items:center;text-align:left;gap:clamp(14px,1.4vw,21px);padding:19px 0;border-bottom:1px solid var(--rule)}
 .cover{display:block;position:relative;isolation:isolate;overflow:hidden;background:#faf8f1;flex:none;width:30%;max-width:112px;aspect-ratio:1;border-radius:9px}
-.cover:before{content:"";position:absolute;inset:-1%;background:url(pencil-covers.webp?v=322) no-repeat;background-size:400% 300%;background-position:calc(var(--x) * 100% / 3) calc(var(--y) * 50%);transition:transform .3s}
+.cover:before{content:"";position:absolute;inset:-1%;background:url(pencil-covers.webp?v=323) no-repeat;background-size:400% 300%;background-position:calc(var(--x) * 100% / 3) calc(var(--y) * 50%);transition:transform .3s}
 .entryTop{gap:10px;color:var(--muted);font-size:14px;line-height:1.4}
 .num{color:var(--accent);font:italic 17px/1.1 Georgia,serif;letter-spacing:.05em}
 .num:after{content:"";display:inline-block;margin-left:10px;width:5px;height:5px;border-radius:50%;background:#E9A04F;vertical-align:middle}
