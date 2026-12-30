@@ -1,12 +1,13 @@
 // 名詞頁、小專題頁共用。以後要改上方選單的文字、順序或連結，改下面兩行，只要上傳這個檔案，三百多頁會一起更新。
-const MAIN=[["overview", "首頁"], ["fear", "有趣發現"], ["axes", "大家怎麼想"], ["groups", "教會對對碰"], ["beyond", "光譜之外"]];
+const MAIN=[["overview", "首頁"], ["axes", "整體結果"], ["groups", "教會之間"], ["beyond", "光譜之外"], ["share", "做張圖卡"]];
 const LOCAL=[["beyond", "知識首頁"], ["beyond/tools", "互動圖鑑"], ["beyond/people", "思想背後的人"], ["beyond/features", "深入閱讀"], ["beyond/scope", "關於圖鑑"]];
 (()=>{
  const root=document.querySelector('.gb-brand').getAttribute('href');
  const sync=(box,list)=>{
   const links=[...box.querySelectorAll('a:not(.gb-search)')],key=a=>a.getAttribute('href').split('#')[1];
   if(JSON.stringify(links.map(a=>[key(a),a.textContent.trim()]))===JSON.stringify(list))return;
-  const on=links.find(a=>a.matches('.on')),old=on&&key(on),icon=Object.fromEntries(links.map(a=>[key(a),a.querySelector('svg')]));icon.fear??=icon.insights??icon.playground;
+  const on=links.find(a=>a.matches('.on')),old=on&&key(on),icon=Object.fromEntries(links.map(a=>[key(a),a.querySelector('svg')]));
+  if(box.matches('.gb-bot')&&!icon.share){const t=document.createElement('template');t.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 4"/><circle cx="15.5" cy="9" r="1.5"/></svg>';icon.share=t.content.firstChild}
   const end=box.querySelector('.gb-search');links.forEach(a=>a.remove());
   list.forEach(([h,t])=>{const a=document.createElement('a'),s=document.createElement('span');a.href=root+'#'+h;s.textContent=t;if(icon[h])a.append(icon[h]);a.append(s);if(h===old){a.className='on';a.setAttribute('aria-current','true')}box.insertBefore(a,end)});
  };
