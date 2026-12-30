@@ -28,3 +28,6 @@ const LOCAL=[["beyond", "知識首頁"], ["beyond/tools", "互動圖鑑"], ["bey
 })();
 // 焦點外框只給 Tab 鍵操作
 for(const [t,k] of [['keydown',1],['pointerdown',0],['mousedown',0]])addEventListener(t,e=>{if(k&&e.key!=='Tab')return;document.documentElement.classList.toggle('kb',!!k)},true);
+// 參考文獻收進抽屜，預設關閉
+document.querySelectorAll('section.v187-sources').forEach(s=>{const h=s.querySelector('h2');if(!h||s.closest('#faith-compare,#faith-tree'))return;const d=document.createElement('details'),m=document.createElement('summary');d.className='v187-sources v327-refs';d.id=s.id;m.innerHTML='本頁參考文獻<small>'+s.querySelectorAll('li').length+' 筆</small>';h.remove();d.append(m,...s.childNodes);s.replaceWith(d)});
+document.querySelectorAll('details.v187-sources[open]:not([id])').forEach(d=>{d.open=false;d.classList.add('v327-refs')});
