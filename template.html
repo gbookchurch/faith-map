@@ -3038,8 +3038,202 @@ body[data-view=insights] #nav.nav .nav-secondary{display:flex!important;flex-wra
 body[data-view=insights] #nav.nav .nav-secondary button{white-space:nowrap!important;min-height:44px!important;color:#595c50!important;border-radius:0!important;border:0!important;border-bottom:2px solid transparent!important;background:none!important;font-size:clamp(12px,3.57vw,15px)!important;padding:7px 2px!important}
 body[data-view=insights] #nav.nav .nav-secondary button.active{color:#a54127!important;border-bottom-color:#a54127!important}
 }
+</style><style id="spectrum-edition">
+#spPage{--sp-ink:#294333;--sp-red:#aa492d;--sp-border:#e6decc;--sp-serif:"Noto Serif CJK TC","Songti TC","Noto Serif TC",serif;--sp-num:Georgia,"Times New Roman",serif;--sp-pic:76px;--sp-pad:26px;--sp-gap:18px;--sp-columns:var(--sp-pic) 125px minmax(100px,1fr) 150px 105px 22px;max-width:1090px;margin:10px auto 36px;color:var(--sp-ink);font-variant-numeric:tabular-nums;font-size:16px}
+#spPage.sp-groups{--sp-columns:var(--sp-pic) 112px 155px minmax(75px,1fr) 170px 117px 22px}
+#spPage *{box-sizing:border-box;min-width:0}
+#spPage .sp-head,#spPage .sp-view,#spPage .sp-bottom,#spPage .sp-detail-title,#spPage .sp-actions,#spPage .sp-ends,#spPage .sp-filter,#spPage .sp-extra>summary,#spPage .sp-scores>summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#spPage .sp-head{margin:18px 0;flex-wrap:wrap}
+#spPage h1{font:700 clamp(27px,2.7vw,38px)/1.35 var(--sp-serif);margin:0;letter-spacing:.02em;color:var(--sp-ink)}
+#spPage .sp-head>span,#spPage .sp-count,#spPage .sp-detail-title span{color:#655c48;font-size:16px}
+#spPage button,#spPage select{cursor:pointer;min-height:44px;color:#324e38;font-size:16px;line-height:1.5;border:0;background:none;font-weight:650;box-shadow:none;padding:8px 12px;margin:0}
+#spPage select{border:1px solid #d3c8b5;border-radius:9px;background:#fffdf7;max-width:100%;width:246px;min-height:49px}
+#spPage summary{list-style:none;cursor:pointer}
+#spPage summary::-webkit-details-marker{display:none}
+#spPage :is(button,select,summary):focus-visible{outline:3px solid #be603b;outline-offset:-3px}
+#spPage .sp-panel{background:#fffdf7;border:1px solid var(--sp-border);border-radius:18px;overflow:hidden}
+#spPage .sp-columns,#spPage .sp-item>summary{display:grid;grid-template-columns:var(--sp-columns);align-items:center;column-gap:var(--sp-gap);padding:10px var(--sp-pad)}
+#spPage .sp-columns{background:#f5eedf;color:#675943;font-size:15px;font-weight:650;line-height:1.45;padding-block:12px}
+#spPage .sp-columns>span:first-child{grid-column:1/3}
+#spPage .sp-columns>span:nth-last-child(2),#spPage .sp-columns>span:last-child{text-align:right}
+#spPage .sp-item{border-top:1px solid var(--sp-border);margin:0}
+#spPage .sp-item>summary{line-height:1.45;transition:background-color .14s}
+#spPage .sp-item[open]>summary,#spPage .sp-item>summary:hover{background:#faf1df}
+#spPage .sp-art{background-image:url('assets/axis-scenes.webp');background-size:300% 200%;background-repeat:no-repeat;mix-blend-mode:multiply;width:var(--sp-pic);aspect-ratio:1;display:block}
+#spPage .sp-name{font:700 clamp(19px,1.78vw,23px)/1.4 var(--sp-serif);letter-spacing:.015em;color:#233d2c}
+#spPage .sp-band{display:grid;gap:7px}
+#spPage .sp-stack{display:flex;height:17px;overflow:hidden;border-radius:5px;background:#ebe5d6}
+#spPage .sp-ends{font-weight:500;font-size:14px;line-height:1.4;color:#6a604e}
+#spPage .sp-class{font-weight:700;font-size:18px;text-align:right}
+#spPage .sp-peak,#spPage .sp-diff{font:700 clamp(27px,2.55vw,34px)/1 var(--sp-num);text-align:right;color:#aa4c30;letter-spacing:-.025em}
+#spPage .sp-arrow{width:21px;height:21px;color:#5a674d;transition:transform .16s}
+#spPage details[open]>summary>.sp-arrow{transform:rotate(180deg)}
+#spPage .sp-toggle{display:inline-flex;gap:3px;padding:3px;border-radius:11px;background:#f3ede2}
+#spPage .sp-toggle button{border-radius:9px;padding-inline:17px;white-space:nowrap}
+#spPage .sp-toggle button[aria-pressed=true]{background:#34563e;color:#fffdf7}
+#spPage .sp-options{background:none;padding:0;gap:16px}
+#spPage .sp-options button{border-radius:0;color:#716652;padding:8px 2px;border-bottom:2px solid transparent}
+#spPage .sp-options button[aria-pressed=true]{background:none;color:var(--sp-red);border-color:currentColor}
+#spPage .sp-view{margin-bottom:10px}
+#spPage .sp-count b{font:700 23px/1.1 var(--sp-num);color:var(--sp-ink)}
+#spPage .sp-count span{margin-left:14px}
+#spPage.sp-groups .sp-class{font-size:17px;text-align:left;color:#485744}
+#spPage .sp-pair{display:grid;grid-template-columns:1fr 1fr;gap:13px;text-align:right;font-weight:700}
+#spPage .sp-pair span:first-child{color:#a74b2b}
+#spPage .sp-pair span:last-child{color:#436b4d}
+#spPage summary .sp-pair{font-size:17px}
+#spPage .sp-pair em,#spPage .sp-diff em{display:none;font-style:normal}
+#spPage .sp-diff{color:#294333;font-size:25px}
+#spPage .sp-empty{grid-column:3/-2;color:#746b57}
+#spPage .sp-two,#spPage .sp-tracks{display:grid;gap:5px}
+#spPage .sp-track{display:block;position:relative;height:8px;background:#ede8da;border-radius:4px;overflow:hidden}
+#spPage .sp-track i{display:block;height:100%;border-radius:inherit}
+#spPage .sp-blank{background:repeating-linear-gradient(-45deg,#e7dfd2,#e7dfd2 2px,transparent 2px,transparent 5px)}
+#spPage .sp-inside{padding:16px var(--sp-pad) 20px;background:#fffefa;border-top:1px solid var(--sp-border)}
+#spPage .sp-inside>*{max-width:820px;margin-inline:auto}
+#spPage .sp-detail-title h3,#spPage .sp-inside h4{margin:0;color:var(--sp-ink);font:700 20px/1.55 var(--sp-serif)}
+#spPage .sp-table{padding:6px 0 14px}
+#spPage .sp-tr,#spPage .sp-th{display:grid;grid-template-columns:180px 1fr 95px 110px;align-items:center;gap:8px 15px;text-align:right;line-height:1.4;font-size:16px;padding:10px 0}
+#spPage .sp-compare :is(.sp-tr,.sp-th){grid-template-columns:180px 1fr 95px 95px 85px}
+#spPage .sp-tracks{grid-area:1/2}
+#spPage .sp-tr>span:first-child,#spPage .sp-th>span:first-child{text-align:left}
+#spPage .sp-th>span:first-child{grid-column:span 2}
+#spPage .sp-th{font-size:14px;color:#6e634e;border-bottom:1px solid var(--sp-border)}
+#spPage small{display:block;font-weight:400;color:#756950;font-size:13px;line-height:1.5}
+#spPage .sp-tr+.sp-tr{border-top:1px solid #f0ebdf}
+#spPage .sp-lab i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+#spPage .is-key{font-weight:700}
+#spPage .sp-compare .sp-tr>span:nth-child(2){color:#a74b2b}
+#spPage .sp-compare .sp-tr>span:nth-child(3){color:#436b4d}
+#spPage .sp-scores{background:#f7f5eb;border-radius:12px;padding:0 18px}
+#spPage .sp-scores[open]{padding-bottom:18px}
+#spPage .sp-scores>summary,#spPage .sp-extra>summary,#spPage .sp-notes>summary{font-weight:650;min-height:48px;padding:10px 0}
+#spPage .sp-stats{display:flex;align-items:center;flex-wrap:wrap;gap:5px 20px;font-size:15px}
+#spPage .sp-hist{margin-top:10px}
+#spPage .sp-hist>div{display:grid;grid-template-columns:60px 1fr 70px 78px;gap:10px;align-items:center;font-size:15px;padding:5px 0;text-align:right}
+#spPage .sp-hist>div>span:first-child{text-align:left}
+#spPage .sp-inside h4{margin:15px 0 7px;font-size:17px}
+#spPage .sp-sub{display:grid;grid-template-columns:1fr auto;gap:6px;font-size:15px;margin:12px 0}
+#spPage .sp-sub>div{grid-column:1/-1;height:7px;background:linear-gradient(90deg,#da7e50,#ebcd82,#648566);border-radius:5px;position:relative}
+#spPage .sp-sub i{position:absolute;top:50%;transform:translate(-50%,-50%);border:2px solid white;border-radius:50%;width:15px;height:15px;background:#294333;box-shadow:0 1px 4px #42351c38}
+#spPage .sp-actions{margin-top:10px;justify-content:flex-end}
+#spPage .sp-actions button{border:1px solid #d9dece;border-radius:10px;font-size:15px}
+#spPage .sp-actions button:hover{background:#f1f3ea}
+#spPage .sp-extra{border-bottom:1px solid var(--sp-border);padding:6px var(--sp-pad);margin:0}
+#spPage .sp-extra .sp-table{max-width:820px;margin:auto}
+#spPage .sp-bottom{align-items:flex-start;margin:10px 3px}
+#spPage .sp-bottom button{color:var(--sp-red);font-size:15px;white-space:nowrap;padding-inline:0}
+#spPage .sp-notes>summary{font-size:15px;line-height:1.6;color:#5d624e;width:fit-content}
+#spPage .sp-notes>summary:before{content:'＋ ';font-weight:bold}
+#spPage .sp-notes[open]>summary:before{content:'− '}
+#spPage p{font-size:15px;line-height:1.75;color:#5d624e;margin:6px 0 12px;max-width:700px}
+@media(max-width:1030px){
+#spPage{--sp-gap:12px;--sp-pad:18px;--sp-pic:65px;--sp-columns:var(--sp-pic) 100px 1fr 115px 90px 20px}
+#spPage.sp-groups{--sp-columns:var(--sp-pic) 94px 120px 1fr 143px 108px 20px}
+#spPage .sp-name{font-size:19px}
+#spPage .sp-class,#spPage.sp-groups .sp-class{font-size:16px}
+#spPage .sp-toggle button{padding-inline:10px;font-size:15px}
+#spPage select{width:224px}
+#spPage .sp-columns{font-size:14px}
+}
+@media(max-width:850px){
+#spPage{--sp-pic:63px;--sp-pad:15px;--sp-gap:10px}
+#spPage .sp-head{margin:12px 0}
+#spPage .sp-columns{display:none}
+#spPage .sp-item:first-of-type{border:0}
+#spPage .sp-panel{border-radius:14px}
+#spPage .sp-item>summary{grid-template-columns:var(--sp-pic) 1fr auto auto 17px;grid-template-rows:auto auto;row-gap:7px;padding-block:10px}
+#spPage .sp-item>summary>.sp-arrow{grid-area:1/5/3/6;width:18px}
+#spPage .sp-art{grid-area:1/1/3/2}
+#spPage .sp-band{grid-area:2/2/3/5;gap:2px}
+#spPage .sp-stack{height:9px}
+#spPage .sp-ends{font-size:13px}
+#spPage .sp-peak{font-size:24px}
+#spPage .sp-name{font-size:18px}
+#spPage .sp-class{font-size:15px}
+#spPage .sp-filter{width:100%;justify-content:flex-start;flex-wrap:wrap;gap:8px}
+#spPage .sp-pair{grid-area:2/2/3/5;display:flex;gap:16px;font-size:15px!important;line-height:1.2;text-align:left}
+#spPage .sp-pair em,#spPage .sp-diff em{display:inline;font:500 13px/1.25 sans-serif;letter-spacing:0}
+#spPage .sp-diff{font-size:20px;grid-area:1/4/2/5}
+#spPage .sp-two{grid-area:3/2/4/5;gap:3px}
+#spPage .sp-two .sp-track{height:4px}
+#spPage.sp-groups .sp-item>summary{grid-template-columns:var(--sp-pic) auto 1fr auto 17px;grid-template-rows:auto auto auto;row-gap:6px;column-gap:9px}
+#spPage.sp-groups .sp-art{grid-row:1/4}
+#spPage.sp-groups .sp-item>summary>.sp-arrow{grid-row:1/4}
+#spPage.sp-groups .sp-class{font-weight:500;font-size:15px}
+#spPage .sp-tr,#spPage .sp-th{grid-template-columns:1fr 72px 90px;gap:7px}
+#spPage .sp-compare :is(.sp-tr,.sp-th){grid-template-columns:1fr 72px 68px 60px}
+#spPage .sp-tracks{grid-area:2/1/3/-1;gap:3px}
+#spPage .sp-tracks .sp-track{height:6px}
+#spPage .sp-th>span:first-child{grid-column:1}
+#spPage .sp-empty{grid-area:1/3/3/5;text-align:right}
+}
+@media(max-width:580px){
+#spPage{--sp-pad:12px;--sp-pic:55px;--sp-gap:7px}
+#spPage h1{font-size:24px;letter-spacing:0}
+#spPage .sp-head>span,#spPage .sp-detail-title span{font-size:14px}
+#spPage .sp-filter>*{width:100%;max-width:none}
+#spPage .sp-filter button{flex:1}
+#spPage select{min-height:45px}
+#spPage .sp-view{gap:6px;margin-bottom:9px}
+#spPage .sp-count{font-size:14px;line-height:1.4}
+#spPage .sp-count b{font-size:18px}
+#spPage .sp-count span{display:block;margin:1px 0 0}
+#spPage .sp-options{gap:8px}
+#spPage .sp-options button{padding:4px 3px;font-size:14px}
+#spPage .sp-item>summary{padding-block:11px;row-gap:4px}
+#spPage .sp-name{font-size:17px}
+#spPage .sp-peak{font-size:22px}
+#spPage .sp-class,#spPage.sp-groups .sp-class{font-size:14px}
+#spPage.sp-groups .sp-item>summary{grid-template-columns:var(--sp-pic) 1fr auto 16px;grid-template-rows:auto auto auto auto;column-gap:8px;row-gap:3px}
+#spPage.sp-groups .sp-art{grid-area:1/1/5/2}
+#spPage.sp-groups .sp-item>summary>.sp-arrow{grid-area:1/4/5/5}
+#spPage .sp-diff{grid-area:1/3/2/4}
+#spPage.sp-groups .sp-class{grid-area:2/2/3/4;font-size:15px;font-weight:650}
+#spPage .sp-pair{grid-area:3/2/4/4;margin:1px 0 3px}
+#spPage .sp-two{grid-area:4/2/5/4}
+#spPage .sp-tr,#spPage .sp-th{font-size:14px;grid-template-columns:1fr 57px 72px}
+#spPage .sp-compare :is(.sp-tr,.sp-th){grid-template-columns:1fr 62px 51px 46px;gap:5px}
+#spPage .sp-th{font-size:13px}
+#spPage .sp-inside{padding-bottom:12px}
+#spPage .sp-actions{justify-content:space-between;gap:4px}
+#spPage .sp-actions button{padding-inline:9px;font-size:14px}
+#spPage .sp-detail-title h3{font-size:18px}
+#spPage .sp-scores{padding-inline:10px}
+#spPage .sp-stats{gap:4px 9px;font-size:14px}
+#spPage .sp-hist>div{grid-template-columns:47px 1fr 50px 60px;font-size:13px;gap:4px}
+#spPage .sp-bottom{margin:8px 0;gap:4px}
+#spPage .sp-bottom button,#spPage .sp-notes>summary{font-size:14px}
+}
+@media(max-width:374px){
+#spPage{--sp-pic:43px;--sp-gap:5px;--sp-pad:9px}
+#spPage .sp-head{gap:6px}
+#spPage h1{font-size:21px}
+#spPage .sp-name{font-size:16px}
+#spPage .sp-class{font-size:13px}
+#spPage .sp-peak{font-size:20px}
+#spPage .sp-ends{font-size:12px}
+#spPage .sp-pair{gap:8px}
+#spPage .sp-options button{font-size:13px}
+#spPage .sp-compare :is(.sp-tr,.sp-th){grid-template-columns:1fr 57px 45px 41px;font-size:13px}
+#spPage .sp-detail-title h3{font-size:16px}
+}
+#spPage .sp-bottom>button{flex:none}
+@media(max-width:850px){#spPage .sp-item>summary:has(.sp-empty) :is(.sp-name,.sp-empty){grid-row:1/4;align-self:center}}
+@media(max-width:580px){#spPage .sp-item>summary:has(.sp-empty) :is(.sp-name,.sp-empty){grid-row:1/5}#spPage.sp-groups .sp-empty{grid-column:3/4}}
+#spPage .sp-notes[open]{flex:auto;min-width:0}
+@media(max-width:850px){
+#spPage .sp-bottom:has(.sp-notes[open]){flex-direction:column;gap:0}
+#spPage .sp-notes[open]{width:100%}
+}
+
+@media(max-width:690px){
+body:is([data-view=axes],[data-view=groups]) #nav.nav .nav-secondary{display:flex!important;flex-wrap:nowrap!important;justify-content:space-between;gap:0!important;padding:4px 0!important;border:0!important;overflow-x:auto}
+body:is([data-view=axes],[data-view=groups]) #nav.nav .nav-secondary button{white-space:nowrap!important;min-height:44px!important;color:#595c50!important;border-radius:0!important;border:0!important;border-bottom:2px solid transparent!important;background:none!important;font-size:clamp(12px,3.57vw,15px)!important;padding:7px 2px!important}
+body:is([data-view=axes],[data-view=groups]) #nav.nav .nav-secondary button.active{color:#a54127!important;border-bottom-color:#a54127!important}
+}
 </style></head><body data-view="overview"><script>/* V3.11 從別的頁面進來時，先畫好選單外框 */
-{const h=location.hash.slice(1).replace(/^playground\b/,'insights').split('/'),T={"insights": "observe", "fear": "observe", "share": "observe", "axes": "explore", "heatmap": "explore", "questions": "explore", "groups": "community", "compare": "community", "matrix": "community"};if(T[h[0]]||h[0]==='beyond'){const v=h[0];document.body.dataset.view=v;document.documentElement.classList.add('boot');window.BOOT=[v,T[v]||'beyond',h]}else{const l=document.createElement('link'),m=matchMedia('(max-width:600px)').matches;l.rel='preload';l.as='image';l.imageSrcset=m?'main-home-m.webp':'main-home-1100.webp 1100w,main-home.webp 1672w';if(!m)l.imageSizes='(max-width:1240px) 88vw,1035px';l.fetchPriority='high';document.head.append(l)}}</script><a class="skip-link" href="#root">跳至主要內容</a><header class="top"><div class="top-inner"><div class="brand"><span class="dots" aria-hidden="true"><i style="background:#dc684c"></i><i style="background:#e9a04f"></i><i style="background:#edc96e"></i><i style="background:#7c9a7d"></i></span>教會小本本 <small>基督徒光譜觀測站</small></div><a class="quizlink" href="https://gbookchurch.github.io/christian-spectrum/" target="_blank" rel="noopener" title="另開新分頁，前往完整測驗"><span class="v246-qi" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="v246-ql">做完整測驗</span><span class="v246-qs">做測驗</span><svg class="v246-qa" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a><button class="v54-brand-search" data-open-search aria-label="開啟全站搜尋"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>找一找</button></div></header><main class="wrap"><nav class="nav" aria-label="統計頁面" id="nav"></nav><div class="hero v28-hero"><div class="fh-copy"><h1>原來，基督徒有<span>這麼多種！</span></h1><p class="fh-meta"><b>6</b> 大信仰光譜 <i aria-hidden="true">×</i><span class="v28-sr">，</span> <b id="fhTotal">18,684</b> 份回應</p><div class="fh-act"><button type="button" class="fh-main" data-tab="axes">查看光譜統計</button><button type="button" class="fh-sub" data-tab="beyond">探索光譜之外</button></div></div><picture class="fh-pic"><source media="(max-width:600px)" srcset="main-home-m.webp" width="960" height="712"><img class="fh-img" src="main-home.webp" srcset="main-home-1100.webp 1100w,main-home.webp 1672w" sizes="(max-width:1240px) 88vw,1035px" width="1672" height="941" alt="" loading="lazy"></picture><div hidden><svg id="art" viewBox="0 0 440 245" aria-hidden="true"></svg></div><span id="total" hidden></span><span id="period" hidden></span></div><div class="compact-hero"><b>基督徒光譜觀測站</b><span>原來，基督徒有這麼多種！ · V3.33</span></div><div id="root" tabindex="-1" style="scroll-margin-top:80px"></div></main><script>
+{const h=location.hash.slice(1).replace(/^playground\b/,'insights').split('/'),T={"insights": "observe", "fear": "observe", "share": "observe", "axes": "explore", "heatmap": "explore", "questions": "explore", "groups": "community", "compare": "community", "matrix": "community"};if(T[h[0]]||h[0]==='beyond'){const v=h[0];document.body.dataset.view=v;document.documentElement.classList.add('boot');window.BOOT=[v,T[v]||'beyond',h]}else{const l=document.createElement('link'),m=matchMedia('(max-width:600px)').matches;l.rel='preload';l.as='image';l.imageSrcset=m?'main-home-m.webp':'main-home-1100.webp 1100w,main-home.webp 1672w';if(!m)l.imageSizes='(max-width:1240px) 88vw,1035px';l.fetchPriority='high';document.head.append(l)}}</script><a class="skip-link" href="#root">跳至主要內容</a><header class="top"><div class="top-inner"><div class="brand"><span class="dots" aria-hidden="true"><i style="background:#dc684c"></i><i style="background:#e9a04f"></i><i style="background:#edc96e"></i><i style="background:#7c9a7d"></i></span>教會小本本 <small>基督徒光譜觀測站</small></div><a class="quizlink" href="https://gbookchurch.github.io/christian-spectrum/" target="_blank" rel="noopener" title="另開新分頁，前往完整測驗"><span class="v246-qi" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="v246-ql">做完整測驗</span><span class="v246-qs">做測驗</span><svg class="v246-qa" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a><button class="v54-brand-search" data-open-search aria-label="開啟全站搜尋"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>找一找</button></div></header><main class="wrap"><nav class="nav" aria-label="統計頁面" id="nav"></nav><div class="hero v28-hero"><div class="fh-copy"><h1>原來，基督徒有<span>這麼多種！</span></h1><p class="fh-meta"><b>6</b> 大信仰光譜 <i aria-hidden="true">×</i><span class="v28-sr">，</span> <b id="fhTotal">18,684</b> 份回應</p><div class="fh-act"><button type="button" class="fh-main" data-tab="axes">查看光譜統計</button><button type="button" class="fh-sub" data-tab="beyond">探索光譜之外</button></div></div><picture class="fh-pic"><source media="(max-width:600px)" srcset="main-home-m.webp" width="960" height="712"><img class="fh-img" src="main-home.webp" srcset="main-home-1100.webp 1100w,main-home.webp 1672w" sizes="(max-width:1240px) 88vw,1035px" width="1672" height="941" alt="" loading="lazy"></picture><div hidden><svg id="art" viewBox="0 0 440 245" aria-hidden="true"></svg></div><span id="total" hidden></span><span id="period" hidden></span></div><div class="compact-hero"><b>基督徒光譜觀測站</b><span>原來，基督徒有這麼多種！ · V3.34</span></div><div id="root" tabindex="-1" style="scroll-margin-top:80px"></div></main><script>
 if(window.BOOT){const S={"nav":"<div class=\"nav-primary\"><div class=\"nav-group\"><button data-category=\"home\" class=\"\">首頁<\/button><button data-category=\"observe\" class=\"\">有趣發現<\/button><button data-category=\"explore\" class=\"\">大家怎麼想<\/button><button data-category=\"community\" class=\"\">教會對對碰<\/button><button data-category=\"beyond\" class=\"\">光譜之外<\/button><\/div><button class=\"nav-search\" data-open-search=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"><\/circle><path d=\"m16 16 5 5\"><\/path><\/svg><span>找一找<\/span><kbd>Ctrl / ⌘ K<\/kbd><\/button><\/div><div class=\"nav-secondary\"><\/div>","bot":"<button data-category=\"home\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 10 9-7 9 7v10H4V10M9 20v-6h6v6\"><\/path><\/svg><span>首頁<\/span><\/button><button data-category=\"observe\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h6l2 2 2-2h6v15h-6l-2 2-2-2H4zM12 6v15\"><\/path><\/svg><span>有趣發現<\/span><\/button><button data-category=\"explore\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 20h16M6 17v-5m6 5V5m6 12V9\"><\/path><\/svg><span>大家怎麼想<\/span><\/button><button data-category=\"community\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3\"><\/circle><path d=\"M3 20v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5v1\"><\/path><\/svg><span>教會對對碰<\/span><\/button><button data-category=\"beyond\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v18M3 12h18M6 6l12 12M18 6 6 18\"><\/path><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"white\"><\/circle><\/svg><span>光譜之外<\/span><\/button>","ed":"<div class=\"ed-top\"><div class=\"ed-local-nav\" role=\"navigation\" aria-label=\"光譜之外分頁\"><button data-ed-home=\"\" class=\"\">知識首頁<\/button><button data-ed-tool=\"tree\" class=\"\">互動圖鑑<\/button><button data-v20-view=\"people\" class=\"\">思想背後的人<\/button><button data-v131-feat=\"\" class=\"v74-deep \">深入閱讀<\/button><button data-ed-topic=\"scope\" class=\"\">關於圖鑑<\/button><\/div><label class=\"ed-search\"><span aria-hidden=\"true\">⌕<\/span><input id=\"ed-query\" type=\"search\" value=\"\" placeholder=\"搜尋神學名詞或主題\" aria-label=\"搜尋神學名詞或主題\"><\/label><\/div>","tabs":"<nav class=\"k-tabs\" aria-label=\"互動圖鑑選單\"><button type=\"button\" data-k-mode=\"tree\" class=\"\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"4.5\" r=\"2\"><\/circle><circle cx=\"5\" cy=\"19\" r=\"2\"><\/circle><circle cx=\"19\" cy=\"19\" r=\"2\"><\/circle><path d=\"M12 6.5V17M12 10c0 3-7 2-7 7M12 10c0 3 7 2 7 7\"><\/path><circle cx=\"12\" cy=\"19\" r=\"2\"><\/circle><\/svg><b><span class=\"k-l\">宗派演化樹<\/span><span class=\"k-s\">宗派樹<\/span><\/b><\/button><button type=\"button\" data-k-mode=\"timeline\" class=\"\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"><\/circle><path d=\"M12 7v5l3.5 2\"><\/path><\/svg><b><span class=\"k-l\">兩千年時間軸<\/span><span class=\"k-s\">時間軸<\/span><\/b><\/button><a class=\"k-go\" href=\"subtext/\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 14H9l-4 3.5V14H4a1.500 1.500 0 0 1-1.500-1.500v-6A1.500 1.500 0 0 1 4 5Z\"><\/path><path d=\"M20.500 9v7.500A1.500 1.500 0 0 1 19 18v2.500L16 18h-4\"><\/path><\/svg><b><span class=\"k-l\">教會裡的潛台詞<\/span><span class=\"k-s\">潛台詞<\/span><\/b><\/a><button type=\"button\" data-k-mode=\"compare\" class=\"\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.500\" y=\"5.500\" width=\"8\" height=\"14\" rx=\"1.600\" transform=\"rotate(-7 6 12)\"><\/rect><rect x=\"13.500\" y=\"4.500\" width=\"8\" height=\"14\" rx=\"1.600\" transform=\"rotate(7 17 12)\"><\/rect><\/svg><b><span class=\"k-l\">神學名詞對對碰<\/span><span class=\"k-s\">對對碰<\/span><\/b><\/button><button type=\"button\" data-k-mode=\"daily\" class=\"\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"><\/circle><path d=\"M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700\"><\/path><\/svg><b><span class=\"k-l\">每日一個名詞<\/span><span class=\"k-s\">每日名詞<\/span><\/b><\/button><button type=\"button\" data-k-mode=\"card\" class=\"\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.500\"><\/rect><circle cx=\"8.500\" cy=\"9.500\" r=\"1.600\"><\/circle><path d=\"m4 18 5.500-5 3.500 3 3-2.500 4.500 4\"><\/path><\/svg><b><span class=\"k-l\">知識分享卡<\/span><span class=\"k-s\">分享卡<\/span><\/b><\/button><\/nav>","sec":{"observe":"<span class=\"nav-label\">有趣發現<\/span><button data-tab=\"insights\" class=\"\">有趣的發現<\/button><button data-tab=\"fear\" class=\"\">最珍惜的信仰<\/button><button data-tab=\"share\" class=\"\">做張圖卡<\/button>","explore":"<span class=\"nav-label\">大家怎麼想<\/span><button data-tab=\"axes\" class=\"\">大家的信仰光譜<\/button><button data-tab=\"heatmap\" class=\"\">兩種觀點碰在一起<\/button><button data-tab=\"questions\" class=\"\">一題一題看<\/button>","community":"<span class=\"nav-label\">教會對對碰<\/span><button data-tab=\"groups\" class=\"\">各教會怎麼想<\/button><button data-tab=\"compare\" class=\"\">教會對對碰<\/button><button data-tab=\"matrix\" class=\"\">教會光譜一覽<\/button>"}},[v,c,h]=BOOT,on=(t,a,k='active')=>t.replace(a+' class="',a+' class="'+k+' '),q=x=>document.querySelector(x);
 q('#nav').innerHTML=on(S.nav,'data-category="'+c+'"').replace('<div class="nav-secondary"></div>','<div class="nav-secondary">'+(S.sec[c]?on(S.sec[c],'data-tab="'+v+'"'):'')+'</div>');
 if(v==='beyond'){const p=h[1]||'',tool=p==='tools',mode=h[2]||'tree',i=!p?'data-ed-home=""':tool?'data-ed-tool="tree"':p==='people'?'data-v20-view="people"':/^(features|comics)$/.test(p)?'data-v131-feat=""':p==='scope'?'data-ed-topic="scope"':'';
@@ -3056,7 +3250,7 @@ q('#root').innerHTML='<section class="section"><div class="ed-shell" data-v54-vi
 <div class="v88-footerbase">
 <div class="v89-footer-brand"><span class="v89-footer-dots" aria-hidden="true"><i style="--dot:#DC684C"></i><i style="--dot:#E9A04F"></i><i style="--dot:#EDC96E"></i><i style="--dot:#7C9A7D"></i></span>教會小本本</div>
 <nav class="v88-footerlinks" aria-label="網站頁尾導覽"><a class="v55-quiz-footer" href="https://gbookchurch.github.io/christian-spectrum/" target="_blank" rel="noopener noreferrer">做完整測驗 ↗</a><a href="#beyond">光譜之外</a><a href="term/">神學名詞總表</a><a href="read/">小專題總表</a><a href="#method">資料與方法</a><span>自願填答樣本・公開彙整統計</span></nav>
-<div class="v88-legal"><p><strong>© 2026 教會小本本｜基督徒光譜觀測站</strong><span class="v88-version">V3.33</span></p><p>本站原創圖文及網站設計保留所有權利。引用資料與外部資源之權利歸各原權利人所有。</p></div>
+<div class="v88-legal"><p><strong>© 2026 教會小本本｜基督徒光譜觀測站</strong><span class="v88-version">V3.34</span></p><p>本站原創圖文及網站設計保留所有權利。引用資料與外部資源之權利歸各原權利人所有。</p></div>
 </div>
 </div></footer><nav class="bottom-nav" id="bottomNav" aria-label="手機主要導覽"></nav><script>if(window.BOOT)document.getElementById('bottomNav').innerHTML="<button data-category=\"home\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 10 9-7 9 7v10H4V10M9 20v-6h6v6\"><\/path><\/svg><span>首頁<\/span><\/button><button data-category=\"observe\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 4h6l2 2 2-2h6v15h-6l-2 2-2-2H4zM12 6v15\"><\/path><\/svg><span>有趣發現<\/span><\/button><button data-category=\"explore\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 20h16M6 17v-5m6 5V5m6 12V9\"><\/path><\/svg><span>大家怎麼想<\/span><\/button><button data-category=\"community\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8\" r=\"3\"><\/circle><path d=\"M3 20v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5v1\"><\/path><\/svg><span>教會對對碰<\/span><\/button><button data-category=\"beyond\" class=\"\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v18M3 12h18M6 6l12 12M18 6 6 18\"><\/path><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"white\"><\/circle><\/svg><span>光譜之外<\/span><\/button>".replace('data-category="'+BOOT[1]+'" class="','data-category="'+BOOT[1]+'" class="active ')</script><dialog class="site-search" id="siteSearch" aria-labelledby="searchTitle"><div class="search-top"><div class="search-title"><h2 id="searchTitle">今天想找什麼？</h2><form method="dialog"><button aria-label="關閉搜尋">關閉</button></form></div><label class="small" for="siteQuery">搜尋題目、專題、宗派或功能</label><input type="search" id="siteQuery" placeholder="例如：Q28、恩賜、長老會" autocomplete="off"><div id="searchCount" class="small" role="status"></div></div><div id="searchResults" class="search-results"></div></dialog>
 <script id="meta" type="application/json">__META__</script><script id="data" type="application/json">__DATA__</script><script>
@@ -3163,7 +3357,140 @@ function positionPage(){let a=A[detailAxis],q=D.quartiles[detailAxis];let v=deta
 function editorialHead(t,sub){return `<div class="editorial-head"><h3>${t}</h3><span>${sub}</span></div>`}
 function iconArt(i){let shapes=['<path d="M4 24V5m0 19h24M8 20l6-9 5 5 8-10"/>','<rect x="4" y="4" width="10" height="10" rx="2"/><rect x="18" y="4" width="10" height="10" rx="2"/><rect x="4" y="18" width="10" height="10" rx="2"/><rect x="18" y="18" width="10" height="10" rx="2"/>','<path d="M4 10h24M4 16h24M4 22h24"/><circle cx="11" cy="10" r="4" fill="#f9f6eb"/><circle cx="21" cy="16" r="4" fill="#f9f6eb"/><circle cx="15" cy="22" r="4" fill="#f9f6eb"/>','<path d="M7 5h18v22H7zM11 11h10m-10 6h10m-10 6h6"/>','<circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="2" fill="currentColor"/>','<path d="M16 27S3 19 3 11a7 7 0 0 1 13-3 7 7 0 0 1 13 3c0 8-13 16-13 16Z"/>'];return `<svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${shapes[i]}</svg>`}
 function overview(){return '';};
-function axes(){return header('大家的信仰，站在哪一邊？','六條光譜一次看。每條都有大家的分布，往下滑還有原始分數跟各小題組的細項。')+`<div class="grid two">${keys.map(k=>axisCard(k,ALL,true)).join('')}</div>`};function groups(){let names=groupSelect(groupType);if(!names.includes(groupName))groupName=names[0];let s=D.groups[groupType][groupName];return header('你熟悉的教會，大家都怎麼想？','選一個教會背景或信主年資，看看那一群人的六條光譜長什麼樣子。')+`<div class="controls">${field('groupType','用什麼來分',['church','years'],groupType)}${field('groupName','選一群人',names,groupName)}</div><div class="card" style="margin-bottom:14px"><div class="small">你正在看</div><h3>${esc(groupName)}</h3><div class="kpi">${nf(s.n)} <span class="small">份回答</span></div><div class="small">佔全部回答的 ${pct(s.n,N)}。回答少於 ${D.threshold} 份的群體，不會公開細項。</div></div><div class="grid two">${keys.map(k=>axisCard(k,s,true)).join('')}<div class="card"><h3>最捨不得失去的信仰</h3>${barlist(s.fear)}</div><div class="card"><h3>全部填答者的背景分布</h3>${barlist(D.background[groupType])}</div></div>`};function compare(){let names=groupSelect(cmpType);if(!names.includes(cmpA))cmpA=names.includes('長老會')?'長老會':names[0];if(!names.includes(cmpB))cmpB=names.includes('靈糧堂／其他靈恩教會')?'靈糧堂／其他靈恩教會':names[1];let a=D.groups[cmpType][cmpA],b=D.groups[cmpType][cmpB];return header('教會對對碰！','挑兩群人放在一起比，看看哪裡很像、哪裡差很多。')+`<div class="controls">${field('cmpType','用什麼來分',['church','years'],cmpType)}${field('cmpA','群體 A',names,cmpA)}${field('cmpB','群體 B',names,cmpB)}</div><div class="legend"><span><i style="background:#A33F2C"></i>${esc(cmpA)}（N=${nf(a.n)}）</span><span><i style="background:#48664A"></i>${esc(cmpB)}（N=${nf(b.n)}）</span></div><div class="grid two">${keys.map(k=>`<div class="card axis" style="${axstyle(k)}"><h3>${A[k].name}</h3>${compareBars(a.axes[k].zones,b.axes[k].zones)}${a.axes[k].mean!==undefined&&b.axes[k].mean!==undefined?`<p class="small">原始平均分數：${a.axes[k].mean} 對 ${b.axes[k].mean}（分數範圍 ${A[k].min} 到 ${A[k].max}）</p>`:''}</div>`).join('')}<div class="card"><h3>最捨不得失去的信仰</h3>${compareBars(a.fear,b.fear)}</div><div class="card"><h3>一題一題比</h3><div class="field" style="margin-top:10px"><label for="cmpQuestion">選一題</label><select id="cmpQuestion">${M.Q.map((q,i)=>`<option value="${i+1}" ${String(i+1)===cmpQuestion?'selected':''}>Q${i+1} · ${esc(q.t)}</option>`).join('')}</select></div><div class="q-title">${esc(M.Q[Number(cmpQuestion)-1].t)}</div>${compareBars(a.questions[Number(cmpQuestion)-1],b.questions[Number(cmpQuestion)-1])}</div></div><div class="notice">兩群人答得不一樣，不代表是宗派「造成」的，也不能拿來推論整個宗派的所有人。</div>`};
+
+/* V3.34 */ // 六條光譜的總覽與群體比較。保留原站的路由、圖卡及群體選擇狀態。
+const spArt={theo:0,salv:1,gift:2,wors:3,gov:4,poli:5};
+let spMode='delta';
+const spRemember={church:'',years:''};
+const spColors=['#C66343','#E99A59','#EAC872','#9CAC79','#527857'];
+function spRows(z,ref,k){
+ return z.labels.map((label,i)=>{
+  const count=z.counts[i],ri=ref?ref.labels.indexOf(label):-1,base=ri<0?null:ref.counts[ri];
+  const p=Number.isFinite(count)&&z.n>0?count*100/z.n:null;
+  const b=Number.isFinite(base)&&ref.n>0?base*100/ref.n:null;
+  const colors=k==='gov'?['#cd7046','#db9b46','#e5c471','#97ad7a','#5e886b','#547369']:z.labels.length===3?[spColors[0],spColors[2],spColors[4]]:spColors;
+  return {label,count,p,base,b,d:p===null||b===null?null:p-b,c:colors[i]||'#788964'};
+ });
+}
+const spPct=n=>n===null?'未公開':one(n)+'%';
+const spDelta=n=>n===null?'—':Math.abs(n)<.05?'0.0':(n<0?'−':'+')+one(Math.abs(n));
+const spIcon=k=>`<span class="sp-art" aria-hidden="true" style="background-position:${spArt[k]%3*50}% ${spArt[k]<3?0:100}%"></span>`;
+const spArrow='<svg class="sp-arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 9l7 7 7-7"/></svg>';
+function spTrack(p,c){
+ return p===null?'<i class="sp-track sp-blank" aria-hidden="true"></i>':`<i class="sp-track" aria-hidden="true"><i style="width:${p}%;background:${c}"></i></i>`;
+}
+function spStack(k,rows){
+ const gov=k==='gov',left=gov?'單一類型':rows[0].label,right=gov?'混合類型':rows.at(-1).label;
+ return `<span class="sp-band"><span class="sp-stack" role="img" aria-label="${esc(rows.map(r=>r.label+' '+spPct(r.p)).join('、'))}">${rows.map(r=>r.p===null?'':`<i style="width:${r.p}%;background:${r.c}"></i>`).join('')}</span><span class="sp-ends"><span>${esc(left)}</span><span>${esc(right)}</span></span></span>`;
+}
+function spTable(rows,grouped,mark){
+ return `<div class="sp-table ${grouped?'sp-compare':''}">
+ <div class="sp-th"><span>分類</span><span>${grouped?'本組':'占比'}</span><span>${grouped?'全體':'回答份數'}</span>${grouped?'<span>差距<small>百分點</small></span>':''}</div>
+ ${rows.map(r=>`<div class="sp-tr${r===mark?' is-key':''}">
+ <span class="sp-lab">${!grouped?`<i style="background:${r.c}"></i>`:''}${esc(r.label)}</span>
+ <span>${spPct(r.p)}${grouped&&r.p!==null?`<small>${nf(r.count)} 份</small>`:''}</span>
+ <span>${grouped?spPct(r.b):r.p===null?'—':nf(r.count)+' 份'}</span>
+ ${grouped?`<span>${spDelta(r.d)}</span>`:''}
+ <div class="sp-tracks">${spTrack(r.p,grouped?'#b7593a':r.c)}${grouped?spTrack(r.b,'#65896c'):''}</div>
+ </div>`).join('')}</div>`;
+}
+function spScores(k,ax){
+ const h=ax.hist,a=A[k];if(!h)return '';
+ const vmax=Math.max(1,...h.counts.filter(Number.isFinite));
+ return `<details class="sp-scores"><summary>原始分數${ax.subs?.length?'與小題組':''}${spArrow}</summary>
+ <div class="sp-stats"><span>平均 <b>${ax.mean??'—'}</b></span><span>中位數 <b>${ax.median??'—'}</b></span><span>範圍 ${a.min}–${a.max}</span></div>
+ <div class="sp-hist">${h.labels.map((label,i)=>{
+ const n=h.counts[i],ok=Number.isFinite(n)&&h.n>0;
+ return `<div><span>${esc(label)}</span>${spTrack(ok?100*n/vmax:null,'#b46740')}<b>${ok?pct(n,h.n):'未公開'}</b><span>${ok?nf(n)+' 份':'—'}</span></div>`;
+ }).join('')}</div>
+ ${ax.subs?.length?`<h4>各小題組平均</h4>${ax.subs.map(x=>{
+ const v=(x.mean-x.min)/(x.max-x.min);
+ return `<div class="sp-sub"><span>${esc(x.name)}</span><b>${Number.isFinite(x.mean)?x.mean+' / '+x.max:'未公開'}</b>
+ <div>${Number.isFinite(x.mean)?`<i style="left:${100*(a.highSide==='left'?1-v:v)}%"></i>`:''}</div></div>`}).join('')}
+ <div class="sp-ends"><span>${esc(a.leftLabel)}</span><span>${esc(a.rightLabel)}</span></div>`:''}
+ </details>`;
+}
+function spRecord(k,s,grouped){
+ const ax=s.axes[k],z=ax.zones,ref=grouped?ALL.axes[k].zones:null;
+ const rows=spRows(z,ref,k),metric=r=>grouped&&spMode==='delta'?Math.abs(r.d):r.p;
+ const key=rows.filter(r=>r.p!==null&&(!grouped||r.b!==null)).sort((a,b)=>metric(b)-metric(a))[0];
+ // 未公開的人數比已公開的第一名還多時，無法確定誰最多，不列第一名
+ const rest=z.n-rows.reduce((n,r)=>n+(r.p===null?0:r.count),0);
+ if(!(grouped&&spMode==='delta')&&key&&rest>key.count)return {k,z,ax,rows,key:null,rank:-1};
+ return {k,z,ax,rows,key,rank:key?metric(key):-1};
+}
+function spItem(item,grouped){
+ const {k,z,ax,rows,key:r}=item;
+ const title=`${spIcon(k)}<span class="sp-name">${esc(A[k].name)}</span>`;
+ const preview=!r?'<span class="sp-empty">未公開</span>':grouped?
+ `<span class="sp-class">${esc(r.label)}</span>
+ <span class="sp-two" aria-hidden="true">${spTrack(r.p,'#b7593a')}${spTrack(r.b,'#65896c')}</span>
+ <span class="sp-pair"><span><em>本組 </em>${spPct(r.p)}</span><span><em>全體 </em>${spPct(r.b)}</span></span>
+ <span class="sp-diff">${spDelta(r.d)}<em> 百分點</em></span>`:
+ `${spStack(k,rows)}<span class="sp-class">${esc(r.label)}</span><b class="sp-peak">${spPct(r.p)}</b>`;
+ return `<details class="sp-item" data-sp-key="${k}"><summary>${title}${preview}${spArrow}</summary>
+ <div class="sp-inside"><div class="sp-detail-title"><h3>${esc(A[k].name)}分布</h3><span>${grouped?'本組 ':''}${nf(z.n)} 份回答</span></div>
+ ${spTable(rows,grouped,r)}
+ ${k==='poli'?'<p>這條光譜只看政策議題的回答，無法推論政黨偏好。</p>':''}
+ ${spScores(k,ax)}
+ <div class="sp-actions"><button type="button" data-sp-questions="${k}">看相關題目 ↗</button><button type="button" data-share-group="${k}">製作圖卡 ↗</button></div></div></details>`;
+}
+function spNotes(grouped){
+ return `<details class="sp-notes"><summary>資料與計算方式</summary>
+ <p>${esc(D.start)} 至 ${esc(D.end)} 的自願填答紀錄，無法代表所有基督徒或宗派立場。百分比以各光譜的有效回答為分母，四捨五入至小數點後一位。未公開的細項仍計入分母。</p>
+ <p>${grouped?'「差距最大」取各光譜中本組與全體占比相差最多的公開類別，按差距絕對值排列。「占比最高」取各光譜中本組占比最高的公開類別；如果未公開的回答更多，無法確定哪一類最高，就顯示未公開。差距以未進位的本組比例減去全體比例，單位為百分點。全體包含本組，數值只描述這批回答。':'每段色帶的長度代表該分類的占比。展開後可查看每個分類的份數。教會治理依單一和混合類型排列。'} 若同值並列，總覽依原始順序顯示第一項。</p>
+ <p>分數區間依測驗光譜方向排列，長條以該圖公開的最高份數為基準。教會治理為選擇題，沒有連續分數。統計依小樣本規則隱藏部分數值，未公開不等於零。</p>
+ <button data-tab="method">查看資料來源 ↗</button></details>`;
+}
+function spPanel(s,grouped){
+ const list=keys.map(k=>spRecord(k,s,grouped));
+ if(grouped&&spMode==='delta')list.sort((a,b)=>b.rank-a.rank);
+ const head=grouped?`<span>光譜</span><span>${spMode==='delta'?'差距最大的類別':'本組占比最高'}</span><span></span><span class="sp-pair"><span>本組</span><span>全體</span></span><span>差距（百分點）</span>`:'<span>光譜</span><span>各類別分布</span><span>占比最高的類別</span><span>占比</span>';
+ return `<div class="sp-panel"><div class="sp-columns">${head}</div>${list.map(item=>spItem(item,grouped)).join('')}</div>`;
+}
+function axes(){
+ return `<section id="spPage" class="sp-all">
+ <div class="sp-head"><h1>六大信仰光譜</h1><span>共 ${nf(ALL.n)} 份回答</span></div>
+ ${spPanel(ALL,false)}
+ <div class="sp-bottom">${spNotes(false)}<button data-tab="groups">看不同群體 ↗</button></div>
+ </section>`;
+}
+function groups(){
+ const names=groupSelect(groupType);
+ if(!names.includes(groupName))groupName=names[0];
+ const s=D.groups[groupType][groupName];if(!s)return '<p>目前沒有可顯示的群體。</p>';
+ spRemember[groupType]=groupName;
+ const buttons=(attr,opts,sel)=>Object.entries(opts).map(([id,name])=>`<button type="button" data-sp-${attr}="${id}" aria-pressed="${sel===id}">${name}</button>`).join('');
+ return `<section id="spPage" class="sp-groups">
+ <div class="sp-head"><h1>本組與全體的比較</h1>
+ <div class="sp-filter"><div class="sp-toggle" role="group" aria-label="分組方式">${buttons('type',{church:'教會背景',years:'信主年資'},groupType)}</div>
+ <select id="spGroup" aria-label="${groupType==='church'?'選擇教會背景':'選擇信主年資'}">${names.map(n=>`<option value="${esc(n)}"${n===groupName?' selected':''}>${esc(n)}</option>`).join('')}</select></div></div>
+ <div class="sp-view"><div class="sp-count" role="status">本組 <b>${nf(s.n)}</b> 份<span>占全體 ${pct(s.n,N)}</span></div>
+ <div class="sp-toggle sp-options" role="group" aria-label="每條光譜顯示的類別">${buttons('mode',{delta:'差距最大',top:'占比最高'},spMode)}</div></div>
+ ${spPanel(s,true)}
+ <details class="sp-extra"><summary>這一組最珍惜的信仰${spArrow}</summary>${spTable(spRows(s.fear,ALL.fear,''),true,null)}</details>
+ <details class="sp-extra"><summary>全體的${groupType==='church'?'教會背景':'信主年資'}分布${spArrow}</summary>${spTable(spRows(D.background[groupType],null,''),false,null)}</details>
+ <div class="sp-bottom">${spNotes(true)}<button type="button" data-sp-compare>選另一組比較 ↗</button></div></section>`;
+}
+function spRefresh(selector){
+ const expanded=[...document.querySelectorAll('#spPage .sp-item[open]')].map(el=>el.dataset.spKey);
+ render();
+ for(const k of expanded){const el=document.querySelector('#spPage [data-sp-key="'+k+'"]');if(el)el.open=true}
+ document.querySelector('#spPage '+selector)?.focus({preventScroll:true});
+}
+document.addEventListener('change',e=>{
+ if(e.target.id==='spGroup'){groupName=e.target.value;spRefresh('#spGroup')}
+});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('#spPage button');if(!b)return;
+ const {spType,spMode:mode,spQuestions}=b.dataset;
+ if(spType&&spType!==groupType){groupType=spType;groupName=spRemember[spType];spRefresh('[data-sp-type="'+spType+'"]')}
+ if(mode&&mode!==spMode){spMode=mode;spRefresh('[data-sp-mode="'+mode+'"]')}
+ if(spQuestions){questionRoute=null;qSearch='';qType=tab==='groups'?groupType:'all';qGroup=tab==='groups'?groupName:'整體樣本';qAxis=spQuestions;qSort='number';setTab('questions')}
+ if(b.hasAttribute('data-sp-compare')){cmpType=groupType;cmpA=groupName;cmpB=groupSelect(groupType).find(n=>n!==cmpA)||cmpA;setTab('compare')}
+});
+
+function compare(){let names=groupSelect(cmpType);if(!names.includes(cmpA))cmpA=names.includes('長老會')?'長老會':names[0];if(!names.includes(cmpB))cmpB=names.includes('靈糧堂／其他靈恩教會')?'靈糧堂／其他靈恩教會':names[1];let a=D.groups[cmpType][cmpA],b=D.groups[cmpType][cmpB];return header('教會對對碰！','挑兩群人放在一起比，看看哪裡很像、哪裡差很多。')+`<div class="controls">${field('cmpType','用什麼來分',['church','years'],cmpType)}${field('cmpA','群體 A',names,cmpA)}${field('cmpB','群體 B',names,cmpB)}</div><div class="legend"><span><i style="background:#A33F2C"></i>${esc(cmpA)}（N=${nf(a.n)}）</span><span><i style="background:#48664A"></i>${esc(cmpB)}（N=${nf(b.n)}）</span></div><div class="grid two">${keys.map(k=>`<div class="card axis" style="${axstyle(k)}"><h3>${A[k].name}</h3>${compareBars(a.axes[k].zones,b.axes[k].zones)}${a.axes[k].mean!==undefined&&b.axes[k].mean!==undefined?`<p class="small">原始平均分數：${a.axes[k].mean} 對 ${b.axes[k].mean}（分數範圍 ${A[k].min} 到 ${A[k].max}）</p>`:''}</div>`).join('')}<div class="card"><h3>最捨不得失去的信仰</h3>${compareBars(a.fear,b.fear)}</div><div class="card"><h3>一題一題比</h3><div class="field" style="margin-top:10px"><label for="cmpQuestion">選一題</label><select id="cmpQuestion">${M.Q.map((q,i)=>`<option value="${i+1}" ${String(i+1)===cmpQuestion?'selected':''}>Q${i+1} · ${esc(q.t)}</option>`).join('')}</select></div><div class="q-title">${esc(M.Q[Number(cmpQuestion)-1].t)}</div>${compareBars(a.questions[Number(cmpQuestion)-1],b.questions[Number(cmpQuestion)-1])}</div></div><div class="notice">兩群人答得不一樣，不代表是宗派「造成」的，也不能拿來推論整個宗派的所有人。</div>`};
 function questions(){let names=qType==='all'?['整體樣本']:groupSelect(qType);if(!names.includes(qGroup))qGroup=names[0];let s=D.groups[qType][qGroup];let list=M.Q.map((q,i)=>({q,i,d:s.questions[i]})).filter(o=>(qAxis==='all'||o.q.a===qAxis)&&(!qSearch||('Q'+(o.i+1)+' '+o.q.t).toLowerCase().includes(qSearch.toLowerCase())));let consensus=o=>o.d.hidden?null:Math.max(...o.d.counts)/o.d.n;let agreement=o=>o.q.o||o.d.hidden?null:(o.d.counts[3]+o.d.counts[4])/o.d.n;let spread=o=>{if(o.q.o||o.d.hidden)return null;let a=o.d.counts;return Math.min(a[0]+a[1],a[3]+a[4])/o.d.n};if(qSort!=='number'){let fn=qSort==='consensus'?consensus:qSort==='agree'?agreement:spread;list.sort((a,b)=>(fn(b)??-1)-(fn(a)??-1)||a.i-b.i)}let pages=Math.max(1,Math.ceil(list.length/8));page=Math.max(0,Math.min(page,pages-1));return header('這題，你會怎麼回答？','57 題原汁原味的測驗題目，看看別人怎麼選。可以篩選教會背景、信主年資，也可以直接搜尋關鍵字。')+`<div class="controls">${field('qType','要看哪一群人',['all','church','years'],qType)}${field('qGroup','選一群',names,qGroup)}${field('qAxis','哪條光譜',['all',...keys],qAxis)}${field('qSort','排序',['number','consensus','agree','split'],qSort)}<div class="field"><label for="qSearch">搜尋題目</label><input id="qSearch" value="${esc(qSearch)}" placeholder="關鍵字或題號，如 Q14"></div><button id="searchButton">搜尋</button></div><div class="count">${esc(qGroup)} · N=${nf(s.n)} · ${list.length} 題｜有細項沒公開或不適用的題目，排序時會放在後面。</div><div class="question-list" style="margin-top:12px">${list.slice(page*8,page*8+8).map(({q,i,d})=>`<article class="card axis" style="${axstyle(q.a)}"><div class="q-tag">Q${i+1} / ${A[q.a].name}${q.r?' · 反向計分':''}</div><div class="q-title">${esc(q.t)}</div><div class="small">有效回答 N=${nf(d.n)}${agreement({q,d})!==null?' · 同意＋非常同意 '+pct(d.counts[3]+d.counts[4],d.n):''}</div>${barlist(d)}<button style="margin-top:14px" data-share-question="${i+1}">把這題做成圖卡</button></article>`).join('')||'<div class="card">找不到符合的題目，換個關鍵字試試。</div>'}</div><div class="pagination"><button data-page="-1" ${page===0?'disabled':''}>上一頁</button><span>${page+1} / ${pages}</span><button data-page="1" ${page>=pages-1?'disabled':''}>下一頁</button></div><p class="data-note">「最有默契」看最多人選的那個答案佔多少；「意見最兩極」看同意跟不同意兩邊，人比較少的那邊有多少，數字越大代表兩邊都有不少人。教會治理是選擇題，沒有同意或不同意，所以不參加「最多人同意」和「意見最兩極」的排序。</p>`};
 /* V3.31 最珍惜的信仰：沿用原始題幹及已公開的各組回答 */
 const fvState={mode:'all',church:'',years:''};
@@ -3418,7 +3745,7 @@ ${knowledgeAtlas()}<section class="lib-index" id="lib-index" aria-labelledby="li
 <section class="beyond-section" id="judgment"><span class="beyond-label">03 · 末後的結局</span><h3>第二層｜如果有人最終沒有得救，會怎樣？</h3><p>對「誰能得救」的回答，不一定就能決定一個人如何理解末後審判。普救論甚至會重新思考是否有人最終永遠未得救的前提。</p>${beyondCards(BEYOND_SECOND)}<div class="beyond-note"><strong>兩層問題，值得分開談。</strong> 例如，一個人可以相信沒聽過福音的人有得救的可能，同時認為最終拒絕神的人會面對永刑。另一個人可能接受條件不朽，卻對未聞福音者的得救條件持不同看法。普世盼望也不等於已確定人人必然得救。</div><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section>
 <section class="beyond-section lib-topic" data-libtopic="scripture" id="scripture"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">Aa</span><div><span class="beyond-label">補充圖鑑 · 默示、無誤、無謬與詮釋</span><h3>聖經怎麼讀？</h3></div></div><p>聖經的權威與詮釋方式可以分開討論。即使都相信聖經受默示，也可能對歷史細節、文體和今日應用有不同理解。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="scripture").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.moodybible.org/beliefs/chicago-statement-biblical-inerrancy/" target="_blank" rel="noopener noreferrer">《芝加哥聖經無誤宣言》 ↗</a></li><li><a href="https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html" target="_blank" rel="noopener noreferrer">梵二《天主的啟示》11–12 節 ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/BiblicalHermeneutics" target="_blank" rel="noopener noreferrer">SAET：Biblical Hermeneutics ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="grace" id="grace"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">∞</span><div><span class="beyond-label">補充圖鑑 · 加爾文、亞米念、莫林、路德宗等</span><h3>恩典與自由意志</h3></div></div><p>如果得救全靠恩典，人還能拒絕嗎？這是原救恩光譜的主要議題。以下是幾種傳統或神學模型，不能簡化成一條從神到人的直線。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="grace").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/FreeWill" target="_blank" rel="noopener noreferrer">SAET：Free Will ↗</a></li><li><a href="https://plato.stanford.edu/entries/providence-divine/" target="_blank" rel="noopener noreferrer">SEP：Divine Providence ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/GraceinRomanCatholicTheology" target="_blank" rel="noopener noreferrer">SAET：Grace in Roman Catholic Theology ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/Participation" target="_blank" rel="noopener noreferrer">SAET：Participation ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="scope-extra" id="scope-extra"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">?</span><div><span class="beyond-label">補充圖鑑 · 宗教多元論、死後回應與普救論</span><h3>救恩的更多可能</h3></div></div><p>除了上方的排他論、包容論與盼望態度，還有一些容易混淆的討論。這些問題彼此交疊，未必構成單選分類。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="scope-extra").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/ChristianTheologyofReligions" target="_blank" rel="noopener noreferrer">SAET：Christian Theology of Religions ↗</a></li><li><a href="https://plato.stanford.edu/archives/spr2011/entries/heaven-hell/" target="_blank" rel="noopener noreferrer">SEP：Heaven and Hell（歷史版本） ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="cross" id="cross"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">✚</span><div><span class="beyond-label">補充圖鑑 · 四種救贖理解</span><h3>十字架到底做了什麼？</h3></div></div><p>基督教有多種理解十字架的方式。同一個人可能同時接受幾種；以下介紹各自特別強調的重點。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="cross").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/JesusasSubstitute" target="_blank" rel="noopener noreferrer">SAET：Jesus as Substitute ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/JesusasthePatternofLoveinAtonement" target="_blank" rel="noopener noreferrer">SAET：Jesus as the Pattern of Love in Atonement ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/Reconciliation" target="_blank" rel="noopener noreferrer">SAET：Reconciliation ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="church-extra" id="church-extra"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">⌂</span><div><span class="beyond-label">補充圖鑑 · 使徒傳承、信徒皆祭司、聖餐與洗禮</span><h3>教會、聖禮與權柄</h3></div></div><p>原本的治理題問的是誰做決策，敬拜題問的是聚會取向；教會的本質、聖禮及牧職權柄還有很多其他面向。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="church-extra").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/OrdainedMinistries" target="_blank" rel="noopener noreferrer">SAET：Ordained Ministries ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/Participation" target="_blank" rel="noopener noreferrer">SAET：Participation ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/TheChurchintheChristianBible" target="_blank" rel="noopener noreferrer">SAET：The Church in the Christian Bible ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="endtimes" id="endtimes"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">◷</span><div><span class="beyond-label">補充圖鑑 · 前千禧年、後千禧年、無千禧年</span><h3>末世論入門</h3></div></div><p>「千禧年」源於啟示錄第20章。三種常見解釋關心基督再來與千禧年之間的關係。這與地獄的性質、被提時機並非同一個問題。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="endtimes").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/Millenarianism" target="_blank" rel="noopener noreferrer">SAET：Millenarianism ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="society" id="society"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">◎</span><div><span class="beyond-label">補充圖鑑 · 解放、女性主義、酷兒與生態神學</span><h3>信仰與社會</h3></div></div><p>這些神學取向常從特定處境提出問題，尤其關心教會和社會如何理解權力、苦難與責任。各自內部也有不同流派。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="society").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/ChristianEthics" target="_blank" rel="noopener noreferrer">SAET：Christian Ethics ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/ChristianFeministTheologicalEthics" target="_blank" rel="noopener noreferrer">SAET：Christian Feminist Theological Ethics ↗</a></li><li><a href="https://www.saet.ac.uk/Christianity/Ecotheology" target="_blank" rel="noopener noreferrer">SAET：Ecotheology ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section lib-topic" data-libtopic="doubt" id="doubt"><div class="lib-head"><span class="lib-symbol" aria-hidden="true">…</span><div><span class="beyond-label">補充圖鑑 · 解構、重構、不可知與保留判斷</span><h3>信仰、懷疑與重建</h3></div></div><p>有時候，填答者並不想選一個神學標籤，而是正在整理自己的經驗。以下是常見的描述用語，不是正式互斥的教義分類。</p>${beyondCards(LIBRARY_TOPICS.find(t=>t.id==="doubt").cards)}<details class="lib-sources"><summary>參考資料與延伸閱讀</summary><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/Faith" target="_blank" rel="noopener noreferrer">SAET：Faith（神學背景） ↗</a></li></ul><p class="small">這些連結提供原始文件或學術背景；本頁為編輯整理的入門介紹，各傳統內部仍有差異。</p></details><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section><section class="beyond-section" id="scope"><span class="beyond-label">關於這個圖鑑 · 一起把問題問得更好</span><h3>光譜有範圍，信仰還有很多故事。</h3><p>這個測驗提供六個觀察的角度，但沒辦法涵蓋所有基督教神學和個人經驗。結果是照特定的題目和計分方式算出來的描述，不是在判斷一個人的信仰正不正統、成不成熟、真不真誠。也不適合拿原始分數，去推測一個人對未聞福音者、地獄或普救論的完整立場。</p><div class="beyond-note"><strong>如果未來推出新版問卷：</strong> 應將聖經地位、詮釋方式、救恩如何發生、救恩範圍、末後結局與盼望態度分開設計，先進行題意與測量效度檢驗。新版統計要標明題本版本，不直接將新舊答案混成同一分數。</div><h3>延伸閱讀</h3><ul class="beyond-links"><li><a href="https://www.saet.ac.uk/Christianity/ChristianTheologyofReligions" target="_blank" rel="noopener">St Andrews Encyclopaedia of Theology：Christian Theology of Religions</a>（不同宗教與救恩的神學觀點）</li><li><a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_3_the_church_is_one%2C_holy%2C_catholic%2C_and_apostolic.html" target="_blank" rel="noopener">《天主教教理》第 847–848 條</a>（未聞福音者）</li><li><a href="https://academic.oup.com/edited-volume/34387/chapter-abstract/291614797" target="_blank" rel="noopener">The Oxford Handbook of Eschatology：Annihilationism</a>（滅絕論與條件不朽）</li><li><a href="https://plato.stanford.edu/archives/spr2011/entries/heaven-hell/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy：Heaven and Hell</a>（天堂、地獄與不同末後結局；歷史版本）</li></ul><button data-tab="method">閱讀原測驗的資料與方法 →</button><div class="lib-back"><button data-beyond-jump="lib-index">回到補充圖鑑目錄 ↑</button></div></section>`;}
 const oldOverview14=overview;overview=function(){const f=ALL.fear,fi=f.counts.indexOf(Math.max(...f.counts.filter(x=>x!==null))),g=ALL.axes.gift.zones,gi=g.counts.indexOf(Math.max(...g.counts.filter(x=>x!==null))),p=pair('theo','gift');return `<section class="v23-home-block v26-block" id="homeAxes"><div class="v26-section-head"><div><span class="v27-kicker">整體樣貌</span><h2>大家都落在哪裡？</h2><p>${nf(N)} 份回答，在六條光譜上的分布。先偷偷爆個雷：大部分題組裡，多數人其實都站在中間附近。</p></div><button data-tab="axes" class="v26-link">看細一點 →</button></div><div class="v23-axis-grid v26-axis-grid">${keys.map(v23Distribution).join('')}</div><p class="v26-note">橫條越長，選這一類的人越多。教會治理是三選一，沒有左右之分；政治立場也不等於支持哪個政黨。</p></section><section class="v23-home-block v26-block" id="homeNumbers"><div class="v26-section-head"><div><h2>數據觀察</h2></div><button data-tab="insights" class="v26-link">更多發現 →</button></div><div class="v26-insights"><button data-tab="fear" class="v26-insight"><strong>${pct(f.counts[fi],f.n)}</strong><span>的人說，最捨不得失去的是「${esc(f.labels[fi])}」</span><span class="v26-insight-arrow" aria-hidden="true">→</span></button><button data-pair="theo,gift" class="v26-insight"><strong class="v26-words">${plainCorrelation(p.r)}</strong><span>神學保不保守，跟靈不靈恩扯不太上關係<small>保守的人不一定排斥恩賜，開放的人也不一定比較靈恩。（相關係數 r = ${corr(p.r)}）</small></span><span class="v26-insight-arrow" aria-hidden="true">→</span></button><button data-tab="axes" class="v26-insight"><strong>${pct(g.counts[gi],g.n)}</strong><span>的人對聖靈恩賜的態度是「${esc(g.labels[gi])}」</span><span class="v26-insight-arrow" aria-hidden="true">→</span></button></div></section><section class="v23-home-block v26-block v27-beyond-home" id="homeBeyond"><div class="v26-section-head"><div><span class="v27-kicker">光譜之外</span><h2>那些數字沒有說完的事</h2><p>測驗之外，還有許多值得認識的神學名詞、思想流派與信仰爭議。在這裡，一起探索基督信仰的多樣性。</p></div></div><div class="v93-beyond-grid"><button type="button" class="v93-beyond-card" data-ed-topic="traditions"><span class="v93-beyond-art v93-flat v93-art1"><img src="era-3.webp" alt="" width="640" height="467" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='era-3.png'"></span><span class="v93-beyond-copy"><strong>宗派與思想流派</strong><span>福音派、改革宗、靈恩派等</span></span></button><button type="button" class="v93-beyond-card" data-ed-topic="salvation"><span class="v93-beyond-art v93-flat v93-art2"><img src="lab-unheard.webp" alt="" width="900" height="629" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='lab-unheard.png'"></span><span class="v93-beyond-copy"><strong>救恩的不同觀點</strong><span>排他論、包容論、普世盼望</span></span></button><button type="button" class="v93-beyond-card" data-ed-topic="leftright"><span class="v93-beyond-art v93-scene v93-art3"><img src="era-4-modern.webp" alt="" width="900" height="600" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='era-4-modern.jpg'"></span><span class="v93-beyond-copy"><strong>基督徒的左右派</strong><span>神學立場與公共議題</span></span></button><button type="button" class="v93-beyond-card" data-v72-comic=""><span class="v93-beyond-art v93-scene v93-art4"><img src="comic-gallery-cover-v104.webp" alt="" width="960" height="540" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='comic-gallery-cover-v104.jpg'"></span><span class="v93-beyond-copy"><strong>小本本漫畫館</strong><span>透過故事認識神學觀點</span></span></button></div></section>`};
-const oldAxes14=axes;axes=function(){return beyondBanner('六條光譜之外，還有很多信仰觀點')+oldAxes14()};
+
 const oldQuestions14=questions;questions=function(){return beyondBanner('有些題目，一次問了不只一件事情')+oldQuestions14()};
 const oldMethod14=method;method=function(){return beyondBanner('關於測驗的範圍與未涵蓋的立場')+oldMethod14()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-beyond-jump]');if(!b)return;document.getElementById(b.dataset.beyondJump)?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
@@ -5886,7 +6213,7 @@ function v245Do(btn,msg){const {u,t}=v273Info();
 function v245Bar(){document.querySelectorAll('.v245-top,.v245-fab').forEach(x=>x.remove());const I=v273Info();
  const h=document.querySelector('.ed-shell h1')||null;
  if(h&&I.top){const w=document.createElement('div');w.className='v245-top';w.innerHTML='<button type="button" class="v245-tbtn" aria-label="分享這頁"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>分享</button><span class="v245-tmsg" aria-live="polite"></span>';h.after(w);w.querySelector('button').onclick=()=>v245Do(w,w.querySelector('.v245-tmsg'))}
- const f=document.createElement('div');f.className='v245-fab';f.innerHTML='<span class="v245-fmsg" aria-live="polite"></span><button type="button" aria-label="分享這頁"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><b>分享</b></button>';((document.querySelector('#fvPage,#homeAxes,#v215-deeper,#pgRoom,#ixReport')&&document.querySelector('.top-inner'))||document.body).appendChild(f);f.querySelector('button').onclick=()=>v245Do(f,f.querySelector('.v245-fmsg'))}
+ const f=document.createElement('div');f.className='v245-fab';f.innerHTML='<span class="v245-fmsg" aria-live="polite"></span><button type="button" aria-label="分享這頁"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg><b>分享</b></button>';((document.querySelector('#spPage,#fvPage,#homeAxes,#v215-deeper,#pgRoom,#ixReport')&&document.querySelector('.top-inner'))||document.body).appendChild(f);f.querySelector('button').onclick=()=>v245Do(f,f.querySelector('.v245-fmsg'))}
 {const ob=v196Bar;v196Bar=function(){ob.apply(this,arguments);try{v245Bar()}catch(e){}}}
 /* v246 深入閱讀分頁：一頁 9 篇 */
 let v246P=1,v246T='',v251S='';const V246N=9;
