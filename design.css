@@ -1611,113 +1611,35 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
   #ed-content .v215 .v215-daily:hover, .v215 .v215-daily:hover { transform: none !important; box-shadow: none !important; }
 }
 
-/* V3.60 光譜之外首頁：互動圖鑑目錄（編號列表） */
+/* V3.61 光譜之外首頁：互動圖鑑用品牌色漸層線分隔，六條線從橘紅、橙、黃接到綠 */
 @layer design {
-  .v215 #v79-tools {
-    --atlas-line:#ddd3c0;
-    --atlas-accent:#ae492f;
-    background:#faf5e9!important;
-    padding:32px 36px 36px!important;
-  }
-  .v215 #v79-tools .v79-section-title {
-    margin:0 0 18px!important;
-  }
-  .v215 #v79-tools .v79-section-title h2 {
-    color:var(--deep)!important;
-    letter-spacing:.04em!important;
-  }
-  .v215 #v79-tools .ed-tools-grid {
-    display:grid!important;
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-    gap:0 48px!important;
-    counter-reset:atlas;
-  }
+  .v215 #v79-tools .ed-tools-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 20px 32px !important; counter-reset: tool; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(1) { --c1:#DC684C; --w:rgba(220,104,76,.18); --c2:#E4854E; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(2) { --c1:#E4854E; --w:rgba(228,133,78,.18); --c2:#E9A04F; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(3) { --c1:#E9A04F; --w:rgba(233,160,79,.18); --c2:#EDC96E; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(4) { --c1:#EDC96E; --w:rgba(237,201,110,.18); --c2:#B9B577; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(5) { --c1:#B9B577; --w:rgba(185,181,119,.18); --c2:#7C9A7D; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(6) { --c1:#7C9A7D; --w:rgba(124,154,125,.18); --c2:#5E7F61; }
   .v215 #v79-tools .ed-tools-grid > * {
-    counter-increment:atlas;
-    display:grid!important;
-    grid-template-columns:2.1rem minmax(0,1fr) 1.6rem!important;
-    grid-template-areas:"num name arrow" ". detail arrow"!important;
-    align-items:center!important;
-    gap:3px 12px!important;
-    min-width:0!important;
-    min-height:64px!important;
-    padding:17px 4px!important;
-    text-decoration:none!important;
-    text-align:left!important;
-    border:0!important;
-    border-bottom:1px solid var(--atlas-line)!important;
-    border-radius:0!important;
-    box-shadow:none!important;
-    background:transparent!important;
-    transform:none!important;
-    cursor:pointer;
+    counter-increment: tool; display: grid !important; grid-template-columns: 44px minmax(0, 1fr) !important; grid-template-areas: "num name" ". detail" !important;
+    align-items: baseline !important; align-content: start !important; gap: 4px 8px !important; min-width: 0 !important; padding: 22px 20px 24px !important;
+    border: 0 !important; border-radius: 0 !important; box-shadow: none !important; transform: none !important; text-align: left !important; text-decoration: none !important; cursor: pointer;
+    background: linear-gradient(90deg, var(--c1), var(--c2)) 0 0 / 100% 4px no-repeat, linear-gradient(180deg, var(--w), rgba(255,253,248,0)) !important;
   }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(-n+2) {border-top:1.5px solid #506154!important}
-  .v215 #v79-tools .ed-tools-grid > * > :is(svg,i,b) {display:none!important}
+  .v215 #v79-tools .ed-tools-grid > * > :is(svg, i, b), .v215 #v79-tools .ed-tools-grid > *::after { display: none !important; }
   .v215 #v79-tools .ed-tools-grid > *::before {
-    display:block!important;
-    grid-area:num!important;
-    content:counter(atlas,decimal-leading-zero);
-    content:counter(atlas,decimal-leading-zero) / "";
-    color:var(--atlas-accent)!important;
-    font:italic 22px/1.2 Georgia,"Liberation Serif",serif!important;
-    font-variant-numeric:tabular-nums!important;
-    text-align:left!important;
-    align-self:center!important;
-    background:none!important;
-    position:static!important;
-    width:auto!important;
-    height:auto!important;
-    margin:0!important;
+    display: block !important; grid-area: num !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; background: none !important;
+    content: counter(tool, decimal-leading-zero); color: var(--sub) !important; font: 700 18px/1.45 var(--sans) !important; font-variant-numeric: tabular-nums !important;
   }
-  .v215 #v79-tools .ed-tools-grid > *::after {
-    grid-area:arrow!important;
-    display:block!important;
-    content:"→"!important;
-    content:"→" / ""!important;
-    font:400 24px/1 var(--sans)!important;
-    color:var(--atlas-accent)!important;
-    justify-self:end!important;
-    background:none!important;
-    position:static!important;
-    margin:0!important;
-  }
-  .v215 #v79-tools .ed-tools-grid strong {
-    grid-area:name!important;
-    color:var(--deep)!important;
-    font:700 21px/1.45 var(--sans)!important;
-    letter-spacing:.02em!important;
-    margin:0!important;
-  }
-  .v215 #v79-tools .ed-tools-grid span {
-    grid-area:detail!important;
-    margin:0!important;
-    font:400 16px/1.55 var(--sans)!important;
-  }
-  .v215 #v79-tools .ed-tools-grid span em {display:inline-block;font-style:normal}
-  .v215 #v79-tools .ed-tools-grid > :is(:hover,:focus-visible,:active) strong {color:var(--redT)!important}
-  .v215 #v79-tools .ed-tools-grid > :active {background:#f5ead6!important}
-  .v215 #v79-tools .ed-tools-grid > :focus-visible {outline:2px solid var(--redT)!important;outline-offset:-2px!important}
-  @media(max-width:760px){
-    .v215 #v79-tools {
-      padding:26px 16px 28px!important;
-      margin:0 -16px 36px!important;
-      width:auto!important;
-    }
-    .v215 #v79-tools .ed-tools-grid {grid-template-columns:minmax(0,1fr)!important}
-    .v215 #v79-tools .ed-tools-grid > * {
-      grid-template-areas:"num name arrow"!important;
-      padding:14px 2px!important;
-      gap:8px!important;
-    }
-    .v215 #v79-tools .ed-tools-grid > :nth-child(2) {border-top:0!important}
-    .v215 #v79-tools .ed-tools-grid strong {font-size:clamp(18px,4.8vw,20px)!important}
-    .v215 #v79-tools .ed-tools-grid span {
-      position:absolute!important;
-      width:1px!important;height:1px!important;overflow:hidden!important;
-      clip-path:inset(50%)!important;
-      padding:0!important;
-      white-space:nowrap!important;
-    }
+  .v215 #v79-tools .ed-tools-grid strong { grid-area: name !important; margin: 0 !important; color: var(--ink) !important; font: 700 21px/1.45 var(--sans) !important; }
+  .v215 #v79-tools .ed-tools-grid span { grid-area: detail !important; margin: 0 !important; font: 400 16px/1.6 var(--sans) !important; }
+  .v215 #v79-tools .ed-tools-grid span em { display: inline-block; font-style: normal; }
+  .v215 #v79-tools .ed-tools-grid > :is(:hover, :focus-visible, :active) strong { color: var(--redT) !important; }
+  .v215 #v79-tools .ed-tools-grid > :focus-visible { outline: 2px solid var(--redT) !important; outline-offset: 2px !important; }
+  @media (max-width: 760px) {
+    .v215 #v79-tools .ed-tools-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 8px !important; }
+    .v215 #v79-tools .ed-tools-grid > * { grid-template-columns: 34px minmax(0, 1fr) !important; padding: 16px 12px 18px !important; }
+    .v215 #v79-tools .ed-tools-grid strong { font-size: 19px !important; }
+    .v215 #v79-tools .ed-tools-grid span { font-size: 15px !important; }
   }
 }
