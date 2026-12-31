@@ -1602,3 +1602,11 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
 @layer design {
   @media (max-width: 760px) { .v107-box h2 { word-break: normal !important; word-break: auto-phrase !important; line-break: strict !important; text-wrap: balance !important; } .ed-topic-head p { text-wrap: pretty !important; } }
 }
+
+/* V3.58 今日一詞：底色用品牌黃（和標誌圓點同色），文字深色 */
+@layer design {
+  #ed-content .v215 .v215-daily, .v215 .v215-daily { background: #EDC96E !important; color: #1B2620 !important; }
+  .v215 .v215-daily *, .v215 .v215-daily small, .v215 .v215-daily:hover b { color: #1B2620 !important; }
+  .v215 .v215-daily-copy > span { text-wrap: balance !important; }
+  #ed-content .v215 .v215-daily:hover, .v215 .v215-daily:hover { transform: none !important; box-shadow: none !important; }
+}

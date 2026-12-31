@@ -1,3 +1,13 @@
+# V3.58
+
+- 光譜之外首頁「今日一詞」底色改為品牌黃 #EDC96E，文字深色。
+- GitHub 增量更新：覆蓋 README.md、design.css、template.html、index.html（已含 V3.57）。
+
+# V3.57
+
+- 光譜之外首頁「今日一詞」底色由深綠改為品牌綠 #7C9A7D，文字改為深色。
+- GitHub 增量更新：覆蓋 README.md、design.css、template.html、index.html。
+
 # V3.56
 
 - 光譜之外首頁：手機把六大知識領域移到主視覺下面，每列有小插圖、名稱和主題數；電腦版移到深入閱讀前面。
