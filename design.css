@@ -1611,35 +1611,58 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
   #ed-content .v215 .v215-daily:hover, .v215 .v215-daily:hover { transform: none !important; box-shadow: none !important; }
 }
 
-/* V3.61 光譜之外首頁：互動圖鑑用品牌色漸層線分隔，六條線從橘紅、橙、黃接到綠 */
+/* V3.62 光譜之外首頁：互動圖鑑目錄，右側小三角形。要改成虛線十字，把 --marker 的 var(--triangle) 換成 var(--cross) */
 @layer design {
-  .v215 #v79-tools .ed-tools-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 20px 32px !important; counter-reset: tool; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(1) { --c1:#DC684C; --w:rgba(220,104,76,.18); --c2:#E4854E; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(2) { --c1:#E4854E; --w:rgba(228,133,78,.18); --c2:#E9A04F; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(3) { --c1:#E9A04F; --w:rgba(233,160,79,.18); --c2:#EDC96E; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(4) { --c1:#EDC96E; --w:rgba(237,201,110,.18); --c2:#B9B577; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(5) { --c1:#B9B577; --w:rgba(185,181,119,.18); --c2:#7C9A7D; }
-  .v215 #v79-tools .ed-tools-grid > :nth-child(6) { --c1:#7C9A7D; --w:rgba(124,154,125,.18); --c2:#5E7F61; }
+  .v215 #v79-tools .ed-tools-grid {
+    --triangle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 24'%3E%3Cpath d='M8 6.5 17 12 8 17.5Z' fill='%23BD5E3A'/%3E%3C/svg%3E");
+    --cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 24'%3E%3Cpath d='M11 2v3 M11 8v3 M11 14v2.6 M11 19.6V22 M3.5 9.5h2.8 M9.2 9.5h3.6 M15.7 9.5h2.8' fill='none' stroke='%23B45837' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+    --marker:var(--triangle);
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:0 56px!important;
+    counter-reset:tool;
+  }
   .v215 #v79-tools .ed-tools-grid > * {
-    counter-increment: tool; display: grid !important; grid-template-columns: 44px minmax(0, 1fr) !important; grid-template-areas: "num name" ". detail" !important;
-    align-items: baseline !important; align-content: start !important; gap: 4px 8px !important; min-width: 0 !important; padding: 22px 20px 24px !important;
-    border: 0 !important; border-radius: 0 !important; box-shadow: none !important; transform: none !important; text-align: left !important; text-decoration: none !important; cursor: pointer;
-    background: linear-gradient(90deg, var(--c1), var(--c2)) 0 0 / 100% 4px no-repeat, linear-gradient(180deg, var(--w), rgba(255,253,248,0)) !important;
+    display:grid!important;position:relative!important;
+    grid-template-columns:30px minmax(0,1fr) 22px!important;
+    grid-template-areas:"num name mark"!important;
+    align-content:center!important;
+    align-items:center!important;
+    padding:12px 3px!important;
+    min-height:58px!important;
+    gap:10px!important;
+    background:transparent!important;
+    border:0!important;border-bottom:1px solid #e5dfd2!important;
+    text-align:left!important;text-decoration:none!important;
+    counter-increment:tool;
+    border-radius:0!important;box-shadow:none!important;transform:none!important;
   }
-  .v215 #v79-tools .ed-tools-grid > * > :is(svg, i, b), .v215 #v79-tools .ed-tools-grid > *::after { display: none !important; }
   .v215 #v79-tools .ed-tools-grid > *::before {
-    display: block !important; grid-area: num !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; background: none !important;
-    content: counter(tool, decimal-leading-zero); color: var(--sub) !important; font: 700 18px/1.45 var(--sans) !important; font-variant-numeric: tabular-nums !important;
+    content:counter(tool,decimal-leading-zero);
+    grid-area:num!important;display:block!important;
+    font:italic 20px/1.3 Georgia,"Liberation Serif",serif!important;
+    color:#a44d31!important;
   }
-  .v215 #v79-tools .ed-tools-grid strong { grid-area: name !important; margin: 0 !important; color: var(--ink) !important; font: 700 21px/1.45 var(--sans) !important; }
-  .v215 #v79-tools .ed-tools-grid span { grid-area: detail !important; margin: 0 !important; font: 400 16px/1.6 var(--sans) !important; }
-  .v215 #v79-tools .ed-tools-grid span em { display: inline-block; font-style: normal; }
-  .v215 #v79-tools .ed-tools-grid > :is(:hover, :focus-visible, :active) strong { color: var(--redT) !important; }
-  .v215 #v79-tools .ed-tools-grid > :focus-visible { outline: 2px solid var(--redT) !important; outline-offset: 2px !important; }
-  @media (max-width: 760px) {
-    .v215 #v79-tools .ed-tools-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 8px !important; }
-    .v215 #v79-tools .ed-tools-grid > * { grid-template-columns: 34px minmax(0, 1fr) !important; padding: 16px 12px 18px !important; }
-    .v215 #v79-tools .ed-tools-grid strong { font-size: 19px !important; }
-    .v215 #v79-tools .ed-tools-grid span { font-size: 15px !important; }
+  .v215 #v79-tools .ed-tools-grid > *::after {
+    content:""!important;display:block!important;
+    grid-area:mark!important;position:static!important;
+    width:22px!important;height:24px!important;
+    background:var(--marker) center/contain no-repeat!important;
+    pointer-events:none!important;
+  }
+  .v215 #v79-tools .ed-tools-grid > * > :is(svg,i,b) {display:none!important}
+  .v215 #v79-tools .ed-tools-grid strong {
+    grid-area:name!important;font:600 18px/1.5 var(--sans)!important;
+    color:#253b31!important;text-decoration:none!important;letter-spacing:.015em;
+  }
+  .v215 #v79-tools .ed-tools-grid span {
+    position:absolute!important;width:1px!important;height:1px!important;
+    overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;
+  }
+  .v215 #v79-tools .ed-tools-grid > :is(:hover,:focus-visible,:active) strong {color:var(--redT)!important}
+  .v215 #v79-tools .ed-tools-grid > :active {background:#faf1dd!important}
+  .v215 #v79-tools .ed-tools-grid > :focus-visible {outline:2px solid #a44d31!important;outline-offset:-2px!important}
+  @media(max-width:760px){
+    .v215 #v79-tools .ed-tools-grid {grid-template-columns:minmax(0,1fr)!important}
   }
 }
