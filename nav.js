@@ -32,3 +32,12 @@ for(const [t,k] of [['keydown',1],['pointerdown',0],['mousedown',0]])addEventLis
 // 參考文獻收進抽屜，預設關閉
 document.querySelectorAll('section.v187-sources').forEach(s=>{const h=s.querySelector('h2');if(!h||s.closest('#faith-compare,#faith-tree'))return;const d=document.createElement('details'),m=document.createElement('summary');d.className='v187-sources v327-refs';d.id=s.id;m.innerHTML='本頁參考文獻<small>'+s.querySelectorAll('li').length+' 筆</small>';h.remove();d.append(m,...s.childNodes);s.replaceWith(d)});
 document.querySelectorAll('details.v187-sources[open]:not([id])').forEach(d=>{d.open=false;d.classList.add('v327-refs')});
+// 小專題的分類標籤（V3.41 重新整理過的）
+(()=>{
+ const T={"影視娛樂": "spi-three-evils ce-cult ce-celebrity ce-wave spi-art se-pray-away ce-midnight-mass ce-tammy-faye sci-chi-earth suf-silence soc-paris-olympics pf-the-family", "教會醜聞": "ce-chc ce-pastor-wife pf-falwell ce-hillsong ce-god-told ce-harassment ce-gateway ce-ihop ce-scandal", "人物故事": "se-drag spi-edward soc-teahouse se-huanhuan se-triple se-hiv se-bridge ce-yale", "迷思破解": "spi-exorcism spi-worship spi-old-self ce-covering", "生活應用": "suf-forgive", "聖經與社會": "pf-war pf-common-sense"},C={"教會醜聞":"#DC684C","迷思破解":"#DC684C","影視娛樂":"#E9A04F"},M={};
+ for(const c in T)T[c].split(' ').forEach(k=>M[k]=c);
+ const set=(l,c)=>{if(!l||!c)return;if(l.matches('.v235-ftype')){l.textContent=c+(l.textContent.includes(' · ')?' · '+l.textContent.split(' · ').slice(1).join(' · '):'');return}
+  l.textContent=c;if(l.style.background){l.style.background=C[c]||'#7C9A7D';l.style.color='#fff'}};
+ document.querySelectorAll('a[href*="read/"]').forEach(a=>{const m=a.getAttribute('href').match(/read\/([\w-]+)\/$/);if(m)set(a.querySelector('.v131-type,.v235-ftype'),M[m[1]])});
+ const m=location.pathname.match(/\/read\/([\w-]+)\//);if(m)set([...document.querySelectorAll('.v131-type')].find(e=>!e.closest('a')),M[m[1]]);
+})();
