@@ -1610,3 +1610,27 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
   .v215 .v215-daily-copy > span { text-wrap: balance !important; }
   #ed-content .v215 .v215-daily:hover, .v215 .v215-daily:hover { transform: none !important; box-shadow: none !important; }
 }
+
+/* V3.59 光譜之外首頁：互動圖鑑改成「圖示＋名稱＋說明」的卡片 */
+@layer design {
+  .v215 #v79-tools .ed-tools-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 20px 24px !important; }
+  .v215 #v79-tools .ed-tools-grid > * { padding: 24px !important; border: 1px solid var(--line) !important; background: #fff !important; transform: none !important; box-shadow: none !important; }
+  .v215 #v79-tools .ed-tools-grid > * { display: flex !important; flex-direction: column !important; justify-content: flex-start !important; align-items: flex-start !important; }
+  .v215 #v79-tools .ed-tools-grid span em { display: inline-block; font-style: normal; }
+  .v215 #v79-tools .ed-tools-grid > *:hover { border-color: var(--red) !important; }
+  .v215 #v79-tools .v359-icon { display: block !important; box-sizing: border-box !important; width: 56px !important; height: 56px !important; padding: 13px !important; margin: 0 0 16px !important; color: var(--redT); background: #FBE9DC; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(3n+2) .v359-icon { color: var(--green); background: #EAF0E4; }
+  .v215 #v79-tools .ed-tools-grid > :nth-child(3n) .v359-icon { color: #7A5410; background: #F9ECC8; }
+  .v215 #v79-tools .ed-tools-grid span { font-size: 16px !important; font-weight: 400 !important; line-height: 1.6 !important; text-wrap: balance !important; }
+  @media (max-width: 760px) {
+    .v215 #v79-tools .ed-tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+    .v215 #v79-tools .ed-tools-grid > * { padding: 16px 12px !important; }
+    .v215 #v79-tools .v359-icon { width: 48px !important; height: 48px !important; padding: 11px !important; margin-bottom: 12px !important; }
+    .v215 #v79-tools .ed-tools-grid strong { font-size: 18px !important; }
+    .v215 #v79-tools .ed-tools-grid span { font-size: 15px !important; line-height: 1.5 !important; }
+  }
+  @media (max-width: 359px) {
+    .v215 #v79-tools .ed-tools-grid > * { padding: 14px 10px !important; }
+    .v215 #v79-tools .ed-tools-grid strong { font-size: 16px !important; }
+  }
+}
