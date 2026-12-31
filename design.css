@@ -1523,3 +1523,11 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
     body .k-card-layout .k-note { order: 4 !important; }
   }
 }
+
+/* V3.53 漫畫頁：標題列不固定，避免被上方選單蓋住；底部留出導覽的高度 */
+@layer design {
+  @media (max-width: 760px) {
+    body[data-v78-reader] .v78-readerhead { position: static !important; }
+    body[data-v78-reader] .footer.v88-footer { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important; }
+  }
+}
