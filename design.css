@@ -1598,3 +1598,8 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
   .v215 .v39-beyond-head { justify-content: flex-start !important; }
   .v215 .v39-beyond-head .fb-img[src*="faith-beyond-ab-white"] { transform: none !important; object-position: 100% 0 !important; }
 }
+
+/* V3.55 手機頁尾：最後一格不再自己佔一整排 */
+@layer design {
+  .v88-footer .v88-ad:last-child { grid-column: auto !important; }
+}

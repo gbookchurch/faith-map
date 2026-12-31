@@ -1,3 +1,10 @@
+# V3.55
+
+- 首頁和光譜之外首頁的主視覺拿掉葉子，其他部分沒有改；分享預覽圖同步更換（og/home-prism-v2.jpg、og/beyond-white-v2.jpg）。
+- 手機頁尾的「MBTI 信仰測驗」和「牧者篇」並排，不再空一格。
+- art 裡沒有 -v2 的三張舊圖，以及 og 的兩張 -v1 舊圖不再使用。
+- GitHub 增量更新：覆蓋 index.html、template.html、design.css、README.md、page/beyond/index.html，並加入 art 的三張新圖和 og 的兩張新圖。
+
 # V3.54
 
 - 首頁和光譜之外首頁換成「紙飛機與稜鏡」主視覺，圖檔在 art 資料夾；手機的光譜之外使用專用圖。
