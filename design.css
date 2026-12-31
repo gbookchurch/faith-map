@@ -1531,3 +1531,70 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
     body[data-v78-reader] .footer.v88-footer { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important; }
   }
 }
+
+/* V3.54 紙飛機與稜鏡主視覺 */
+@layer design {
+  .v215 .v39-beyond-head > picture.ab-beyond-picture { display: contents !important; }
+  .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) {
+    background: #fdf6ec !important;
+  }
+  .v215 .v39-beyond-head .fb-img[src*="faith-beyond-ab-white"] {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: 100% 50% !important;
+  }
+  .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) .fm-ph { display: block !important; }
+  @media (min-width: 761px) {
+    .hero.v28-hero .fh-img[src*="faith-home-ab"] {
+      inset: 0 0 0 auto !important;
+      width: min(87.5%, 1250px) !important;
+      object-position: 100% 47% !important;
+      mask-image: linear-gradient(90deg, transparent, #000 24%) !important;
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%) !important;
+    }
+  }
+  @media (min-width: 761px) and (max-width: 1080px) {
+    .hero.v28-hero .fh-img[src*="faith-home-ab"] {
+      width: 83% !important;
+      object-fit: contain !important;
+    }
+    .hero.v28-hero:has(.fh-img[src*="faith-home-ab"]) h1 {
+      font-size: clamp(40px, 5.2vw, 56px) !important;
+    }
+  }
+  @media (max-width: 760px) {
+    .hero.v28-hero .fh-img[src*="faith-home-ab"] {
+      object-position: 97% 50% !important;
+      aspect-ratio: 960 / 712 !important;
+      object-fit: cover !important;
+    }
+    .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) {
+      min-height: clamp(180px, 53.8vw, 270px) !important;
+    }
+    .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) h1 {
+      font-size: clamp(30px, 9.6vw, 38px) !important;
+    }
+    .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) p {
+      font-size: clamp(14px, 4.1vw, 16px) !important;
+    }
+  }
+  @media (min-width: 541px) and (max-width: 760px) {
+    .v215 .v39-beyond-head:has(.fb-img[src*="faith-beyond-ab-white"]) {
+      min-height: clamp(205px, 34vw, 260px) !important;
+      padding: 0 30px !important;
+    }
+  }
+}
+
+/* V3.54 頁尾：MBTI 圖鑑跨兩欄，七個連結剛好排滿 */
+@layer design {
+  .v88-footer .v88-wide { grid-column: span 2 !important; }
+}
+
+/* V3.54 光譜之外主視覺：標題維持靠左，清掉舊圖的位移 */
+@layer design {
+  .v215 .ab-beyond-picture > source { display: none !important; }
+  .v215 .v39-beyond-head { justify-content: flex-start !important; }
+  .v215 .v39-beyond-head .fb-img[src*="faith-beyond-ab-white"] { transform: none !important; object-position: 100% 0 !important; }
+}

@@ -1,3 +1,11 @@
+# V3.54
+
+- 首頁和光譜之外首頁換成「紙飛機與稜鏡」主視覺，圖檔在 art 資料夾；手機的光譜之外使用專用圖。
+- 首頁和光譜之外的分享預覽圖同步更換（og/home-prism-v1.jpg、og/beyond-white-v1.jpg）。
+- 頁尾加回 MBTI 圖鑑、MBTI 信仰測驗和牧者篇。
+- 舊主視覺 main-home*、main-beyond* 不再使用。
+- GitHub 增量更新：覆蓋 index.html、template.html、design.css、README.md、page/beyond/index.html，並加入 art 資料夾和 og 的兩張新圖。
+
 # V3.53
 
 - 漫畫閱讀頁在手機也保留頂端列和底部導覽，可以隨時回首頁；漫畫標題列不再被選單蓋住。
