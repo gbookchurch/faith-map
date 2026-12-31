@@ -1,14 +1,11 @@
 /* 基督徒光譜觀測站 V3.48 共用設計層
    全站（主站、總表、文章、名詞、人物、漫畫、潛台詞）共用這一個檔案，改一次就全部生效。
    規則放在 @layer 裡並標 !important，會優先於 index.html、site.css 內所有舊樣式；要調整外觀請直接改這裡。
-   標題字型：思源宋體 Noto Serif TC 700（子集），SIL Open Font License，見 assets/fonts/OFL.txt。
-   新增文章若用到子集以外的罕用字，該字會自動改用讀者裝置上的明體。 */
+   字型：使用裝置內建黑體（PingFang TC、微軟正黑體、Noto Sans TC）。 */
 @layer gate,design;
-@font-face{font-family:"Noto Serif TC";src:url(assets/fonts/noto-serif-tc-700-a.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+20-7e,U+a7,U+a9,U+b7,U+d7,U+f6,U+fc,U+14d,U+2013-2014,U+2019,U+2022,U+2026,U+2190,U+2192,U+2212,U+22ef,U+3000-3002,U+3008-3011,U+30fb,U+3128,U+4e00-4e01,U+4e03,U+4e08-4e0b,U+4e0d,U+4e10,U+4e14,U+4e16,U+4e1f,U+4e26,U+4e2d,U+4e32,U+4e39,U+4e3b,U+4e45,U+4e4b,U+4e4e-4e4f,U+4e56,U+4e5d-4e5f,U+4e7e,U+4e82,U+4e86,U+4e8b-4e8c,U+4e92,U+4e94,U+4e9b,U+4e9e,U+4ea1,U+4ea4,U+4ea6,U+4eab,U+4eae,U+4eba,U+4ec0,U+4ec7,U+4eca-4ecb,U+4ecd,U+4ed4,U+4ed6-4ed8,U+4ee3-4ee5,U+4ef0,U+4ef6,U+4efb,U+4efd,U+4f0d,U+4f11,U+4f2f-4f30,U+4f34,U+4f38,U+4f3c-4f3d,U+4f46,U+4f48,U+4f4d-4f4f,U+4f54-4f55,U+4f5b-4f5c,U+4f60,U+4f75,U+4f7f,U+4f86,U+4f8b,U+4f9b,U+4f9d,U+4fbf,U+4fc2,U+4fc4,U+4fd7,U+4fdd,U+4fe1,U+4fee,U+500b,U+500d,U+5011-5012,U+5019,U+501f,U+5021,U+502a-502b,U+503c,U+5047,U+504f,U+505a,U+505c,U+5065,U+5074,U+5076-5077,U+507d,U+5099,U+50ac,U+50b3,U+50b7,U+50bb,U+50be,U+50c5,U+50cf,U+50d5,U+50f9,U+5100,U+512a,U+5143-5145,U+5147-5149,U+514b,U+514d,U+5152,U+5165,U+5167-5169,U+516b-516e,U+5171,U+5175-5178,U+517c,U+518a,U+518d,U+5192,U+51a0,U+51b7,U+51c6,U+51cc,U+51e1,U+51f1,U+51fa,U+51fd,U+5200,U+5203,U+5206-5207,U+520a,U+5211,U+5217,U+521d,U+5224-5225,U+5229,U+5230,U+5236-5237,U+523a-523b,U+5247,U+524d,U+525b,U+5269,U+526f,U+5272,U+5275,U+5287,U+528d,U+529b,U+529f-52a0,U+52a9-52aa,U+52c1,U+52c7,U+52d2,U+52d5,U+52d9,U+52dd-52df,U+52e2,U+52f5,U+52f8,U+52fe,U+5305,U+5316-5317,U+5319,U+5320,U+533f-5341,U+5343,U+5347-5348,U+534a,U+5351,U+5354,U+5357,U+535a,U+5360-5361,U+5366,U+5370-5371,U+5377,U+537b,U+539a,U+539f,U+53bb,U+53c3,U+53c8-53cb,U+53cd,U+53d6-53d7,U+53db,U+53e3-53e6,U+53ea-53ec,U+53ef-53f3,U+53f8,U+5403-5404,U+5408-5409,U+540c-540e,U+5410-5411,U+541b,U+5426-5427,U+542b,U+5435,U+5438-5439,U+5442,U+544a,U+5462,U+5468,U+5473,U+547c-547d,U+548c,U+5492,U+5496,U+54c0-54c1,U+54c8,U+54e1,U+54e5,U+54ea,U+54ed,U+54f2,U+5510,U+552f,U+5531,U+5546,U+554a,U+554f,U+555e-555f,U+5561,U+5566,U+5584,U+5594,U+559c-559d,U+55aa,U+55ae,U+55bb,U+55ce,U+5606,U+5634,U+5668,U+5687,U+56b4,U+56db,U+56de,U+56e0,U+56f0,U+570b,U+570d,U+5712,U+5716,U+5718,U+571f,U+5728,U+5730,U+5740,U+5747,U+5750-5751,U+5766,U+578b,U+57c3,U+57ce,U+57df,U+57f7,U+57fa,U+5802,U+5805,U+5821,U+5831,U+5834,U+584a,U+5851,U+5854,U+585e,U+5875,U+5883,U+5893,U+589e,U+58a9,U+58b3,U+58c7,U+58d3,U+58de,U+58eb,U+58fd,U+5916,U+591a,U+591c,U+5920,U+5922,U+5927,U+5929-592b,U+592d,U+5931,U+593e,U+5947-5949,U+594e-594f,U+5951,U+5957,U+5967,U+596a,U+596e,U+5973,U+5979,U+597d,U+5982-5983,U+5999,U+59ae,U+59b9,U+59bb,U+59ca-59cb,U+59d3-59d4,U+59e8,U+59ec,U+59fb,U+5a01,U+5a18,U+5a36,U+5a5a,U+5a66,U+5a92,U+5abd,U+5ac1,U+5acc,U+5b21,U+5b30,U+5b50,U+5b55,U+5b57-5b58,U+5b5d,U+5b63-5b64,U+5b69,U+5b78,U+5b83,U+5b87-5b89,U+5b8c,U+5b97-5b9a,U+5b9c,U+5ba2-5ba4,U+5bb3,U+5bb6,U+5bb9,U+5bc6,U+5bcc,U+5bd3,U+5bdf,U+5be6-5be7,U+5be9,U+5beb,U+5bf6,U+5c01,U+5c04,U+5c07-5c08,U+5c0a-5c0b,U+5c0d-5c0f,U+5c11,U+5c1a,U+5c2c,U+5c31,U+5c37,U+5c3c,U+5c3e,U+5c40,U+5c45-5c46,U+5c4b,U+5c4d,U+5c4f,U+5c55,U+5c60,U+5c64-5c65,U+5c6c,U+5c71,U+5c94,U+5cf6,U+5d07,U+5d1b,U+5d29,U+5ddd-5dde,U+5de5-5de8,U+5dee,U+5df1-5df2,U+5df4,U+5e02-5e03,U+5e0c,U+5e15-5e16,U+5e1d,U+5e2b,U+5e2d,U+5e33,U+5e36,U+5e38,U+5e3d,U+5e45,U+5e55,U+5e63,U+5e6b,U+5e73-5e74,U+5e78-5e79,U+5e7b,U+5e7e,U+5e8f,U+5e95,U+5e97,U+5e9c,U+5ea6-5ea7,U+5eab,U+5ead,U+5eb7,U+5eda,U+5ee3,U+5ef6-5ef7,U+5efa,U+5f04,U+5f0f,U+5f15,U+5f17,U+5f1f,U+5f31,U+5f35,U+5f37,U+5f48,U+5f4c,U+5f59,U+5f62,U+5f65,U+5f69,U+5f70-5f71,U+5f79,U+5f7c,U+5f80-5f81,U+5f85,U+5f88,U+5f8b-5f8c,U+5f91-5f92,U+5f97,U+5f9e,U+5fa1,U+5fa9-5faa,U+5fae,U+5fb5,U+5fb7,U+5fb9,U+5fc3,U+5fc5,U+5fd7-5fd9,U+5fe0,U+5feb,U+5ff5,U+5ffd,U+600e,U+6012,U+6015-6016,U+601d,U+6025,U+6027-6028,U+602a,U+6046,U+6050,U+6055,U+6062,U+6065,U+6068-6069,U+606f,U+6094,U+60b2,U+60c5,U+60dc,U+60e1,U+60f3,U+610f,U+611b,U+611f,U+6148,U+614b,U+614e,U+6155,U+615f,U+6162-6163,U+6167,U+616e,U+6170,U+617e,U+6182,U+6190-6191,U+61ab,U+61b2,U+61b6,U+61c2,U+61c9,U+61f2,U+61f6-61f7,U+61fa,U+61fc,U+6208,U+6210-6211,U+6216,U+6230,U+6232,U+6234,U+623f-6240,U+6247,U+624b,U+624d-624e,U+6253,U+6258,U+626e,U+6279,U+627e-627f,U+6284,U+6289-628a,U+6291,U+6293,U+6295,U+6297-6298,U+62b1,U+62b9,U+62bd,U+62c6,U+62c9,U+62cb,U+62cd,U+62d2,U+62d4,U+62db-62dc,U+62ec,U+62fc,U+62ff,U+6301,U+6307,U+6309,U+6311,U+632a,U+632f,U+6346,U+634d,U+634f,U+6368,U+6377,U+6383,U+6388-6389,U+638c,U+638f,U+6392,U+6399,U+639b,U+63a1-63a2,U+63a5,U+63a7-63a9,U+63b0,U+63c0,U+63cf-63d0,U+63da-63db,U+63ed,U+63f4,U+640d,U+6416,U+641c,U+641e,U+642c-642d,U+6436,U+6458,U+6469,U+6478,U+6492,U+6495,U+64a4,U+64ad,U+64b0,U+64bc,U+64c1,U+64c4,U+64c7,U+64ca,U+64cd,U+64d4,U+64da,U+64e6,U+64fa,U+64fe,U+650f,U+651d,U+6524,U+652f,U+6536,U+6539,U+653b,U+653e-653f,U+6545,U+6548,U+654f,U+6551,U+6557-6559,U+6562-6563,U+656c,U+6572,U+6574-6575,U+6578,U+6587,U+6599,U+659c,U+65a5,U+65af-65b0,U+65b7,U+65b9,U+65bc-65bd,U+65c1,U+65c5,U+65cb,U+65cf,U+65e2,U+65e5-65e6,U+65e8-65e9,U+65ec,U+660e,U+6613,U+661f,U+6625,U+662f,U+6642,U+665a,U+665d,U+666e-666f,U+6674,U+667a,U+6696-6697,U+66b4,U+66c6,U+66e0,U+66f2,U+66f4,U+66f8,U+66fc,U+66fe-6700,U+6703,U+6708-6709,U+670b,U+670d,U+671b,U+671d,U+671f,U+672a-672d,U+6735,U+673d,U+6749,U+674e,U+6750,U+6756,U+675c,U+676f,U+6771,U+677f,U+6790,U+6797,U+679c,U+67b6,U+67c4,U+67cf-67d0,U+67d3-67d4,U+67dd,U+67e5,U+67f1,U+67f4,U+6821,U+6838-6839,U+683c-683d,U+6846,U+6848,U+684c,U+6851,U+6885,U+689d,U+68a8,U+68b5,U+68c4,U+68d2,U+68d5,U+68df,U+694a,U+695a,U+696d,U+6975,U+6982,U+699c,U+69ae,U+69cb,U+69cd,U+69d3,U+6a01-6a02,U+6a19,U+6a21,U+6a23,U+6a38-6a39,U+6a4b,U+6a5f,U+6a94,U+6aa2,U+6abb,U+6ac3,U+6ada,U+6b0a,U+6b21,U+6b23,U+6b49,U+6b4c,U+6b50,U+6b61-6b65,U+6b67,U+6b72,U+6b77-6b78,U+6b7b,U+6b8a,U+6b98,U+6bad,U+6bb5,U+6bba,U+6bbf-6bc0,U+6bcb,U+6bcd,U+6bcf,U+6bd4,U+6c11,U+6c1b,U+6c23,U+6c34,U+6c38,U+6c41-6c42,U+6c5d,U+6c5f-6c61,U+6c7a,U+6c83,U+6c88-6c89,U+6c92,U+6c96,U+6c99,U+6cb3,U+6cb9,U+6cbb-6cbc,U+6cbf,U+6cc1,U+6cc9,U+6cd5,U+6ce1-6ce3,U+6ce5,U+6ce8,U+6cf0,U+6cf3,U+6d17,U+6d1b,U+6d1e,U+6d25,U+6d2a,U+6d32,U+6d3b,U+6d3e,U+6d41,U+6d6a,U+6d77-6d78,U+6d88-6d89,U+6daf,U+6db8,U+6dbc,U+6dda,U+6de1,U+6df1,U+6df7,U+6dfb,U+6e05,U+6e1b,U+6e23,U+6e2c,U+6e2f,U+6e34,U+6e38,U+6e4a,U+6e56,U+6e90,U+6e96,U+6e9d,U+6eab,U+6ec5,U+6ecb,U+6ed1,U+6eff,U+6f02,U+6f14,U+6f20,U+6f22,U+6f2b,U+6f38,U+6f3f,U+6f51,U+6f54,U+6f58,U+6f5b,U+6f6d-6f6e,U+6f70,U+6f84,U+6fa4,U+6fb3,U+6fc0,U+6fc3,U+6fdf,U+7006,U+7058,U+7063,U+706b,U+7070,U+707d,U+708e,U+70ad,U+70b8,U+70ba,U+70cf,U+7121,U+7126,U+7136,U+7149,U+714e,U+715e,U+7167,U+7184,U+7194,U+719f,U+71ac,U+71b1,U+71c8,U+71d2,U+7206,U+7210,U+722c-722d,U+7235-7236,U+7238,U+723e,U+7246-7248,U+724c,U+7259,U+725b,U+7267,U+7269,U+7279,U+727d,U+72af,U+72c0,U+72c2,U+72d7,U+72f9,U+72fc,U+731c,U+7336,U+7344,U+7368,U+7378,U+737b,U+7384,U+7387,U+738b,U+73a9,U+73ab,U+73cd,U+73e0,U+73ed,U+73fe,U+7403,U+7406,U+7434,U+745e-745f,U+746a,U+7470,U+74b0,U+74e6,U+74f6,U+7518,U+751c,U+751f,U+7528,U+7530-7531,U+7533,U+7537,U+754c,U+754f,U+7559,U+7562,U+7565,U+756b,U+7570,U+7576,U+758a,U+7591,U+75ab,U+75be,U+75c5,U+75c7,U+75d5,U+75db,U+761f,U+7642,U+764c,U+7652,U+767b-767e,U+7684,U+7686-7687,U+76ae,U+76ca,U+76de-76df,U+76e1,U+76e3,U+76e7,U+76ee,U+76f2,U+76f4,U+76f8,U+76fc,U+7701,U+770b,U+771f-7720,U+773c,U+773e,U+775b,U+7761,U+7763,U+778e,U+77aa,U+77e3,U+77e5,U+77ee,U+77f3,U+7814,U+7834,U+786c,U+788c,U+7897,U+78b0,U+78ba,U+78bc,U+78e8,U+78ef,U+790e,U+7926,U+793a,U+793e,U+7942,U+7948,U+7955-7956,U+795d-795e,U+7968,U+796d,U+7981,U+798d,U+798f,U+79a7,U+79ae,U+79b1,U+79c0-79c1,U+79d1-79d2,U+79d8,U+79df,U+79e9,U+79fb,U+7a0b,U+7a2e,U+7a31,U+7a3b,U+7a3f,U+7a46,U+7a4c-7a4d,U+7a69,U+7a76,U+7a7a,U+7a7f,U+7a81,U+7a97,U+7aae-7aaf,U+7acb,U+7ad9,U+7adf-7ae0,U+7ae5,U+7aef,U+7af9,U+7b11,U+7b2c,U+7b46,U+7b49,U+7b54,U+7b56,U+7b97,U+7ba1,U+7bc0,U+7bc4,U+7bc7,U+7be4,U+7c21,U+7c3d,U+7c4d,U+7c64,U+7c72-7c73,U+7c89,U+7cb9,U+7cbe,U+7cca,U+7cd5,U+7cdf,U+7ce7,U+7cfb,U+7cfe,U+7d00,U+7d04-7d05,U+7d0d,U+7d10,U+7d14,U+7d17,U+7d19-7d1a,U+7d20,U+7d22,U+7d2f-7d30,U+7d39,U+7d42,U+7d44,U+7d50,U+7d55,U+7d61,U+7d66,U+7d71-7d72,U+7d81,U+7d93,U+7d9c,U+7dad,U+7db1-7db2,U+7dca,U+7dd2,U+7dda,U+7de3,U+7de8,U+7df4,U+7e2e,U+7e3d-7e3e,U+7e41,U+7e43,U+7e54,U+7e5e,U+7e69,U+7e6b,U+7e7c,U+7e8c,U+7f3a,U+7f48,U+7f55,U+7f69-7f6a,U+7f6e,U+7f70,U+7f72,U+7f85,U+7f8a,U+7f8e,U+7f9e,U+7fa4,U+7fa9,U+7fb9,U+7fd2,U+7ff0,U+7ffb-7ffc,U+8000-8001,U+8003,U+8005,U+800c,U+8017,U+8033,U+8036,U+8046,U+804a,U+8056,U+8058,U+805a,U+805e,U+806f,U+8072,U+8077,U+807d,U+8089,U+80af,U+80b2,U+80cc,U+80d6,U+80e1,U+80fd,U+8108,U+812b,U+8153,U+8166,U+81a0,U+81bd,U+81c9,U+81d8,U+81e8,U+81ea,U+81f3-81f4,U+8207-820a,U+820d,U+8212,U+821e-821f,U+822c,U+826f,U+8272,U+827e,U+829d,U+82b1,U+82e5-82e6,U+82f1,U+8303,U+8332,U+8336,U+8349,U+8352,U+8377,U+838e,U+83ab,U+83dc,U+83ef,U+8404,U+840a,U+842c,U+843d,U+8457,U+8461,U+846c,U+8499,U+84b8,U+84cb,U+853d,U+857e,U+85a9-85aa,U+85c9,U+85cd,U+85cf,U+85dd,U+85e4-85e5,U+8607,U+862d,U+8650,U+8654-8655,U+865b,U+865f,U+86c7,U+86cb,U+878d,U+87ba,U+8840,U+884c,U+8853,U+8857,U+885b,U+885d,U+8863,U+8868,U+8870,U+8896,U+88ab,U+88c1-88c2,U+88dc-88dd,U+88e1,U+88f8,U+88fd,U+8907,U+8932,U+893b,U+8972,U+897f,U+8981,U+8986,U+898b,U+898f,U+8996,U+89aa,U+89ba,U+89c0,U+89d2,U+89e3,U+89f8,U+8a00,U+8a02,U+8a08,U+8a0a,U+8a0e,U+8a13,U+8a17-8a18,U+8a2a,U+8a2d,U+8a31,U+8a34,U+8a3a-8a3b,U+8a50,U+8a55,U+8a5b,U+8a5e,U+8a62,U+8a66,U+8a69,U+8a6e,U+8a71-8a73,U+8a87,U+8a8d,U+8a95,U+8a9e,U+8aa0-8aa1,U+8aa4,U+8aa6,U+8aaa,U+8ab0,U+8ab2,U+8abf,U+8ac7,U+8acb,U+8ad6,U+8ae7,U+8aed-8aee,U+8af8,U+8afe,U+8b00,U+8b19,U+8b1b,U+8b2c,U+8b39,U+8b49,U+8b58,U+8b5c,U+8b66,U+8b6f-8b70,U+8b74,U+8b77,U+8b7d,U+8b80,U+8b8a,U+8b93,U+8c37,U+8c50,U+8c61,U+8c8c,U+8c9d-8c9e,U+8ca0-8ca1,U+8ca7-8ca8,U+8cac,U+8cb4,U+8cb7-8cb8,U+8cbb-8cbc,U+8cc0,U+8cc7,U+8cdc,U+8cde,U+8ce0,U+8ce3,U+8cea,U+8cfd,U+8d0f,U+8d16,U+8d66,U+8d6b,U+8d70,U+8d77,U+8d85,U+8d8a,U+8d95,U+8d99,U+8d9f,U+8db3,U+8dcc,U+8dd1,U+8ddd,U+8ddf,U+8de8-8de9,U+8def,U+8df3,U+8e10,U+8e29,U+8e5f,U+8eab,U+8eca,U+8ecd,U+8edb,U+8edf,U+8ef8,U+8f03,U+8f09,U+8f15,U+8f1d,U+8f29-8f2a,U+8f2f,U+8f38,U+8f49,U+8f9b,U+8fa3,U+8fa6,U+8fa8,U+8fad,U+8faf,U+8fb1,U+8fce,U+8fd1,U+8fe6,U+8fea-8feb,U+8ff0,U+8ff7,U+8ffd,U+9000-9001,U+9003,U+9006,U+900f-9010,U+9014,U+9019-901a,U+901f-9020,U+9023,U+9031-9032,U+9038,U+903c,U+9047,U+904b,U+904d-904e,U+9053-9055,U+9060,U+9069,U+906e,U+9072,U+9077-9078,U+907f,U+9084,U+908a,U+908f,U+90a3,U+90a6,U+90aa,U+90e1,U+90e8,U+90fd,U+9109,U+912d,U+9130,U+914d,U+9152,U+9177-9178,U+9189,U+9192,U+919c,U+91ab-91ac,U+91cb-91cf,U+91d1,U+91d8,U+9280,U+92b7,U+92d2,U+9304,U+9322,U+932b,U+932f,U+934b,U+9375,U+9396,U+93ae,U+93de,U+93e1,U+9418,U+9451,U+9470,U+9577,U+9580,U+9583,U+9589,U+958b,U+958f,U+9592-9593,U+95b1,U+95c6,U+95dc,U+95e1,U+9632,U+963f,U+9644,U+964d,U+9650,U+9662,U+9664,U+966a,U+9670,U+9673,U+9677-9678,U+968a,U+968e,U+9694,U+969b,U+96a8,U+96aa,U+96b1,U+96bb,U+96c5-96c6,U+96d9,U+96dc,U+96de,U+96e2-96e3,U+96e8,U+96ea,U+96f2,U+96f7,U+96fb,U+9700,U+9707,U+970d,U+9732,U+9738,U+9748,U+9752,U+975c,U+975e,U+9760,U+9762,U+9769,U+978b,U+97cb,U+97d3,U+97ed,U+97f3,U+97ff,U+9801-9802,U+9805-9806,U+9808,U+9810,U+9813,U+9818,U+982d,U+983b,U+984c,U+9858,U+985e,U+9867,U+986f,U+98a8,U+98df,U+98ef,U+9905,U+990a,U+9910,U+9928,U+9952,U+9996,U+9999,U+99a8,U+99ac,U+99c1,U+9a0e,U+9a19,U+9a37,U+9a45,U+9a57,U+9a5a,U+9a5f,U+9aa8,U+9ad4,U+9ad8,U+9aee,U+9b31,U+9b3c,U+9b42,U+9b54,U+9b5a,U+9b6f,U+9bad,U+9be1,U+9e7d,U+9e97,U+9ea5,U+9ebb-9ebc,U+9ec3,U+9ece-9ecf,U+9ed1,U+9ed8,U+9ede,U+9ee8,U+9f13,U+9f4a-9f4b,U+9f61,U+9f63,U+ff01,U+ff05,U+ff08-ff09,U+ff0b-ff0f,U+ff1a-ff1b,U+ff1f,U+ff38,U+ff5c,U+ff5e}
-@font-face{font-family:"Noto Serif TC";src:url(assets/fonts/noto-serif-tc-700-b.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+b6,U+e4-e5,U+e9,U+ef,U+f8,U+12b,U+30d,U+391,U+397,U+399,U+39d,U+3a0,U+3a3-3a4,U+3ac,U+3b1,U+3b9-3ba,U+3bf-3c0,U+3c2-3c4,U+1f00,U+2018,U+201c-201d,U+2027,U+2039-203a,U+2191,U+2193-2194,U+2197,U+21bb,U+21c4,U+221e,U+2302,U+2315,U+2318,U+25be,U+25ce-25cf,U+25f7,U+2600,U+263c,U+2661,U+2713,U+271a,U+2726,U+4e18,U+4e43,U+4e58,U+4e73,U+4e88,U+4e91,U+4e95,U+4ea8,U+4eac-4ead,U+4ec1,U+4ed9,U+4eff,U+4f01,U+4f0a,U+4f0f-4f10,U+4f50-4f51,U+4f69,U+4f73,U+4f83,U+4f8d,U+4faf,U+4fb5-4fb6,U+4fc3,U+4fca,U+4fcf,U+4fd8,U+4fe0,U+4fef,U+4ffe,U+5006,U+5009,U+5016,U+5018,U+501a,U+5026,U+5049,U+5055,U+5080,U+5085,U+508d,U+5091,U+5098,U+50ad,U+50b2,U+50b5,U+50da,U+50e7,U+50ed,U+50f1,U+5104,U+5112,U+5118,U+511f,U+5121,U+5132,U+5140-5141,U+5146,U+5162,U+5195,U+51a4-51a5,U+51ac,U+51b0,U+51cb,U+51dd,U+51f0,U+51f3,U+51f8-51f9,U+5212,U+522a,U+522e,U+5238,U+524a,U+5256,U+525d,U+526a,U+527f,U+5283,U+5288,U+5291,U+52a3,U+52ab,U+52c9,U+52e4,U+52ff,U+532f,U+5331,U+5339,U+535c,U+5373,U+5375,U+5378,U+537f,U+53ad,U+53b2,U+53d4,U+53e2,U+53ee,U+540a,U+540f,U+541e,U+5429,U+5433,U+543b-543c,U+5440,U+5443,U+5448,U+5480,U+548e,U+5490,U+54aa,U+54ac,U+54bd,U+54c4,U+54c7,U+54c9,U+54ce,U+54e6,U+54e9,U+54fd,U+552e,U+5537-5538,U+5543,U+556a,U+5587,U+5589-558a,U+5598,U+559a,U+55ac,U+55d2,U+55e8,U+55ef,U+5609,U+5614,U+5617,U+561b,U+562f,U+5632,U+5636,U+5664,U+566c,U+5679,U+56a8,U+56bc,U+56ca,U+56d1,U+56da,U+56fa,U+5708,U+5713,U+573e,U+5742,U+574a,U+574e,U+5761,U+576a,U+5782-5783,U+57a2,U+57ae,U+57cb,U+57d4,U+57f9,U+5806,U+5824,U+582a,U+584c,U+5857,U+585a,U+5862,U+586b,U+589c,U+58a8,U+58ae,U+58c1,U+58df,U+58e4,U+58ef,U+58f9-58fa,U+590f,U+5915,U+5925,U+592e,U+5954,U+5960,U+5962,U+5974,U+5976,U+5984,U+5993,U+5996,U+599d,U+59a5,U+59a8,U+59b3,U+59be,U+59c6,U+59d0,U+59e6,U+59ea,U+59ff,U+5a03,U+5a1b-5a1c,U+5a46,U+5a49,U+5a62,U+5a7f,U+5ab3,U+5ae9,U+5b09,U+5b24,U+5b54,U+5b5f,U+5b6b,U+5b7d,U+5b85,U+5b8b,U+5b8f,U+5bae,U+5bb0,U+5bb4,U+5bb8,U+5bbf,U+5bc2,U+5bc4,U+5bd2,U+5bde,U+5be1-5be2,U+5bec,U+5bee,U+5bf5,U+5bf8,U+5bfa,U+5c16,U+5c24,U+5c3a,U+5c41,U+5c48,U+5c4e,U+5c5c,U+5c6f,U+5c79,U+5c91,U+5ca1,U+5ca9,U+5cb1,U+5cb3,U+5cb8,U+5cf0,U+5d0e,U+5d14,U+5d17,U+5d19,U+5d4c,U+5dbc,U+5dd2,U+5de1,U+5deb,U+5e25,U+5e54,U+5e72,U+5e7c-5e7d,U+5e87,U+5e8a,U+5eb5-5eb6,U+5eb8,U+5ec1,U+5ec4,U+5ec8-5eca,U+5edf-5ee0,U+5ee2,U+5ef3,U+5f14,U+5f27,U+5f4e,U+5f6c,U+5f77,U+5f7f,U+5f99,U+5fbd,U+5fcc-5fcd,U+6020-6021,U+6064,U+606d,U+6084-6085,U+6089,U+6096,U+609a,U+60a0,U+60a3,U+60b6,U+60d1,U+60d5,U+60df-60e0,U+60e6,U+60f1,U+60f6,U+60f9,U+6101,U+6108,U+611a,U+6123,U+6127,U+6144,U+614c,U+6158,U+6168,U+6176-6177,U+618a,U+618e,U+61a4,U+61be,U+61c7,U+61ca,U+61f8,U+6200,U+6212,U+621a,U+622a,U+6233,U+6236,U+6241,U+6254,U+625b,U+6263,U+626d,U+626f,U+6276,U+6280,U+6296,U+62ab-62ac,U+62b5,U+62bc,U+62d0,U+62d3,U+62d6,U+62d8-62da,U+62ef,U+62fe,U+6316,U+6328,U+632b,U+633a,U+633d,U+6349,U+6350,U+6355,U+6367,U+636b,U+6372,U+6380,U+63a0,U+63d2,U+63e1,U+63e3,U+63ee,U+6410,U+6427,U+6454,U+6479,U+6487,U+6490,U+649e,U+64ab,U+64ae,U+64b2,U+64bb,U+64bf,U+64c5,U+64cb,U+64ce,U+64d8,U+64e0,U+64ec,U+64f1-64f2,U+64f4,U+64f7,U+6514,U+652a,U+652c,U+6555,U+655e,U+6566,U+6577,U+6582-6583,U+6590-6591,U+6597,U+65a4,U+65d7,U+65f1,U+65fa,U+6602,U+6606,U+660f,U+6620,U+6627-6628,U+6643,U+6649,U+6664,U+6666,U+6668,U+6676,U+66a2,U+66ab,U+66ae,U+66c9,U+66d6,U+66dd,U+66e6,U+6717,U+6728,U+6731,U+6751,U+675f,U+6789,U+678b,U+6795,U+679a,U+679d,U+67af,U+67ef,U+67f5,U+6842,U+6876,U+687f,U+6881,U+68af-68b0,U+68cb,U+68cd,U+68d8,U+68da,U+68ee,U+68f5,U+68fa,U+6905,U+690d,U+6968,U+69b4,U+69e4,U+69f3,U+69fd,U+6a11,U+6a13,U+6a1e,U+6a44,U+6a58,U+6a5b,U+6a6b,U+6aaf,U+6b04,U+6b16,U+6b20,U+6b32,U+6b38,U+6b3a,U+6b3d-6b3e,U+6b46-6b47,U+6b4e,U+6b66,U+6b6a,U+6b79,U+6b83,U+6b89,U+6b96,U+6baf,U+6bb7,U+6bbc,U+6bc6,U+6bd2,U+6bd8,U+6bdb,U+6beb,U+6bef,U+6c40,U+6c57,U+6c59,U+6c70,U+6c90,U+6cae,U+6cbe,U+6cdb,U+6d0b,U+6d29,U+6d66,U+6d69,U+6d6e,U+6d74,U+6d85,U+6db2,U+6db5,U+6dc6,U+6dd8,U+6de8,U+6dea-6deb,U+6df5,U+6df9-6dfa,U+6e21,U+6e32,U+6e3e,U+6e5b,U+6e67,U+6e6f,U+6e9c,U+6eaf,U+6ed4,U+6ef2,U+6ef4,U+6ef7,U+6efe,U+6f06,U+6f0f,U+6f2c,U+6f32,U+6f64,U+6f86,U+6fa1,U+6fb1,U+6fd5,U+6feb,U+6ffe,U+7009,U+700f,U+7030,U+704c,U+7051,U+7092,U+70c8,U+70ca,U+70e4,U+7109,U+711a,U+7130,U+7159,U+7164,U+7169,U+716e,U+718a,U+7199,U+71c3,U+71d4,U+71d9,U+71df,U+71ed,U+71fb,U+721b,U+722a,U+723a,U+723d,U+7260,U+7262,U+7272,U+7281,U+72a7,U+72c4,U+72d0,U+72e0-72e1,U+72f8,U+731b,U+7325,U+7334,U+733e-733f,U+734e,U+7372,U+7375,U+7389,U+739f,U+73b2,U+73b7,U+73bb,U+73ca,U+73e5,U+7409,U+7426,U+742a,U+7433,U+7455,U+745c,U+7463,U+7483,U+749e,U+74bd,U+74cf,U+74dc,U+74e2,U+751a,U+7522,U+7525,U+7532,U+7538,U+755c,U+756a,U+758f,U+7599-759a,U+75a4,U+75b2,U+75b5,U+75bc,U+75ca,U+75d8,U+7600,U+760b,U+7626-7627,U+7629,U+7638,U+7647,U+7656,U+766e,U+7672,U+76ba,U+76c6,U+76c8,U+76ce,U+76d2,U+76db-76dc,U+76e4,U+76ea,U+76ef,U+76fe,U+7709,U+7736-7737,U+775c,U+7766,U+7787,U+779e,U+77a7,U+77ac,U+77db,U+77e9,U+77ed,U+77ef,U+780d,U+781d,U+7832,U+786b,U+788e,U+7891,U+789f,U+78a9,U+78b3,U+78c1,U+78d0,U+78da,U+78fa,U+7919,U+793d,U+7940,U+7949,U+795f,U+7962,U+797f,U+79a6,U+79be-79bf,U+79cb,U+79e4,U+79e6,U+7a00,U+7a05,U+7a0d,U+7a3c,U+7a40,U+7a62,U+7a74,U+7a79,U+7a84,U+7aa9,U+7ac7,U+7aca,U+7aed,U+7af6,U+7b1b,U+7b26,U+7b28,U+7b4a-7b4b,U+7b51-7b52,U+7b77,U+7bad,U+7bb1,U+7bb4,U+7bc9,U+7be0,U+7be9,U+7bf7,U+7bfe,U+7c37,U+7c3e,U+7c43,U+7c4c,U+7c60,U+7c92,U+7c97,U+7cd6-7cd7,U+7cd9,U+7d1b,U+7d21,U+7d2b,U+7d2e,U+7d46,U+7d6e,U+7d91,U+7da0,U+7da2,U+7dbb,U+7dbf,U+7ddd,U+7de9,U+7dfb,U+7e1b,U+7e23,U+7e2b,U+7e31,U+7e46,U+7e55,U+7e6a,U+7e73,U+7e8f,U+7e9c,U+7f38,U+7f50,U+7f75,U+7f79,U+7f88,U+7f94,U+7fa8,U+7fbd,U+7fc5,U+7fd4,U+8010,U+8015,U+8070,U+8076,U+807e,U+8085-8087,U+808b-808c,U+8096,U+809a,U+80a1-80a2,U+80a5,U+80a9,U+80ba,U+80ce,U+80de,U+80e5,U+80f8,U+8105-8106,U+810a,U+8116,U+8139,U+813e,U+814e,U+8151,U+8165,U+8170,U+8173,U+8178,U+817f-8180,U+818f,U+819a,U+819d,U+81a8-81a9,U+81c2,U+81df,U+81e3,U+81fa,U+8200,U+8205,U+820c,U+822a,U+8235,U+8239,U+8258-8259,U+8271,U+8292,U+82ac-82ad,U+82af,U+82d7,U+8302,U+8304-8305,U+8328,U+832b,U+834a,U+8389-838a,U+8398,U+83bd,U+83c1,U+83e0,U+83f2,U+83f8,U+8431,U+8446,U+8449,U+845b,U+8463,U+8482,U+8490,U+84bc,U+84c4,U+84ee,U+8511,U+8513,U+8521,U+8523,U+8569,U+856d,U+8584,U+8591,U+859b,U+85a6,U+85d0,U+860a-860b,U+863f,U+864e,U+865c,U+8667,U+866b,U+8679,U+86db,U+86df,U+8702,U+8718,U+8774,U+8776,U+87a2,U+881f,U+8822,U+883b,U+884d,U+8861,U+886b,U+8877,U+888b,U+888d,U+8892,U+88b1,U+88d4-88d5,U+88d9,U+88f4,U+896f,U+89bd,U+8a03,U+8a15,U+8a1b,U+8a1d,U+8a1f,U+8a23,U+8a36,U+8a54,U+8a6d,U+8a79,U+8a8c,U+8a93,U+8a98,U+8aa8,U+8abc,U+8ac9,U+8ad2,U+8ae6,U+8af1,U+8af7,U+8afa,U+8b02,U+8b0a,U+8b0e,U+8b1d,U+8b20,U+8b28,U+8b5a,U+8b9a,U+8b9e,U+8c41,U+8c46,U+8c48,U+8c4e,U+8c6a-8c6c,U+8c93,U+8ca2,U+8ca9-8cab,U+8cb6,U+8cc2,U+8cc4,U+8cc8,U+8cd3,U+8ce2,U+8ce4,U+8ce6,U+8ced,U+8cf4,U+8cfa,U+8cfc,U+8d0a,U+8d64,U+8d74,U+8d81,U+8da3,U+8dbe,U+8de1,U+8dea,U+8e0f,U+8e22,U+8e64,U+8e66,U+8e72,U+8e81,U+8e8d,U+8eac,U+8eb2,U+8eba,U+8ecc,U+8f12,U+8f14,U+8f3e-8f3f,U+8f44,U+8f5f,U+8f9c,U+8f9f,U+8fb0,U+8fb2,U+8fd4,U+8fe5,U+8ff4,U+901b,U+901d,U+9022,U+902e,U+903e,U+9042,U+904a,U+9059,U+905c,U+905e,U+9062-9063,U+906d,U+9075-9076,U+907a,U+9080-9081,U+908b,U+90b1,U+90ce,U+90ed,U+9102,U+9119,U+9127,U+916c,U+9175,U+91c0-91c1,U+91d0,U+91dd,U+9214-9215,U+9257,U+9264,U+9285,U+9298,U+929c,U+92b3,U+92f8,U+92fc,U+9318,U+9328,U+9336,U+934a,U+935b,U+939a,U+93c8,U+93fd,U+9435,U+9438,U+9463,U+947d,U+947f,U+95a1,U+95a3,U+95b9,U+95bb,U+95ca,U+95d4,U+95d6,U+962e,U+9631,U+963b,U+964b-964c,U+9663,U+9676,U+967d,U+9686,U+9699,U+969c,U+96b8,U+96c0,U+96c4,U+96c7,U+96d5-96d6,U+96f6,U+9727,U+9739,U+9742,U+978d,U+9798,U+97a0,U+97ad,U+980c,U+9811-9812,U+9830,U+9838,U+9846,U+984d,U+984f,U+985b,U+9871,U+98b1,U+98c4,U+98db,U+98e2,U+98f2,U+98fd-98fe,U+990c,U+9913,U+9918,U+9935,U+9945,U+994b,U+99ae,U+99b4,U+99d5,U+99db,U+99dd,U+99f1,U+99ff,U+9a30,U+9a55,U+9a62,U+9aaf,U+9ab7,U+9acf,U+9ad2,U+9b06,U+9b25,U+9b27,U+9b2e,U+9b45,U+9b4f,U+9bae,U+9c77,U+9ce5,U+9cf3-9cf4,U+9d28,U+9d3b,U+9d3f,U+9d5d,U+9df9,U+9e75,U+9e7f,U+9eb5,U+9f0e,U+9f20,U+9f3b,U+9f41,U+9f52,U+9f8d,U+9f90,U+9f9c,U+9fa5,U+ff1d}
 @layer gate{[hidden]:not([hidden=until-found]){display:none!important}}
 @layer design{
-:root{--ink:#22302B!important;--sub:#5A6059!important;--line:#DCD6C8!important;--rule:#DCD6C8!important;--paper:#FFFDF8!important;--tint:#F8EFDC!important;--deep:#24382F!important;--red:#DC684C!important;--redT:#A33F2C!important;--orange:#A33F2C!important;--green:#3F5F43!important;--btn:#B04A31!important;--card:#FFFDF8!important;--muted:#5A6059!important;--serif:"Noto Serif TC","Songti TC","PMingLiU",serif!important;--book:var(--serif)!important;--sp-serif:var(--serif)!important;--sp-num:var(--serif)!important;--ix-digit:var(--serif)!important;--num:var(--serif)!important;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",system-ui,sans-serif!important;--gbbar:68px!important}
+:root{--ink:#22302B!important;--sub:#5A6059!important;--line:#DCD6C8!important;--rule:#DCD6C8!important;--paper:#FFFDF8!important;--tint:#F8EFDC!important;--deep:#24382F!important;--red:#DC684C!important;--redT:#A33F2C!important;--orange:#A33F2C!important;--green:#3F5F43!important;--btn:#B04A31!important;--card:#FFFDF8!important;--muted:#5A6059!important;--serif:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",system-ui,sans-serif!important;--book:var(--serif)!important;--sp-serif:var(--serif)!important;--sp-num:var(--serif)!important;--ix-digit:var(--serif)!important;--num:var(--serif)!important;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",system-ui,sans-serif!important;--gbbar:68px!important}
 html,body,body.st,body.shelf{background:var(--paper)!important;color:var(--ink)!important}
 html{scroll-padding-top:84px!important}
 body *,body *::before,body *::after{border-radius:0!important;box-shadow:none!important;text-shadow:none!important}
@@ -1180,7 +1177,7 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
     }
     & .v19-head .ed-kicker { color: #92502f !important; letter-spacing: .05em !important; }
     & .v19-head h1 { color: #2b4337 !important; }
-    & .v19-head .v51-en { color: #765f4a !important; font: italic 19px/1.4 Georgia,serif !important; margin-top: 4px !important; }
+    & .v19-head .v51-en { color: #765f4a !important; font: italic 19px/1.4 var(--sans) !important; margin-top: 4px !important; }
     & .v19-head .ed-lead { color: #503a2b !important; font-weight: 400 !important; text-wrap: pretty !important; }
     & .v19-hero-art img { width: 100% !important; height: auto !important; max-width: 100% !important; }
     & .v256-part > h2 {
@@ -1390,4 +1387,116 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
     .hero.v28-hero .fh-act .fh-main { padding-inline: 14px !important; }
     .v131-art .v131-think > p { font-size: 18px !important; }
   }
+}
+
+@layer design {
+  body[data-view="overview"] .v28-hero h1 span,
+  body:not([data-view]) .v28-hero h1 span { color: #DC684C !important; }
+  .top a.quizlink.quizlink:not(:hover), .gb a.gb-quiz:not(:hover) {
+    background-color: #C64F30 !important;
+  }
+  .top a.quizlink.quizlink:hover, .gb a.gb-quiz:hover { background-color: #B9472B !important; }
+  #ed-content .v107-box :is(.v107-tablewrap,.v107-table,.v123-wrap,.v138-list),
+  #ed-content .v107-box .v123-wrap::after { border-radius: 0 !important; }
+  #ed-content .v107-box .v107-table > tbody > tr:nth-child(even) > :is(th,td),
+  #ed-content .v107-box .v138-list > li:nth-child(even) { background-color: #FBF3E5 !important; }
+  #ed-content .v107-box .v107-table > tbody > tr:nth-child(odd) > :is(th,td),
+  #ed-content .v107-box .v138-list > li:nth-child(odd) { background-color: #FFFDF8 !important; }
+  #ed-content .v169-pod .v249-yt, #ed-content .v169-pod .v249-ap,
+  #ed-content .v169-pod .v171-embed { margin-bottom: 0 !important; }
+  @media(max-width: 760px) {
+    #homeBeyond .v206-filters {
+      margin-inline: 0 !important;
+      padding-inline: 0 !important;
+      justify-content: space-between !important;
+      column-gap: 8px !important;
+    }
+    #homeBeyond .v206-filters button { font-size: 16px !important; }
+  }
+  @media(max-width: 359px) {
+    #homeBeyond .v206-filters { display: grid !important; grid-template-columns: repeat(3,minmax(0,1fr)) !important; row-gap: 0 !important; }
+  }
+}
+@layer design { @media(max-width:760px) {
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) min(39%, 186px) !important;
+      align-items: center !important;
+      gap: 16px 12px !important;
+      margin-bottom: 38px !important;
+    }
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) > div {
+      display: contents !important;
+    }
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) h1 {
+      grid-area: 1 / 1 !important;
+      margin: 0 !important;
+      font-size: clamp(26px, 7.9vw, 38px) !important;
+      line-height: 1.3 !important;
+      white-space: normal !important;
+      overflow-wrap: anywhere !important;
+    }
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) .v142-br {
+      display: inline !important;
+    }
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) > img.v132-hero {
+      grid-area: 1 / 2 !important;
+      display: block !important;
+      position: static !important;
+      max-width: 100% !important;
+      width: 100% !important;
+      height: auto !important;
+      margin: 0 !important;
+      object-fit: contain !important;
+    }
+    #ed-content .ed-topic-head:has(> img[src*="hero-church-extra-"]) > div > p {
+      grid-column: 1 / -1 !important;
+      grid-row: 2 !important;
+      margin: 0 !important;
+      max-width: none !important;
+    }
+}}
+@layer design {
+  @media (min-width:761px) and (max-width:1040px) {
+    .v28-hero .fh-copy .fh-act {
+      flex-direction: row !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 8px 20px !important;
+      margin-top: 0 !important;
+    }
+    .v28-hero .fh-copy .fh-act button { min-height: 48px !important; font-size: 16px !important; }
+    .v28-hero .fh-copy .fh-meta { margin: 14px 0 22px !important; font-size: 17px !important; }
+    .v28-hero .fh-copy .fh-meta b { font-size: 20px !important; }
+  }
+}
+
+@layer design {
+  @media (max-width: 760px) {
+    main#story {
+      padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+    main#story :is(.choice, .actions button, .shareBtn) {
+      scroll-margin-bottom: calc(104px + env(safe-area-inset-bottom, 0px));
+    }
+  }
+  main#story .choices button.choice {
+    border: 1px solid #dbccaf !important;
+    border-radius: 6px !important;
+    background-color: #fffaf0 !important;
+    min-height: 56px !important;
+  }
+  main#story .choices button.choice:is(:active, .picked, [aria-pressed="true"]) {
+    background-color: #fae6c5 !important;
+    border-color: #b95437 !important;
+    color: #783522 !important;
+  }
+  main#story .choices button.choice:focus-visible {
+    outline: 3px solid #963e29 !important;
+    outline-offset: 3px;
+  }
+}
+
+@layer design {
+  #ed-content .v249-tabs button { white-space: nowrap !important; }
 }

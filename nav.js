@@ -39,4 +39,9 @@ document.querySelectorAll('details.v187-sources[open]:not([id])').forEach(d=>{d.
  document.querySelectorAll('a[href*="read/"]').forEach(a=>{const m=a.getAttribute('href').match(/read\/([\w-]+)\/$/);if(m)set(a.querySelector('.v131-type,.v235-ftype'),M[m[1]])});
  const m=location.pathname.match(/\/read\/([\w-]+)\//);if(m)set([...document.querySelectorAll('.v131-type')].find(e=>!e.closest('a')),M[m[1]]);
 })();
-
+// 小專題節目區：YouTube／Apple Podcasts 切換
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-v249-tab]');if(!b)return;const box=b.closest('.v169-pod');if(!box)return;const t=b.dataset.v249Tab;
+ box.querySelectorAll('[data-v249-tab]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on)});
+ const yt=box.querySelector('.v249-yt'),ap=box.querySelector('.v249-ap');if(!yt||!ap)return;
+ if(t==='ap'){yt.hidden=true;const f=yt.querySelector('iframe');if(f){f.dataset.src=f.dataset.src||f.src;f.src='about:blank'}ap.hidden=false;if(!ap.querySelector('iframe')){ap.innerHTML=`<iframe title="Apple Podcasts 播放器" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" height="175" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="${ap.dataset.src}"></iframe>`}}
+ else{ap.hidden=true;const g=ap.querySelector('iframe');if(g)g.remove();yt.hidden=false;const f=yt.querySelector('iframe');if(f&&f.dataset.src&&f.src==='about:blank')f.src=f.dataset.src}});
