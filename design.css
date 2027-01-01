@@ -1780,3 +1780,10 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
     .v215 #v79-tools .ed-tools-grid {grid-template-columns:minmax(0,1fr)!important}
   }
 }
+
+/* V3.65 來賓的節目：沒有封面，文字用滿整張卡片 */
+@layer design {
+  .v365-show .v221-book-item { display: block !important; }
+  #ed-content .v365-show .v221-book-head h3 { margin: 0 !important; padding: 0 !important; }
+  #ed-content .v365-show .v221-book-btn { align-self: flex-start !important; width: auto !important; min-width: 0 !important; padding-inline: 24px !important; text-align: center !important; }
+}

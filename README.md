@@ -1,3 +1,8 @@
+# V3.65
+
+- 小專題〈為什麼要原住民替台灣認罪？〉文末新增「來賓的節目」，推薦 Umav 的《Umav 如何了》和 IG。
+- GitHub 增量更新：覆蓋 README.md、design.css、template.html、read/pf-indigenous/index.html、index.html。
+
 # V3.64
 
 - 做張圖卡：新增「最怕失去什麼」，可選全部回答、教會背景、信主年資，兩種尺寸都能做，貼文文字一起更新。
