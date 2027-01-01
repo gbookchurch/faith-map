@@ -1787,3 +1787,11 @@ body .search-result strong{font:700 18px/1.5 var(--serif)!important}
   #ed-content .v365-show .v221-book-head h3 { margin: 0 !important; padding: 0 !important; }
   #ed-content .v365-show .v221-book-btn { align-self: flex-start !important; width: auto !important; min-width: 0 !important; padding-inline: 24px !important; text-align: center !important; }
 }
+
+/* V3.66 一張總表：說明教會治理每題三選一 */
+@layer design {
+  #root .fx-table tr.fx-on > :is(th, td) { background: #35523F !important; color: #fff !important; }
+  body #root#root .fx-table tr.fx-on > th, body #fmFour#fmFour .fx-table tr.fx-on > th { background: #35523F !important; }
+  #root .fx-table tr.fx-on > :is(th, td) * { color: #fff !important; }
+  .v366-gov { margin: 8px 0 14px !important; color: var(--sub) !important; font: 400 15px/1.7 var(--sans) !important; word-break: normal !important; text-wrap: pretty; }
+}
